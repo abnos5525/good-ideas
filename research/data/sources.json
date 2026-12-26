@@ -1,0 +1,422 @@
+[
+  {
+    "id": "S01",
+    "title": "Rustyard Apps API",
+    "publisher": "Rustyard",
+    "url": "https://rustyard.store/api/v1/apps.json",
+    "kind": "داده",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "رجیستری شامل ۷۱۲ اپلیکیشن راست با تاریخ تولید ۲۰۲۶-۱۲-۲۶; ۵۲۷ ساخت تأییدشده؛ توزیع مجوزها: MIT 305، Apache-2.0 190، GPL-3.0 92، AGPL-3.0 45، بدون مجوز 34."
+  },
+  {
+    "id": "S02",
+    "title": "GitHub Trending — Daily",
+    "publisher": "GitHub",
+    "url": "https://github.com/trending?since=daily",
+    "kind": "داده",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "۱۴ مخزن داغ روز؛ سیگنال غالب: ابزار عامل‌های کدنویسی، اسناد برای LLM و طراحی agent-ready. نمونه: Horizon، MinerU، openui، open-code-review."
+  },
+  {
+    "id": "S03",
+    "title": "GitHub Trending — Rust Weekly",
+    "publisher": "GitHub",
+    "url": "https://github.com/trending/rust?since=weekly",
+    "kind": "داده",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "۱۵ مخزن داغ هفتگی راست؛ از جمله anarlog (یادداشت محلی جلسه)، rune (فریم‌ورک UI)، monty (سندباکس پایتون) و RustGIS."
+  },
+  {
+    "id": "S04",
+    "title": "Show HN — 2026 (Algolia API)",
+    "publisher": "Hacker News / Algolia",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=50",
+    "kind": "داده",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "۱۰۰ پست اخیر Show HN؛ مضامین پرتکرار: رصد عامل‌ها، ابزار مالی/MCP، آشتی بانکی و فاکتور، محافظ پرداخت عامل‌ها."
+  },
+  {
+    "id": "S05",
+    "title": "Product Hunt Atom feed",
+    "publisher": "Product Hunt",
+    "url": "https://www.producthunt.com/feed",
+    "kind": "داده",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "۵۰ ورودی از ۸ تا ۲۵ دسامبر ۲۰۲۶؛ غلبه ابزارهای حافظه/رصد عامل‌ها، CAD پارامتریک دارای MCP، ابزار توسعه‌دهنده و ضبط جلسه."
+  },
+  {
+    "id": "S06",
+    "title": "Meetily",
+    "publisher": "GitHub / Zackriya Solutions",
+    "url": "https://github.com/Zackriya-Solutions/meetily",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۳۳٬۷۳۶ ستاره، MIT، انتشار ۲۰۲۶-۱۲-۱۷؛ رونویسی و تفکیک گوینده روی دستگاه، بدون ربات جلسه."
+  },
+  {
+    "id": "S07",
+    "title": "Vibe",
+    "publisher": "GitHub / thewh1teagle",
+    "url": "https://github.com/thewh1teagle/vibe",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۸٬۵۵۰ ستاره، MIT؛ رونویسی آفلاین صوت و ویدئو با Whisper و مدل‌های دیگر."
+  },
+  {
+    "id": "S08",
+    "title": "IWE",
+    "publisher": "GitHub / iwe-org",
+    "url": "https://github.com/iwe-org/iwe",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۱٬۹۰۲ ستاره، Apache-2.0؛ تبدیل پوشه Markdown به گراف دانش قابل جست‌وجو با CLI، LSP و سرور MCP."
+  },
+  {
+    "id": "S09",
+    "title": "ZeroClaw",
+    "publisher": "GitHub / zeroclaw-labs",
+    "url": "https://github.com/zeroclaw-labs/zeroclaw",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۳۳٬۹۱۷ ستاره، Apache-2.0؛ زمان اجرای دستیار شخصی خودمیزبان با کانال‌های تلگرام، دیسکورد و ماتریکس، ابزارها و سندباکس."
+  },
+  {
+    "id": "S10",
+    "title": "PdfCraft",
+    "publisher": "GitHub / storytold",
+    "url": "https://github.com/storytold/pdfcraft",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۲۴٬۴۹۹ ستاره، Apache-2.0؛ خواننده و ویرایشگر PDF."
+  },
+  {
+    "id": "S11",
+    "title": "GridCraft",
+    "publisher": "GitHub / storytold",
+    "url": "https://github.com/storytold/gridcraft",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۸٬۳۸۱ ستاره، Apache-2.0؛ صفحه‌گسترده با XLSX به‌عنوان قالب بومی."
+  },
+  {
+    "id": "S12",
+    "title": "TrailBase",
+    "publisher": "GitHub / trailbaseio",
+    "url": "https://github.com/trailbaseio/trailbase",
+    "kind": "مخزن",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "۵٬۸۳۴ ستاره، OSL-3.0؛ جایگزین تک‌فایلی Firebase با احراز هویت، اشتراک‌گذاری زمان‌واقعی، SQLite و MCP. مجوز OSL شبکه‌ای است و باید به‌صورت سرویس جداگانه استفاده شود."
+  },
+  {
+    "id": "S13",
+    "title": "RustFS",
+    "publisher": "GitHub / rustfs",
+    "url": "https://github.com/rustfs/rustfs",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۳۷٬۵۶۹ ستاره، Apache-2.0؛ ذخیره‌سازی شیئی سازگار با S3."
+  },
+  {
+    "id": "S14",
+    "title": "Diting",
+    "publisher": "GitHub / yinnho",
+    "url": "https://github.com/yinnho/diting",
+    "kind": "مخزن",
+    "confidence": "پایین",
+    "retrieved": "2026-12-26",
+    "claim": "۲۸ ستاره، Apache-2.0، انتشار ۲۰۲۶-۱۲-۲۴؛ موتور اطلاعات وب Rust+V8 با API و MCP؛ بسیار جوان و پرریسک."
+  },
+  {
+    "id": "S15",
+    "title": "anymd",
+    "publisher": "GitHub / SylphxAI",
+    "url": "https://github.com/SylphxAI/anymd",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۱٬۱۲۹ ستاره، MIT؛ تبدیل PDF، Office، EPUB، وب، تصویر و صوت به Markdown با CLI و MCP؛ اجرای محلی."
+  },
+  {
+    "id": "S16",
+    "title": "Qdrant",
+    "publisher": "GitHub / qdrant",
+    "url": "https://github.com/qdrant/qdrant",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۳۶٬۱۹۲ ستاره، Apache-2.0؛ پایگاه داده برداری و جست‌وجوی برداری."
+  },
+  {
+    "id": "S17",
+    "title": "klirr",
+    "publisher": "GitHub / Sajjon",
+    "url": "https://github.com/Sajjon/klirr",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۱۴۸ ستاره، MIT؛ تولید PDF فاکتور خدمات و هزینه از خط فرمان."
+  },
+  {
+    "id": "S18",
+    "title": "Himalaya / Flectar Mail",
+    "publisher": "GitHub",
+    "url": "https://github.com/pimalaya/himalaya",
+    "kind": "مخزن",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "Himalaya: ۷٬۹۲۹ ستاره، Apache-2.0، CLI ایمیل. Flectar Mail: ۵٬۵۰۰ ستاره، AGPL-3.0، کلاینت بومی ایمیل/تقویم/مخاطبین. هیچ‌کدام سرور ایمیل کامل نیستند."
+  },
+  {
+    "id": "S19",
+    "title": "iotype — تعرفه تایپ صوتی",
+    "publisher": "iotype",
+    "url": "https://iotype.com/plans",
+    "kind": "رقیب",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "تبدیل گفتار به متن نامحدود: یک‌ماهه ۴۹۰ هزار تومان (از ۵۲۰ هزار)، شش‌ماهه ۱٫۸ میلیون، یک‌ساله ۳ میلیون تومان؛ سرویس ابری با آپلود تا ۱۲۸ مگابایت و ۵ دقیقه اول رایگان."
+  },
+  {
+    "id": "S20",
+    "title": "Samatoos — سامانه مدیریت جلسات",
+    "publisher": "Samatoos",
+    "url": "https://samatoos.ir/meeting-management-system/",
+    "kind": "رقیب",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "نرم‌افزار تحت وب مدیریت جلسات برای نظم و پیگیری مصوبات؛ همچنین پارس‌بی‌پی‌ام‌اس، آی‌کن و پرگار سامانه‌های مشابه دارند. این‌ها گردش‌کار مدیریت جلسه‌اند، نه رونویسی عصبی روی سرور داخلی."
+  },
+  {
+    "id": "S21",
+    "title": "آریاتندر",
+    "publisher": "Ariatender",
+    "url": "https://ariatender.net/",
+    "kind": "رقیب",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "پورتال مناقصه، مزایده و استعلام با «آریا هوشمند» برای جست‌وجو و پیشنهاد هوشمند فراخوان‌ها؛ عضویت و فهرست روزانه دارد."
+  },
+  {
+    "id": "S22",
+    "title": "ارتباط گستران هزاره",
+    "publisher": "Hezareh Info",
+    "url": "https://www.hezarehinfo.net/",
+    "kind": "رقیب",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "پایگاه مناقصه و مزایده با دسته‌بندی صنفی گسترده، اپلیکیشن و آگهی‌های روز؛ بازیگر جاافتاده لایه فهرست."
+  },
+  {
+    "id": "S23",
+    "title": "پارس نماد داده",
+    "publisher": "Parsnamaddata",
+    "url": "https://www.parsnamaddata.com/",
+    "kind": "رقیب",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "پورتال مناقصات و مزایدات با اپلیکیشن اندروید/iOS و آگهی‌های روزانه؛ نشان‌دهنده اشباع لایه توزیع آگهی."
+  },
+  {
+    "id": "S24",
+    "title": "اندیشه پرداز",
+    "publisher": "Andishehpardaz",
+    "url": "https://www.andishehpardaz.ir/",
+    "kind": "رقیب",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "نرم‌افزار مدیریت قرارداد، تدارکات و تامین‌کنندگان با فراخوان استعلام قیمت، بازگشایی پاکات و ماژول هوش مصنوعی؛ رقیب سازمانی سنگین."
+  },
+  {
+    "id": "S25",
+    "title": "اکوپرایم — تعرفه منشی تلفنی هوش مصنوعی",
+    "publisher": "EchoPrime",
+    "url": "https://echoprime.ir/pricing",
+    "kind": "رقیب",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "پلن پایه ۲٫۲ میلیون تومان ماهانه، استارتاپ ۴٫۴ میلیون و پیشرفته ۸٫۹ میلیون؛ تخفیف ۱۰٪ سه‌ماهه و ۲۰٪ سالانه؛ ۱۰۰ هزار تومان اعتبار ثبت‌نام."
+  },
+  {
+    "id": "S26",
+    "title": "پشتیار — منشی هوشمند تلفنی",
+    "publisher": "Poshtyar",
+    "url": "https://poshtyar.com/",
+    "kind": "رقیب",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "پاسخ‌گویی تلفنی با هوش مصنوعی برای کلینیک/فروشگاه/شرکت؛ ادعای ۵٬۰۰۰ دقیقه مکالمه ماهانه، ۹۹٫۹٪ پایداری و بیش از ۱۰ کسب‌وکار فعال. اعداد، ادعای خودِ عرضه‌کننده است."
+  },
+  {
+    "id": "S27",
+    "title": "بهتکس",
+    "publisher": "بهتکس / کوبیت کلود",
+    "url": "https://beh.tax/",
+    "kind": "رقیب",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "دستیار مالیاتی هوش مصنوعی با ماشین‌حساب، تقویم مالیاتی و ۳ پیام رایگان روزانه؛ نشان‌دهنده اشباع پرسش‌وپاسخ مالیاتی مبتنی بر LLM."
+  },
+  {
+    "id": "S28",
+    "title": "سامانه مودیان و نرم‌افزارهای مورد تأیید",
+    "publisher": "System Group",
+    "url": "https://www.systemgroup.net/knowledge-network/registration-in-the-tax-system/",
+    "kind": "قانونی",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "ارسال صورتحساب الکترونیکی نیازمند «سامانه مؤدی» مورد تأیید سازمان امور مالیاتی است و سازمان فهرست رسمی نرم‌افزارهای تأییدشده را منتشر می‌کند."
+  },
+  {
+    "id": "S29",
+    "title": "ربات فروشگاهی تلگرام فروش گستر",
+    "publisher": "Foroshgostar",
+    "url": "https://www.foroshgostar.com/telegram-shop-bot",
+    "kind": "رقیب",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "ماژول ربات فروشگاهی تلگرام با قیمت ۷٬۵۰۰٬۰۰۰ تومان؛ ثبت سفارش و پرداخت آنلاین، پیگیری سفارش، فقط تلگرام و وابسته به سیستم فروش گستر؛ دانلود فایل نیازمند سفارشی‌سازی اختصاصی است."
+  },
+  {
+    "id": "S30",
+    "title": "aradbot — آموزش ربات حق اشتراک تلگرام",
+    "publisher": "Aradbot",
+    "url": "https://aradbot.com/special-bot/how-to-create-subscription-bot/",
+    "kind": "رقیب",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "ربات حق اشتراک برای گروه و کانال VIP با پلن‌های اشتراکی؛ صفحه در مرور خودکار مسدود شد و شاهد از نمایه جست‌وجو است."
+  },
+  {
+    "id": "S31",
+    "title": "سرور مجازی ربات تلگرام",
+    "publisher": "Parspack",
+    "url": "https://parspack.com/blog/hosting/learn-server/telegram-bot-vps",
+    "kind": "محدودیت",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "در راهنمای میزبانی پارس‌پک آمده اجرای ربات تلگرام فقط روی سرورهای خارج از ایران امکان‌پذیر است؛ توصیه می‌شود بخش حساس داده روی زیرساخت داخلی/مشتری بماند."
+  },
+  {
+    "id": "S32",
+    "title": "طراحی ربات تلگرام — ایراکد",
+    "publisher": "IRACode",
+    "url": "https://iracode.com/social-network/",
+    "kind": "بازار",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "ادعای بازاریابی: بیش از ۸۰ میلیون کاربر فعال تلگرام در ایران؛ نمونه‌کارهای فروش VPN، دانلودر، صندوق قرض‌الحسنه؛ نشان‌دهنده بازار خدمات ربات اختصاصی."
+  },
+  {
+    "id": "S33",
+    "title": "OFAC designates Nobitex and other Iranian exchanges",
+    "publisher": "U.S. Department of the Treasury",
+    "url": "https://home.treasury.gov/news/press-releases/sb0519",
+    "kind": "تحریم",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "۲ ژوئن ۲۰۲۶: نوبیتکس و سه صرافی دیگر ایرانی (والکس، بیت‌پین، رمزینکس) تحت تحریم OFAC قرار گرفتند؛ نوبیتکس بیش از ۵۰٪ ورودی دارایی دیجیتال ایران در ۲۰۲۵ را پردازش می‌کرد."
+  },
+  {
+    "id": "S34",
+    "title": "100 Days of Operation Economic Outcast",
+    "publisher": "U.S. Department of the Treasury",
+    "url": "https://home.treasury.gov/news/press-releases/sb0701",
+    "kind": "تحریم",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "کمپین «طرد اقتصادی» در ۱۰۰ روز بیش از ۲۸۰ هدف از جمله ۲۵۰ شخص و ۳۰ شنا را تحریم کرد؛ تشدید ریسک هرگونه تجارت با ایران."
+  },
+  {
+    "id": "S35",
+    "title": "قیمت دلار آمریکا",
+    "publisher": "GoldPriceToday",
+    "url": "https://goldpricetoday.ir/currency/usd/",
+    "kind": "نرخ ارز",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "دلار آزاد ۲۸۶٬۵۰۰ تومان در زمان دریافت (۵ دی ۱۴۰۵)."
+  },
+  {
+    "id": "S36",
+    "title": "قیمت دلار امروز ۵ دی ۱۴۰۵",
+    "publisher": "AlanChand",
+    "url": "https://alanchand.com/currencies-price/usd",
+    "kind": "نرخ ارز",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "نرخ‌های درون‌روزی ۵ دی ۱۴۰۵ حدود ۲۸۷٬۴۰۰ تا ۲۹۰٬۰۰۰ تومان؛ نوسان روزانه محسوس."
+  },
+  {
+    "id": "S37",
+    "title": "قیمت دلار آزاد — TGJU",
+    "publisher": "TGJU",
+    "url": "https://www.tgju.org/profile/price_dollar_rl",
+    "kind": "نرخ ارز",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "نرخ فعلی ۲٬۸۶۶٬۹۰۰ و نوسان‌های اخیر در محدوده ۲٬۸۵۰٬۰۰۰ تا ۲٬۹۹۷٬۶۵۰ (واحد صفحه ریال است)؛ برای محاسبات این گزارش از ارقام تومانی منابع S35/S36 استفاده شده."
+  },
+  {
+    "id": "S38",
+    "title": "رسمیو",
+    "publisher": "Rasmio",
+    "url": "https://rasmio.com/",
+    "kind": "رقیب",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "پلتفرم استعلام شرکت، اطلاعات ثبتی، ارتباطات شرکتی، مدیران، کد اقتصادی و روزنامه رسمی؛ بازیگر موجود اعتبارسنجی."
+  },
+  {
+    "id": "S39",
+    "title": "چک‌من",
+    "publisher": "Checkeman",
+    "url": "https://checkeman.ir/",
+    "kind": "رقیب",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "اپلیکیشن مدیریت و یادآوری چک‌های دریافتی و پرداختی با نسخه کافه‌بازار؛ همچنین حسابفا و یادآور چک سایه در بازار حاضرند."
+  },
+  {
+    "id": "S40",
+    "title": "بهوان — نرم‌افزار خدمات پس از فروش",
+    "publisher": "Behvan",
+    "url": "https://behvan.com/after-sales-service-system/",
+    "kind": "رقیب",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "سامانه یکپارچه خدمات پس از فروش؛ تیمیار، سازگار (ربات گارانتی) و سندپرداز نیز سامانه‌های مشابه دارند."
+  },
+  {
+    "id": "S41",
+    "title": "یادداشت روش — بررسی خوراک Indie Hackers در خزنده",
+    "publisher": "این پژوهش",
+    "url": "https://www.indiehackers.com/feed.xml",
+    "kind": "روش",
+    "confidence": "بالا",
+    "retrieved": "2026-12-26",
+    "claim": "خوراک Indie Hackers در خزش خودکار با کد ۴۰۳/۴۰۴ مسدود شد؛ در گزارش به‌عنوان منبع ناموفق ثبت شد و هیچ ادعایی از آن ساخته نشد."
+  },
+  {
+    "id": "S42",
+    "title": "Notta — نرم‌افزار صورت‌جلسات (صفحه فارسی)",
+    "publisher": "Notta",
+    "url": "https://www.notta.ai/fa/meeting-minutes-software",
+    "kind": "رقیب",
+    "confidence": "متوسط",
+    "retrieved": "2026-12-26",
+    "claim": "صفحه فارسی نوتا برای ساخت خودکار صورت‌جلسه و یادداشت جلسه؛ رقیب جهانی ابری با رابط فارسی، اما میزبانی خارج از ایران و هزینه ارزی."
+  }
+]

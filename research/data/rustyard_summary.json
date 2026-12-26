@@ -1,0 +1,130 @@
+{
+  "apps": 712,
+  "categories_total": 9,
+  "feature_keywords_total": 648,
+  "generated_at": "2026-12-26T13:58:23Z",
+  "rust_only_or_mostly": 570,
+  "top_categories": [
+    {
+      "count": 209,
+      "key": "development"
+    },
+    {
+      "count": 183,
+      "key": "productivity"
+    },
+    {
+      "count": 128,
+      "key": "terminal"
+    },
+    {
+      "count": 92,
+      "key": "system"
+    },
+    {
+      "count": 57,
+      "key": "server"
+    },
+    {
+      "count": 22,
+      "key": "data"
+    },
+    {
+      "count": 12,
+      "key": "social"
+    },
+    {
+      "count": 8,
+      "key": "games"
+    },
+    {
+      "count": 1,
+      "key": "uncategorised"
+    }
+  ],
+  "top_licenses": [
+    {
+      "count": 305,
+      "key": "MIT"
+    },
+    {
+      "count": 190,
+      "key": "Apache-2.0"
+    },
+    {
+      "count": 92,
+      "key": "GPL-3.0"
+    },
+    {
+      "count": 45,
+      "key": "AGPL-3.0"
+    },
+    {
+      "count": 34,
+      "key": "none"
+    },
+    {
+      "count": 16,
+      "key": "MPL-2.0"
+    },
+    {
+      "count": 6,
+      "key": "BSD-3-Clause"
+    },
+    {
+      "count": 5,
+      "key": "Unlicense"
+    },
+    {
+      "count": 4,
+      "key": "GPL-2.0"
+    },
+    {
+      "count": 3,
+      "key": "EUPL-1.2"
+    }
+  ],
+  "top_stars": [
+    {
+      "name": "Clash Verge Rev",
+      "stars": 167731
+    },
+    {
+      "name": "CC Switch",
+      "stars": 164167
+    },
+    {
+      "name": "Codex",
+      "stars": 140109
+    },
+    {
+      "name": "RustDesk",
+      "stars": 137665
+    },
+    {
+      "name": "Tauri",
+      "stars": 114214
+    },
+    {
+      "name": "Deno",
+      "stars": 109094
+    },
+    {
+      "name": "Zed",
+      "stars": 97648
+    },
+    {
+      "name": "Bun",
+      "stars": 97554
+    },
+    {
+      "name": "uv",
+      "stars": 93852
+    },
+    {
+      "name": "RTK",
+      "stars": 91208
+    }
+  ],
+  "verified_build": 527
+}

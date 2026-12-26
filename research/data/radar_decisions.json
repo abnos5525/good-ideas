@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "note": "تأییدهای انسانی رادار. هر ورودی با decision=approve فقط وقتی اعمال می‌شود که مخزن در رادار امروز باشد، از گیت رد شود و ایده مقصد جای خالی داشته باشد (kind=add) یا مخزن جایگزین‌شونده را درست نام برده باشد (kind=replace). نمونه: {\"full_name\": \"owner/repo\", \"decision\": \"approve\", \"target_idea\": \"meetmind\", \"kind\": \"add\", \"replace_repo\": null, \"approved_at\": \"2026-12-27\", \"note\": \"چرا تأیید شد\"}",
+  "decisions": []
+}
