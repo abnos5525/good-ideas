@@ -104,6 +104,10 @@ results.top7b = await shot('desktop-top7-b', { scrollTo: '#top7Grid', scrollOffs
 results.econ = await shot('desktop-economics', { scrollTo: '#economics', scrollOffset: -66 });
 results.matrix = await shot('desktop-matrix', { scrollTo: '#matrix', scrollOffset: -66 });
 results.constraints = await shot('desktop-constraints', { scrollTo: '#constraints', scrollOffset: -66 });
+results.gate = await shot('desktop-gate', { scrollTo: '#gateBar', scrollOffset: -160 });
+results.radar = await shot('desktop-radar', { scrollTo: '#radar', scrollOffset: -66 });
+results.radarMid = await shot('desktop-radar-mid', { scrollTo: '#radarProposals', scrollOffset: -150 });
+results.radarEnd = await shot('desktop-radar-end', { scrollTo: '#radarRecent', scrollOffset: -150 });
 results.method = await shot('desktop-method', { scrollTo: '#sources', scrollOffset: -66 });
 results.sources = await shot('desktop-sources', { scrollTo: '#sourcesList', scrollOffset: -120 });
 results.sheetTop = await shot('desktop-sheet-top', { url: BASE + '/#idea=meetmind', wait: 1100 });
@@ -115,6 +119,9 @@ results.mHero = await shot('mobile-hero', { width: 390, height: 844, mobile: tru
 results.mCharts = await shot('mobile-charts', { width: 390, height: 844, mobile: true, scrollTo: '#barChart', scrollOffset: -150 });
 results.mTop7 = await shot('mobile-top7', { width: 390, height: 844, mobile: true, scrollTo: '#top7Grid', scrollOffset: -70 });
 results.mMatrix = await shot('mobile-matrix', { width: 390, height: 844, mobile: true, scrollTo: '#matrix', scrollOffset: -60 });
+results.mRadar = await shot('mobile-radar', { width: 390, height: 844, mobile: true, scrollTo: '#radar', scrollOffset: -60 });
+results.mRadarMid = await shot('mobile-radar-mid', { width: 390, height: 844, mobile: true, scrollTo: '#radarProposals', scrollOffset: -100 });
+results.mRadarEnd = await shot('mobile-radar-end', { width: 390, height: 844, mobile: true, scrollTo: '#radarRecent', scrollOffset: -90 });
 results.mSheet = await shot('mobile-sheet', { width: 390, height: 844, mobile: true, url: BASE + '/#idea=voice_notes', wait: 1100 });
 
 console.log('QA_RESULTS ' + JSON.stringify(results));
