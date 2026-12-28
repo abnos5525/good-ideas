@@ -57,7 +57,7 @@
       'matrixCount', 'matrixHead', 'matrixBody', 'matrixEmpty', 'clearFilters', 'constraintsGrid', 'methodSteps', 'crawlMeta',
       'crawlList', 'weightsList', 'methodNote', 'limitsList', 'sourceSearch', 'sourcesCount', 'sourcesList', 'sheetBackdrop',
       'ideaSheet', 'sheetInner', 'toast', 'printBtn', 'main', 'gateBar', 'radarWrap', 'radarStats', 'radarMeta', 'radarQueries',
-      'radarApplied', 'radarProposals', 'radarRecent', 'radarRecentMeta', 'radarSeeds', 'radarHistory', 'radarHistoryMeta', 'radarMethod',
+      'radarApplied', 'radarProposals', 'radarRecent', 'radarRecentMeta', 'radarSeeds', 'radarAiIdeas', 'radarAiMeta', 'radarHistory', 'radarHistoryMeta', 'radarMethod',
     ].forEach((id) => { dom[id] = document.getElementById(id); });
   }
 
@@ -513,6 +513,20 @@
         '<p class="seed-reason">' + esc(s.reason) + '</p>' +
       '</div>'
     )).join('') : '<p class="empty-state" style="margin:0">امروز جفت هم‌تمی میان مخازن بی‌تطابق پیدا نشد.</p>';
+
+    const ai = r.ideation || {};
+    const candidates = ai.candidates || [];
+    dom.radarAiMeta.textContent = ai.status === 'reviewed' ? faDate(ai.generated_at) + ' · یک درخواست مدل' : 'نیازمند تنظیم مدل';
+    dom.radarAiIdeas.innerHTML = candidates.length ? candidates.map((c) => {
+      const debate = c.debate || {};
+      const evidence = c.demand_evidence || [];
+      return '<section class="ai-idea-card"><div class="ai-idea-head"><h4>' + esc(c.title || 'ایده‌ی بی‌عنوان') + '</h4><strong>' + (c.score_out_of_10 == null ? '—' : esc(c.score_out_of_10)) + ' / ۱۰</strong></div>' +
+        '<p><b>مشتری:</b> ' + esc(c.customer || 'نامشخص') + ' · <b>پیشنهاد:</b> ' + esc(c.offer || 'نامشخص') + '</p>' +
+        '<p><b>MVP:</b> ' + esc(c.mvp || 'نامشخص') + ' · <b>قیمت:</b> ' + esc(c.price_toman || 'نیازمند بررسی') + '</p>' +
+        (evidence.length ? '<ul class="ai-evidence">' + evidence.slice(0, 3).map((e) => '<li>' + esc(e.claim || 'شاهد بازار') + ' · <a href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener noreferrer">منبع ↗</a></li>').join('') + '</ul>' : '') +
+        '<ul>' + [['founder','بنیان‌گذار'],['buyer','خریدار شکاک'],['engineer','مهندس'],['growth','رشد'],['investor','سرمایه‌گذار']].map(([role,label]) => debate[role] ? '<li><b>' + label + ':</b> ' + esc(debate[role]) + '</li>' : '').join('') + '</ul>' +
+        '<p class="ai-idea-verdict">' + esc(c.decision || '') + '</p></section>';
+    }).join('') : '<p class="empty-state" style="margin:0">' + (ai.status === 'needs_configuration' ? 'داوری مولد هنوز فعال نیست. برای اجرای روزانه، IDEA_API_KEY را در GitHub Secrets و IDEA_API_URL و IDEA_MODEL را در Variables ثبت کن.' : 'در این اجرا نامزد تازه‌ای برای داوری ساخته نشد.') + '</p>';
 
     const hist = (r.state && r.state.history) || [];
     const maxVal = Math.max.apply(null, hist.map((h) => h.new_today || 0).concat([1]));

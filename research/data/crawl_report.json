@@ -1,14 +1,14 @@
 {
   "crawler": "iran2027-crawler 0.2.0 (Rust, reqwest + scraper; GitHub radar)",
   "delay_ms": 1200,
-  "finished_at": "2026-12-28T17:39:03Z",
+  "finished_at": "2026-12-28T18:19:03Z",
   "github_auth": "token",
   "robots_aware": true,
   "sources": [
     {
       "bytes": 880704,
-      "elapsed_ms": 106,
-      "fetched_at": "2026-12-28T17:38:45Z",
+      "elapsed_ms": 123,
+      "fetched_at": "2026-12-28T18:18:46Z",
       "http_status": 200,
       "name": "rustyard_apps",
       "ok": true,
@@ -155,9 +155,9 @@
       "url": "https://rustyard.store/api/v1/apps.json"
     },
     {
-      "bytes": 530715,
-      "elapsed_ms": 1035,
-      "fetched_at": "2026-12-28T17:38:48Z",
+      "bytes": 530710,
+      "elapsed_ms": 25,
+      "fetched_at": "2026-12-28T18:18:48Z",
       "http_status": 200,
       "name": "github_trending_daily",
       "ok": true,
@@ -168,66 +168,66 @@
             "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
             "name": "0x0funky / agent-sprite-forge",
             "repo": "0x0funky/agent-sprite-forge",
-            "stars_text": "10,399"
+            "stars_text": "10,428"
           },
           {
             "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
             "name": "Thysrael / Horizon",
             "repo": "Thysrael/Horizon",
-            "stars_text": "22,386"
+            "stars_text": "22,408"
           },
           {
             "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
             "name": "thisnick / agent-wechat",
             "repo": "thisnick/agent-wechat",
-            "stars_text": "3,309"
+            "stars_text": "3,329"
           },
           {
             "description": "Autonomous Hacking Agent for Red Team",
             "name": "BitterSecurity / Decepticon",
             "repo": "BitterSecurity/Decepticon",
-            "stars_text": "27,452"
+            "stars_text": "27,537"
           },
           {
             "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
             "name": "NVIDIA / warp",
             "repo": "NVIDIA/warp",
-            "stars_text": "8,551"
+            "stars_text": "8,562"
           },
           {
             "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
             "name": "lusor-ai / lusor",
             "repo": "lusor-ai/lusor",
-            "stars_text": "2,399"
+            "stars_text": "2,418"
           },
           {
             "description": "Google's Operations Research tools:",
             "name": "google / or-tools",
             "repo": "google/or-tools",
-            "stars_text": "16,401"
+            "stars_text": "16,408"
           },
           {
             "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
             "name": "Panniantong / Agent-Reach",
             "repo": "Panniantong/Agent-Reach",
-            "stars_text": "128,312"
+            "stars_text": "128,344"
           },
           {
             "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
             "name": "opendatalab / MinerU",
             "repo": "opendatalab/MinerU",
-            "stars_text": "88,052"
+            "stars_text": "88,072"
           },
           {
             "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
             "name": "sergebulaev / linkedin-skills",
             "repo": "sergebulaev/linkedin-skills",
-            "stars_text": "8,692"
+            "stars_text": "8,716"
           }
         ]
       },
       "raw_file": "live/github_trending_daily.html",
-      "sha256": "978cdaaad60781152158d8cb4ea38b4502066c5c9f35877cfac9c13557ebb431",
+      "sha256": "44b43d1979fdf8ce7f2c18f021c23cb7173f08c379b36c16895cd3dde8df8247",
       "url": "https://github.com/trending"
     },
     {
@@ -237,9 +237,9 @@
       "url": "https://github.com/trending/rust?since=weekly"
     },
     {
-      "bytes": 77063,
-      "elapsed_ms": 225,
-      "fetched_at": "2026-12-28T17:38:51Z",
+      "bytes": 68713,
+      "elapsed_ms": 241,
+      "fetched_at": "2026-12-28T18:18:50Z",
       "http_status": 200,
       "name": "hn_show_hn",
       "ok": true,
@@ -261,13 +261,13 @@
         ]
       },
       "raw_file": "live/hn_show_hn.json",
-      "sha256": "c5374d7ce31a6d330b086df7d9ef811b1b9c4ff044ad9d201c67ed43d03748d9",
+      "sha256": "74a7cfd607c8ded0c176b67a1a359c98ae348f4632a7e56fd18f1f4af9bc4d11",
       "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=50"
     },
     {
-      "bytes": 44367,
-      "elapsed_ms": 26,
-      "fetched_at": "2026-12-28T17:38:52Z",
+      "bytes": 44292,
+      "elapsed_ms": 45,
+      "fetched_at": "2026-12-28T18:18:52Z",
       "http_status": 200,
       "name": "producthunt_feed",
       "ok": true,
@@ -275,9 +275,34 @@
         "count": 50,
         "entries": [
           {
-            "date": "2026-12-27T10:41:48-08:00",
-            "title": "Claude Cross-Project Messaging",
-            "url": "https://www.producthunt.com/products/claude"
+            "date": "2026-12-18T04:41:32-08:00",
+            "title": "AI Engineering from Scratch",
+            "url": "https://www.producthunt.com/products/ai-engineering-from-scratch"
+          },
+          {
+            "date": "2026-12-27T22:49:33-08:00",
+            "title": "Willow Notetaker for iOS",
+            "url": "https://www.producthunt.com/products/willow-voice"
+          },
+          {
+            "date": "2026-12-17T06:44:32-08:00",
+            "title": "World Model for Agentic Commerce",
+            "url": "https://www.producthunt.com/products/gordon-world-model"
+          },
+          {
+            "date": "2026-12-18T06:19:03-08:00",
+            "title": "NotClass",
+            "url": "https://www.producthunt.com/products/notclass"
+          },
+          {
+            "date": "2026-12-27T14:42:07-08:00",
+            "title": "Grind",
+            "url": "https://www.producthunt.com/products/grind-4"
+          },
+          {
+            "date": "2026-12-21T13:16:29-08:00",
+            "title": "Lanes by Polylane",
+            "url": "https://www.producthunt.com/products/polylane"
           },
           {
             "date": "2026-09-23T02:11:32-07:00",
@@ -290,44 +315,24 @@
             "url": "https://www.producthunt.com/products/conjuro"
           },
           {
-            "date": "2026-12-27T22:49:33-08:00",
-            "title": "Willow Notetaker for iOS",
-            "url": "https://www.producthunt.com/products/willow-voice"
-          },
-          {
-            "date": "2026-12-27T14:42:07-08:00",
-            "title": "Grind",
-            "url": "https://www.producthunt.com/products/grind-4"
-          },
-          {
-            "date": "2026-12-18T06:19:03-08:00",
-            "title": "NotClass",
-            "url": "https://www.producthunt.com/products/notclass"
-          },
-          {
-            "date": "2026-12-17T06:44:32-08:00",
-            "title": "World Model for Agentic Commerce",
-            "url": "https://www.producthunt.com/products/gordon-world-model"
-          },
-          {
-            "date": "2026-12-18T04:41:32-08:00",
-            "title": "AI Engineering from Scratch",
-            "url": "https://www.producthunt.com/products/ai-engineering-from-scratch"
-          },
-          {
             "date": "2026-12-27T04:51:26-08:00",
             "title": "visiongrep",
             "url": "https://www.producthunt.com/products/visiongrep"
           },
           {
-            "date": "2026-12-21T13:16:29-08:00",
-            "title": "Lanes by Polylane",
-            "url": "https://www.producthunt.com/products/polylane"
+            "date": "2026-12-27T10:41:48-08:00",
+            "title": "Claude Cross-Project Messaging",
+            "url": "https://www.producthunt.com/products/claude"
           },
           {
             "date": "2026-12-27T22:19:57-08:00",
             "title": "ZigZag",
             "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df"
+          },
+          {
+            "date": "2026-12-26T00:41:55-08:00",
+            "title": "T3 Code v0.1.18",
+            "url": "https://www.producthunt.com/products/t3-code"
           },
           {
             "date": "2026-12-26T20:13:34-08:00",
@@ -340,9 +345,14 @@
             "url": "https://www.producthunt.com/products/whatthefuck-in"
           },
           {
-            "date": "2026-12-26T00:41:59-08:00",
-            "title": "Reverse API Engineer",
-            "url": "https://www.producthunt.com/products/reverse-api-engineer"
+            "date": "2026-12-26T00:33:41-08:00",
+            "title": "KineForge Walker",
+            "url": "https://www.producthunt.com/products/kineforge-walker"
+          },
+          {
+            "date": "2026-12-15T06:40:36-08:00",
+            "title": "Canva Dream Lab",
+            "url": "https://www.producthunt.com/products/canva"
           },
           {
             "date": "2026-12-26T21:57:05-08:00",
@@ -355,24 +365,14 @@
             "url": "https://www.producthunt.com/products/traversal-remote-desktop"
           },
           {
-            "date": "2026-12-26T00:33:41-08:00",
-            "title": "KineForge Walker",
-            "url": "https://www.producthunt.com/products/kineforge-walker"
-          },
-          {
-            "date": "2026-12-15T06:40:36-08:00",
-            "title": "Canva Dream Lab",
-            "url": "https://www.producthunt.com/products/canva"
+            "date": "2026-12-26T00:41:59-08:00",
+            "title": "Reverse API Engineer",
+            "url": "https://www.producthunt.com/products/reverse-api-engineer"
           },
           {
             "date": "2026-12-26T10:28:51-08:00",
             "title": "Learning Loop Lab",
             "url": "https://www.producthunt.com/products/learning-loop-lab"
-          },
-          {
-            "date": "2026-12-26T00:41:55-08:00",
-            "title": "T3 Code v0.1.18",
-            "url": "https://www.producthunt.com/products/t3-code"
           },
           {
             "date": "2026-12-26T00:17:42-08:00",
@@ -390,19 +390,24 @@
             "url": "https://www.producthunt.com/products/product-hunt-wrapped-2025"
           },
           {
+            "date": "2026-12-25T04:39:59-08:00",
+            "title": "Google Flow Agent",
+            "url": "https://www.producthunt.com/products/google-flow"
+          },
+          {
             "date": "2026-12-22T20:26:12-08:00",
             "title": "Second Brain for AI 4.2",
             "url": "https://www.producthunt.com/products/second-brain-cloudflare"
           },
           {
-            "date": "2026-12-23T11:42:12-08:00",
-            "title": "Vercel Racing Club",
-            "url": "https://www.producthunt.com/products/vercel"
-          },
-          {
             "date": "2026-12-21T12:51:09-08:00",
             "title": "GPT-6.2 Cyber",
             "url": "https://www.producthunt.com/products/openai"
+          },
+          {
+            "date": "2026-12-23T11:42:12-08:00",
+            "title": "Vercel Racing Club",
+            "url": "https://www.producthunt.com/products/vercel"
           },
           {
             "date": "2026-12-15T09:55:40-08:00",
@@ -430,9 +435,14 @@
             "url": "https://www.producthunt.com/products/thinkrail"
           },
           {
-            "date": "2026-12-25T04:39:59-08:00",
-            "title": "Google Flow Agent",
-            "url": "https://www.producthunt.com/products/google-flow"
+            "date": "2026-12-24T05:52:45-08:00",
+            "title": "Apps in ElevenCreative",
+            "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs"
+          },
+          {
+            "date": "2026-12-15T07:10:23-08:00",
+            "title": "Hunted Space 3",
+            "url": "https://www.producthunt.com/products/hunted-space"
           },
           {
             "date": "2026-12-24T08:55:54-08:00",
@@ -440,9 +450,14 @@
             "url": "https://www.producthunt.com/products/comilla"
           },
           {
-            "date": "2026-12-15T07:10:23-08:00",
-            "title": "Hunted Space 3",
-            "url": "https://www.producthunt.com/products/hunted-space"
+            "date": "2026-12-16T09:46:47-08:00",
+            "title": "LangChain raven-1",
+            "url": "https://www.producthunt.com/products/langchain"
+          },
+          {
+            "date": "2026-12-14T06:08:15-08:00",
+            "title": "Pushary for Partners",
+            "url": "https://www.producthunt.com/products/pushary"
           },
           {
             "date": "2026-12-17T22:16:02-08:00",
@@ -455,21 +470,6 @@
             "url": "https://www.producthunt.com/products/vercel"
           },
           {
-            "date": "2026-12-16T09:46:47-08:00",
-            "title": "LangChain raven-1",
-            "url": "https://www.producthunt.com/products/langchain"
-          },
-          {
-            "date": "2026-12-24T05:52:45-08:00",
-            "title": "Apps in ElevenCreative",
-            "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs"
-          },
-          {
-            "date": "2026-12-14T06:08:15-08:00",
-            "title": "Pushary for Partners",
-            "url": "https://www.producthunt.com/products/pushary"
-          },
-          {
             "date": "2026-12-24T19:25:06-08:00",
             "title": "Neutrino-2",
             "url": "https://www.producthunt.com/products/neutrino-2"
@@ -477,13 +477,13 @@
         ]
       },
       "raw_file": "live/producthunt_feed.xml",
-      "sha256": "7db01b3913bd242b18ef99b272a8450d0eb44885fd93af593a996f813dc8bec9",
+      "sha256": "2a9f86d89bb616ed9ceef18edf1394a575f4a786dd17f77cd8c9ef5df5210fe9",
       "url": "https://www.producthunt.com/feed"
     },
     {
       "bytes": 33739,
-      "elapsed_ms": 22,
-      "fetched_at": "2026-12-28T17:38:53Z",
+      "elapsed_ms": 37,
+      "fetched_at": "2026-12-28T18:18:53Z",
       "http_status": 404,
       "name": "indiehackers_feed",
       "ok": false,
@@ -491,14 +491,14 @@
         "error": "http_404"
       },
       "raw_file": null,
-      "sha256": "548c35c454db93e9f22e2a12cc52b6135232edb091baab577a860436ffb8719a",
+      "sha256": "0a175ee594bb0b8bf40eb9c10863692c2aadc731159321c17f9333f66428f510",
       "url": "https://www.indiehackers.com/feed.xml"
     },
     {
       "auth": "token",
       "bytes": 163945,
-      "elapsed_ms": 768,
-      "fetched_at": "2026-12-28T17:38:55Z",
+      "elapsed_ms": 697,
+      "fetched_at": "2026-12-28T18:18:55Z",
       "http_status": 200,
       "name": "github_radar_rising",
       "ok": true,
@@ -510,14 +510,14 @@
             "created_at": "2026-12-02T18:09:07Z",
             "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
             "fork": false,
-            "forks": 3141,
+            "forks": 3142,
             "full_name": "wrong-nebula/sculta",
             "homepage": null,
             "language": "Rust",
             "license": "MIT",
             "open_issues": 274,
-            "pushed_at": "2026-12-28T17:24:14Z",
-            "stars": 41078,
+            "pushed_at": "2026-12-28T18:04:10Z",
+            "stars": 41102,
             "topics": [
               "3d",
               "3mf",
@@ -535,14 +535,14 @@
             "created_at": "2026-12-17T15:10:54Z",
             "description": null,
             "fork": false,
-            "forks": 2920,
+            "forks": 2921,
             "full_name": "anthropics/rattle",
             "homepage": null,
             "language": "Rust",
             "license": "Apache-2.0",
             "open_issues": 742,
             "pushed_at": "2026-12-17T18:59:46Z",
-            "stars": 34052,
+            "stars": 34062,
             "topics": [],
             "url": "https://github.com/anthropics/rattle"
           },
@@ -551,14 +551,14 @@
             "created_at": "2026-12-24T22:29:12Z",
             "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
             "fork": false,
-            "forks": 1100,
+            "forks": 1103,
             "full_name": "fursonek/smooth",
             "homepage": null,
             "language": "Rust",
             "license": "GPL-3.0",
-            "open_issues": 1213,
+            "open_issues": 1218,
             "pushed_at": "2026-12-28T14:06:34Z",
-            "stars": 10340,
+            "stars": 10382,
             "topics": [],
             "url": "https://github.com/fursonek/smooth"
           },
@@ -574,7 +574,7 @@
             "license": "Apache-2.0",
             "open_issues": 89,
             "pushed_at": "2026-12-26T19:05:48Z",
-            "stars": 7093,
+            "stars": 7094,
             "topics": [],
             "url": "https://github.com/sai2fast/zword"
           },
@@ -590,7 +590,7 @@
             "license": "Apache-2.0",
             "open_issues": 33,
             "pushed_at": "2026-12-28T14:42:09Z",
-            "stars": 6854,
+            "stars": 6859,
             "topics": [
               "claude-code",
               "codex",
@@ -627,7 +627,7 @@
             "license": "Apache-2.0",
             "open_issues": 72,
             "pushed_at": "2026-12-01T22:52:24Z",
-            "stars": 4297,
+            "stars": 4298,
             "topics": [],
             "url": "https://github.com/openai/mcpfs"
           },
@@ -636,14 +636,14 @@
             "created_at": "2026-12-08T23:15:03Z",
             "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
             "fork": false,
-            "forks": 400,
+            "forks": 401,
             "full_name": "stencil-hq/tern",
             "homepage": "https://stencil.so/tern",
             "language": "Rust",
             "license": "MIT",
-            "open_issues": 772,
-            "pushed_at": "2026-12-28T17:18:20Z",
-            "stars": 3459,
+            "open_issues": 779,
+            "pushed_at": "2026-12-28T18:16:20Z",
+            "stars": 3461,
             "topics": [
               "ai-agents",
               "cross-platform",
@@ -669,7 +669,7 @@
             "license": "MIT",
             "open_issues": 16,
             "pushed_at": "2026-12-28T12:24:56Z",
-            "stars": 2910,
+            "stars": 2912,
             "topics": [
               "ai",
               "ai-agents",
@@ -714,9 +714,9 @@
             "homepage": null,
             "language": "Rust",
             "license": "GPL-3.0",
-            "open_issues": 930,
+            "open_issues": 931,
             "pushed_at": "2026-12-26T16:20:23Z",
-            "stars": 2758,
+            "stars": 2762,
             "topics": [],
             "url": "https://github.com/larp-more-better/larp-more-better"
           },
@@ -732,7 +732,7 @@
             "license": "GPL-3.0",
             "open_issues": 6,
             "pushed_at": "2026-12-28T17:02:51Z",
-            "stars": 2560,
+            "stars": 2565,
             "topics": [
               "animated-wallpaper",
               "cubism",
@@ -763,9 +763,9 @@
             "homepage": "https://hyperbox.email",
             "language": "Rust",
             "license": "GPL-3.0",
-            "open_issues": 162,
+            "open_issues": 163,
             "pushed_at": "2026-12-28T15:47:43Z",
-            "stars": 2550,
+            "stars": 2554,
             "topics": [
               "calendar",
               "desktop-app",
@@ -795,9 +795,9 @@
             "homepage": "https://apps.microsoft.com/detail/9P2959VB9726",
             "language": "Rust",
             "license": "MIT",
-            "open_issues": 25,
+            "open_issues": 29,
             "pushed_at": "2026-12-28T16:23:22Z",
-            "stars": 2374,
+            "stars": 2375,
             "topics": [
               "arm64",
               "customization",
@@ -831,8 +831,8 @@
             "language": "Rust",
             "license": "NOASSERTION",
             "open_issues": 156,
-            "pushed_at": "2026-12-28T17:38:29Z",
-            "stars": 2259,
+            "pushed_at": "2026-12-28T18:16:35Z",
+            "stars": 2261,
             "topics": [
               "driver",
               "gpu",
@@ -855,9 +855,9 @@
             "homepage": "https://anoma.ly/darkline",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 56,
-            "pushed_at": "2026-12-28T17:24:39Z",
-            "stars": 2027,
+            "open_issues": 50,
+            "pushed_at": "2026-12-28T18:14:40Z",
+            "stars": 2031,
             "topics": [],
             "url": "https://github.com/anomalyco/darkline"
           },
@@ -873,7 +873,7 @@
             "license": "Apache-2.0",
             "open_issues": 5,
             "pushed_at": "2026-12-28T13:01:30Z",
-            "stars": 1951,
+            "stars": 1952,
             "topics": [
               "ai-agents",
               "entity-extraction",
@@ -903,7 +903,7 @@
             "license": "MIT",
             "open_issues": 56,
             "pushed_at": "2026-12-28T12:49:01Z",
-            "stars": 1896,
+            "stars": 1898,
             "topics": [
               "ai-agents",
               "app-store",
@@ -940,7 +940,7 @@
             "license": "Apache-2.0",
             "open_issues": 8,
             "pushed_at": "2026-12-23T00:39:37Z",
-            "stars": 1806,
+            "stars": 1807,
             "topics": [
               "3d",
               "3d-modeling",
@@ -971,8 +971,8 @@
             "language": "Rust",
             "license": "NOASSERTION",
             "open_issues": 45,
-            "pushed_at": "2026-12-28T17:22:52Z",
-            "stars": 1713,
+            "pushed_at": "2026-12-28T18:08:05Z",
+            "stars": 1717,
             "topics": [],
             "url": "https://github.com/anomalyco/baku"
           },
@@ -981,14 +981,14 @@
             "created_at": "2026-12-04T00:10:37Z",
             "description": "A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.",
             "fork": false,
-            "forks": 260,
+            "forks": 261,
             "full_name": "igorsyrbu/openboard",
             "homepage": "https://igorsyrbu.github.io/openboard/",
             "language": "Rust",
             "license": "MIT",
             "open_issues": 88,
             "pushed_at": "2026-12-27T23:27:22Z",
-            "stars": 1693,
+            "stars": 1702,
             "topics": [],
             "url": "https://github.com/igorsyrbu/openboard"
           },
@@ -997,14 +997,14 @@
             "created_at": "2026-12-02T18:00:25Z",
             "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
             "fork": false,
-            "forks": 184,
+            "forks": 185,
             "full_name": "VRonGitHub/RustCord",
             "homepage": "https://rustcord.app/",
             "language": "Rust",
             "license": "NOASSERTION",
-            "open_issues": 93,
+            "open_issues": 94,
             "pushed_at": "2026-12-28T13:11:32Z",
-            "stars": 1482,
+            "stars": 1483,
             "topics": [
               "desktop-app",
               "discord",
@@ -1030,9 +1030,9 @@
             "homepage": "https://discord.gg/bDVydgSKPv",
             "language": "Rust",
             "license": "NOASSERTION",
-            "open_issues": 171,
+            "open_issues": 176,
             "pushed_at": "2026-12-27T01:59:46Z",
-            "stars": 1478,
+            "stars": 1480,
             "topics": [],
             "url": "https://github.com/renzyxreal/WacOS"
           },
@@ -1080,7 +1080,7 @@
             "license": "MIT",
             "open_issues": 11,
             "pushed_at": "2026-12-28T13:35:22Z",
-            "stars": 1304,
+            "stars": 1311,
             "topics": [
               "adobe-acrobat",
               "adobe-acrobat-alternative",
@@ -1117,7 +1117,7 @@
             "license": "MPL-2.0",
             "open_issues": 0,
             "pushed_at": "2026-12-27T09:23:15Z",
-            "stars": 1274,
+            "stars": 1278,
             "topics": [],
             "url": "https://github.com/xirtus/Mapsynth"
           },
@@ -1132,7 +1132,7 @@
             "language": "Rust",
             "license": "GPL-3.0",
             "open_issues": 5,
-            "pushed_at": "2026-12-28T17:30:42Z",
+            "pushed_at": "2026-12-28T17:48:35Z",
             "stars": 1256,
             "topics": [
               "ai-agents",
@@ -1186,9 +1186,9 @@
             "homepage": "https://sujalx77.github.io/Rustyrar/",
             "language": "Rust",
             "license": "MIT",
-            "open_issues": 4,
-            "pushed_at": "2026-12-28T17:37:38Z",
-            "stars": 1148,
+            "open_issues": 1,
+            "pushed_at": "2026-12-28T18:12:22Z",
+            "stars": 1151,
             "topics": [
               "7zip",
               "desktop-app",
@@ -1227,7 +1227,7 @@
             "language": "Rust",
             "license": "AGPL-3.0",
             "open_issues": 71,
-            "pushed_at": "2026-12-28T17:36:48Z",
+            "pushed_at": "2026-12-28T18:00:43Z",
             "stars": 1106,
             "topics": [
               "ai-agents",
@@ -1254,18 +1254,18 @@
             "url": "https://github.com/daugf2527/maiyulao-cad"
           }
         ],
-        "total_count": 2369
+        "total_count": 2370
       },
       "query": "language:Rust stars:>=60 created:>2026-11-28",
       "raw_file": "live/github_radar_rising.json",
-      "sha256": "03b4c12646666c17baa180454f2158b87d721ae794a9819d7eb1ed78602195b1",
+      "sha256": "08a4b8daeb2db35e036e4cf67c229bef55a53f770302f7920a47f102c2f98453",
       "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D60+created%3A%3E2026-11-28&sort=stars&order=desc&per_page=30"
     },
     {
       "auth": "token",
-      "bytes": 163457,
-      "elapsed_ms": 878,
-      "fetched_at": "2026-12-28T17:38:57Z",
+      "bytes": 163455,
+      "elapsed_ms": 822,
+      "fetched_at": "2026-12-28T18:18:57Z",
       "http_status": 200,
       "name": "github_radar_modern",
       "ok": true,
@@ -1277,14 +1277,14 @@
             "created_at": "2026-09-30T13:37:48Z",
             "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
             "fork": false,
-            "forks": 14892,
+            "forks": 14894,
             "full_name": "storytold/photocraft",
             "homepage": "https://getartcraft.com/apps/photocraft",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 8930,
-            "pushed_at": "2026-12-28T17:18:17Z",
-            "stars": 86496,
+            "open_issues": 8925,
+            "pushed_at": "2026-12-28T18:11:24Z",
+            "stars": 86505,
             "topics": [
               "art",
               "image-editing",
@@ -1301,14 +1301,14 @@
             "created_at": "2026-10-31T14:50:00Z",
             "description": "Craft Anything: understand how any software works, and craft your own.",
             "fork": false,
-            "forks": 11043,
+            "forks": 11044,
             "full_name": "storytold/craft-anything",
             "homepage": "",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 733,
-            "pushed_at": "2026-12-28T16:57:12Z",
-            "stars": 56642,
+            "open_issues": 736,
+            "pushed_at": "2026-12-28T18:02:10Z",
+            "stars": 56652,
             "topics": [],
             "url": "https://github.com/storytold/craft-anything"
           },
@@ -1317,14 +1317,14 @@
             "created_at": "2026-10-12T12:11:07Z",
             "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
             "fork": false,
-            "forks": 1342,
+            "forks": 1343,
             "full_name": "Ray-lea/Argus",
             "homepage": "https://argustask.com",
             "language": "Rust",
             "license": "AGPL-3.0",
-            "open_issues": 252,
+            "open_issues": 253,
             "pushed_at": "2026-12-28T04:27:09Z",
-            "stars": 41498,
+            "stars": 41535,
             "topics": [
               "gpui",
               "process-manager",
@@ -1341,14 +1341,14 @@
             "created_at": "2026-12-02T18:09:07Z",
             "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
             "fork": false,
-            "forks": 3141,
+            "forks": 3142,
             "full_name": "wrong-nebula/sculta",
             "homepage": null,
             "language": "Rust",
             "license": "MIT",
             "open_issues": 274,
-            "pushed_at": "2026-12-28T17:24:14Z",
-            "stars": 41078,
+            "pushed_at": "2026-12-28T18:04:10Z",
+            "stars": 41103,
             "topics": [
               "3d",
               "3mf",
@@ -1366,14 +1366,14 @@
             "created_at": "2026-12-17T15:10:54Z",
             "description": null,
             "fork": false,
-            "forks": 2920,
+            "forks": 2921,
             "full_name": "anthropics/rattle",
             "homepage": null,
             "language": "Rust",
             "license": "Apache-2.0",
             "open_issues": 742,
             "pushed_at": "2026-12-17T18:59:46Z",
-            "stars": 34053,
+            "stars": 34062,
             "topics": [],
             "url": "https://github.com/anthropics/rattle"
           },
@@ -1389,7 +1389,7 @@
             "license": "AGPL-3.0",
             "open_issues": 467,
             "pushed_at": "2026-12-28T14:14:46Z",
-            "stars": 30129,
+            "stars": 30131,
             "topics": [
               "ffmpeg",
               "free-video-editor",
@@ -1414,14 +1414,14 @@
             "created_at": "2026-11-08T17:57:47Z",
             "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
             "fork": false,
-            "forks": 1172,
+            "forks": 1173,
             "full_name": "Koimsurai/Arke",
             "homepage": "https://arke.page",
             "language": "Rust",
             "license": "AGPL-3.0",
             "open_issues": 871,
             "pushed_at": "2026-12-28T07:03:37Z",
-            "stars": 29752,
+            "stars": 29767,
             "topics": [
               "file-explorer",
               "file-manager",
@@ -1437,7 +1437,7 @@
             "created_at": "2026-07-14T20:04:23Z",
             "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
             "fork": false,
-            "forks": 5332,
+            "forks": 5331,
             "full_name": "xai-org/grok-build",
             "homepage": null,
             "language": "Rust",
@@ -1460,7 +1460,7 @@
             "license": "GPL-3.0",
             "open_issues": 178,
             "pushed_at": "2026-12-28T04:35:05Z",
-            "stars": 27766,
+            "stars": 27770,
             "topics": [
               "bittorrent-client",
               "debrid",
@@ -1490,13 +1490,13 @@
             "created_at": "2026-08-10T13:20:30Z",
             "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
             "fork": false,
-            "forks": 774,
+            "forks": 775,
             "full_name": "lexmount/moli",
             "homepage": "https://browser.lexmount.com",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 1465,
-            "pushed_at": "2026-12-28T17:27:33Z",
+            "open_issues": 1466,
+            "pushed_at": "2026-12-28T17:53:56Z",
             "stars": 25646,
             "topics": [
               "ai-agents",
@@ -1523,14 +1523,14 @@
             "created_at": "2026-11-07T19:58:59Z",
             "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
             "fork": false,
-            "forks": 1519,
+            "forks": 1523,
             "full_name": "gelenmedya/rustyfiles",
             "homepage": "https://rustyfiles.com",
             "language": "Rust",
             "license": "MIT",
-            "open_issues": 1540,
-            "pushed_at": "2026-12-28T17:36:03Z",
-            "stars": 25260,
+            "open_issues": 1544,
+            "pushed_at": "2026-12-28T18:17:06Z",
+            "stars": 25293,
             "topics": [
               "archive-manager",
               "desktop-app",
@@ -1560,14 +1560,14 @@
             "created_at": "2026-09-30T13:39:37Z",
             "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
             "fork": false,
-            "forks": 8251,
+            "forks": 8252,
             "full_name": "storytold/pdfcraft",
             "homepage": "https://getartcraft.com/apps/pdfcraft",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 4902,
+            "open_issues": 4908,
             "pushed_at": "2026-12-28T16:53:22Z",
-            "stars": 24771,
+            "stars": 24777,
             "topics": [
               "document-processing",
               "documents",
@@ -1606,8 +1606,8 @@
             "homepage": "https://firecrawl.github.io/anydoc/",
             "language": "Rust",
             "license": "MIT",
-            "open_issues": 158,
-            "pushed_at": "2026-11-18T20:15:51Z",
+            "open_issues": 159,
+            "pushed_at": "2026-12-28T17:45:20Z",
             "stars": 24113,
             "topics": [],
             "url": "https://github.com/firecrawl/anydoc"
@@ -1617,14 +1617,14 @@
             "created_at": "2026-10-07T18:57:48Z",
             "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
             "fork": false,
-            "forks": 3445,
+            "forks": 3447,
             "full_name": "tangency-labs/solidcraft",
             "homepage": "https://solidcraft.io",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 8782,
-            "pushed_at": "2026-12-28T17:38:24Z",
-            "stars": 23291,
+            "open_issues": 8810,
+            "pushed_at": "2026-12-28T18:18:48Z",
+            "stars": 23295,
             "topics": [
               "3d-modeling",
               "brep",
@@ -1643,14 +1643,14 @@
             "created_at": "2026-09-30T13:41:20Z",
             "description": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
             "fork": false,
-            "forks": 7993,
+            "forks": 7994,
             "full_name": "storytold/filmcraft",
             "homepage": "https://getartcraft.com/apps/filmcraft",
             "language": "Rust",
             "license": "Apache-2.0",
             "open_issues": 3145,
             "pushed_at": "2026-12-28T11:13:41Z",
-            "stars": 20441,
+            "stars": 20442,
             "topics": [
               "art",
               "rust",
@@ -1671,9 +1671,9 @@
             "homepage": "https://getartcraft.com/apps/wordcraft",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 4722,
+            "open_issues": 4728,
             "pushed_at": "2026-12-28T14:35:47Z",
-            "stars": 19794,
+            "stars": 19795,
             "topics": [],
             "url": "https://github.com/storytold/wordcraft"
           },
@@ -1682,14 +1682,14 @@
             "created_at": "2026-11-02T16:11:30Z",
             "description": "Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.",
             "fork": false,
-            "forks": 985,
+            "forks": 986,
             "full_name": "libracoder/kiri",
             "homepage": "https://runkiri.com",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 111,
-            "pushed_at": "2026-12-28T17:38:35Z",
-            "stars": 19545,
+            "open_issues": 109,
+            "pushed_at": "2026-12-28T18:05:01Z",
+            "stars": 19551,
             "topics": [
               "containers",
               "docker",
@@ -1706,14 +1706,14 @@
             "created_at": "2026-09-03T14:33:38Z",
             "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
             "fork": false,
-            "forks": 1473,
+            "forks": 1474,
             "full_name": "kajisho5/ffmpeg-skill",
             "homepage": "https://kajisho5.github.io/ffmpeg-skill/",
             "language": "Rust",
             "license": "MIT",
             "open_issues": 2,
             "pushed_at": "2026-12-28T01:26:13Z",
-            "stars": 19017,
+            "stars": 19018,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -1743,14 +1743,14 @@
             "created_at": "2026-11-17T14:27:06Z",
             "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
             "fork": false,
-            "forks": 1147,
+            "forks": 1151,
             "full_name": "HuhDept/WinRust",
             "homepage": "",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 375,
-            "pushed_at": "2026-12-28T15:06:25Z",
-            "stars": 18956,
+            "open_issues": 385,
+            "pushed_at": "2026-12-28T17:52:03Z",
+            "stars": 18989,
             "topics": [],
             "url": "https://github.com/HuhDept/WinRust"
           },
@@ -1765,8 +1765,8 @@
             "language": "Rust",
             "license": "MIT",
             "open_issues": 64,
-            "pushed_at": "2026-12-28T17:38:43Z",
-            "stars": 18639,
+            "pushed_at": "2026-12-28T17:45:40Z",
+            "stars": 18641,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -1796,14 +1796,14 @@
             "created_at": "2026-09-30T14:09:27Z",
             "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
             "fork": false,
-            "forks": 6427,
+            "forks": 6428,
             "full_name": "storytold/lightcraft",
             "homepage": "https://getartcraft.com/apps/lightcraft",
             "language": "Rust",
             "license": "Apache-2.0",
             "open_issues": 1817,
-            "pushed_at": "2026-12-28T17:26:30Z",
-            "stars": 17392,
+            "pushed_at": "2026-12-28T18:09:33Z",
+            "stars": 17395,
             "topics": [
               "art",
               "photography",
@@ -1824,9 +1824,9 @@
             "homepage": "https://rscode.app",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 581,
+            "open_issues": 582,
             "pushed_at": "2026-12-28T13:28:09Z",
-            "stars": 16693,
+            "stars": 16698,
             "topics": [],
             "url": "https://github.com/rokartur/rscode"
           },
@@ -1840,9 +1840,9 @@
             "homepage": "https://playhorizon.dev",
             "language": "Rust",
             "license": "LGPL-3.0",
-            "open_issues": 489,
+            "open_issues": 496,
             "pushed_at": "2026-12-28T17:26:34Z",
-            "stars": 16251,
+            "stars": 16252,
             "topics": [
               "game-engine",
               "gamedev",
@@ -1890,9 +1890,9 @@
             "homepage": "",
             "language": "Rust",
             "license": "MIT",
-            "open_issues": 14,
-            "pushed_at": "2026-12-28T17:38:49Z",
-            "stars": 15184,
+            "open_issues": 9,
+            "pushed_at": "2026-12-28T18:15:34Z",
+            "stars": 15189,
             "topics": [],
             "url": "https://github.com/anomalyco/rune"
           },
@@ -1908,7 +1908,7 @@
             "license": "Apache-2.0",
             "open_issues": 122,
             "pushed_at": "2026-12-27T21:39:07Z",
-            "stars": 14750,
+            "stars": 14751,
             "topics": [],
             "url": "https://github.com/pollen-robotics/microduck"
           },
@@ -1923,7 +1923,7 @@
             "language": "Rust",
             "license": "NOASSERTION",
             "open_issues": 226,
-            "pushed_at": "2026-12-28T17:31:05Z",
+            "pushed_at": "2026-12-28T18:07:41Z",
             "stars": 13146,
             "topics": [],
             "url": "https://github.com/hydra-db/hydradb"
@@ -1938,7 +1938,7 @@
             "homepage": "https://spotifast.rocks/",
             "language": "Rust",
             "license": "MIT",
-            "open_issues": 301,
+            "open_issues": 300,
             "pushed_at": "2026-12-28T14:41:14Z",
             "stars": 12825,
             "topics": [
@@ -1966,14 +1966,14 @@
             "created_at": "2026-09-30T13:43:03Z",
             "description": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
             "fork": false,
-            "forks": 5935,
+            "forks": 5936,
             "full_name": "storytold/vectorcraft",
             "homepage": "https://getartcraft.com/apps/vectorcraft",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 1194,
+            "open_issues": 1218,
             "pushed_at": "2026-12-28T17:03:15Z",
-            "stars": 12809,
+            "stars": 12812,
             "topics": [
               "art",
               "rust",
@@ -1989,14 +1989,14 @@
       },
       "query": "language:Rust stars:>=300 created:>2026-07-01",
       "raw_file": "live/github_radar_modern.json",
-      "sha256": "3a39d5d5b1945f07f13cec7583a7832ff38e5b2520146b8cb0275fd6a61b1963",
+      "sha256": "e7204ec83cc4a731f503068a6ea6f3db1658f84373daab203d8c4e6b42f3d78f",
       "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D300+created%3A%3E2026-07-01&sort=stars&order=desc&per_page=30"
     },
     {
       "auth": "token",
       "bytes": 165833,
-      "elapsed_ms": 1039,
-      "fetched_at": "2026-12-28T17:39:00Z",
+      "elapsed_ms": 983,
+      "fetched_at": "2026-12-28T18:19:00Z",
       "http_status": 200,
       "name": "github_radar_ai",
       "ok": true,
@@ -2008,14 +2008,14 @@
             "created_at": "2025-11-16T01:52:04Z",
             "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
             "fork": false,
-            "forks": 8102,
+            "forks": 8103,
             "full_name": "pbakaus/impeccable",
             "homepage": "https://impeccable.style",
             "language": "Rust",
             "license": "Apache-2.0",
             "open_issues": 76,
             "pushed_at": "2026-12-28T17:34:33Z",
-            "stars": 132089,
+            "stars": 132101,
             "topics": [
               "agent-skills",
               "ai",
@@ -2074,7 +2074,7 @@
             "license": "Apache-2.0",
             "open_issues": 728,
             "pushed_at": "2026-12-25T17:30:48Z",
-            "stars": 58321,
+            "stars": 58322,
             "topics": [
               "acp",
               "ai",
@@ -2095,7 +2095,7 @@
             "license": "Apache-2.0",
             "open_issues": 656,
             "pushed_at": "2026-12-05T21:06:12Z",
-            "stars": 56733,
+            "stars": 56735,
             "topics": [
               "agent",
               "agent-orchestration",
@@ -2123,14 +2123,14 @@
             "created_at": "2022-03-31T23:19:12Z",
             "description": "ArtCraft is an intentional crafting engine for artists, designers, and filmmakers",
             "fork": false,
-            "forks": 6707,
+            "forks": 6709,
             "full_name": "storytold/artcraft",
             "homepage": "https://getartcraft.com",
             "language": "Rust",
             "license": "Apache-2.0",
             "open_issues": 1019,
             "pushed_at": "2026-12-28T01:29:22Z",
-            "stars": 44438,
+            "stars": 44441,
             "topics": [
               "3d-graphics",
               "ai",
@@ -2145,14 +2145,14 @@
             "created_at": "2026-04-29T03:00:36Z",
             "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
             "fork": false,
-            "forks": 3132,
+            "forks": 3133,
             "full_name": "t8y2/dbx",
             "homepage": "https://dbxio.com",
             "language": "Rust",
             "license": "Apache-2.0",
             "open_issues": 2167,
             "pushed_at": "2026-12-28T17:08:50Z",
-            "stars": 34840,
+            "stars": 34841,
             "topics": [
               "ai",
               "cli",
@@ -2187,7 +2187,7 @@
             "license": "Apache-2.0",
             "open_issues": 1082,
             "pushed_at": "2026-12-27T19:19:22Z",
-            "stars": 33932,
+            "stars": 33933,
             "topics": [
               "agent",
               "agentic",
@@ -2254,7 +2254,7 @@
             "license": "Apache-2.0",
             "open_issues": 1088,
             "pushed_at": "2026-12-25T21:08:18Z",
-            "stars": 29969,
+            "stars": 29970,
             "topics": [
               "agents",
               "ai",
@@ -2277,7 +2277,7 @@
             "license": "MIT",
             "open_issues": 1639,
             "pushed_at": "2026-12-28T03:26:44Z",
-            "stars": 24209,
+            "stars": 24210,
             "topics": [
               "ai",
               "ai-agent",
@@ -2368,8 +2368,8 @@
             "language": "Rust",
             "license": "NOASSERTION",
             "open_issues": 1494,
-            "pushed_at": "2026-12-28T17:37:34Z",
-            "stars": 21809,
+            "pushed_at": "2026-12-28T18:16:39Z",
+            "stars": 21811,
             "topics": [
               "agentic-analytics",
               "agents",
@@ -2427,8 +2427,8 @@
             "homepage": "https://iii.dev",
             "language": "Rust",
             "license": null,
-            "open_issues": 134,
-            "pushed_at": "2026-12-28T14:12:46Z",
+            "open_issues": 135,
+            "pushed_at": "2026-12-28T17:49:03Z",
             "stars": 19005,
             "topics": [
               "agents",
@@ -2581,7 +2581,7 @@
             "license": "MIT",
             "open_issues": 197,
             "pushed_at": "2026-12-01T23:38:29Z",
-            "stars": 8562,
+            "stars": 8563,
             "topics": [
               "ai",
               "cross-platform",
@@ -2605,7 +2605,7 @@
             "license": "MIT",
             "open_issues": 27,
             "pushed_at": "2026-12-28T11:21:26Z",
-            "stars": 8117,
+            "stars": 8121,
             "topics": [
               "agent",
               "agent-team",
@@ -2635,13 +2635,13 @@
             "created_at": "2024-03-09T12:42:06Z",
             "description": "A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.",
             "fork": false,
-            "forks": 468,
+            "forks": 469,
             "full_name": "mufeedvh/code2prompt",
             "homepage": "https://code2prompt.dev",
             "language": "Rust",
             "license": "MIT",
-            "open_issues": 3,
-            "pushed_at": "2026-12-28T13:33:41Z",
+            "open_issues": 4,
+            "pushed_at": "2026-12-28T17:59:14Z",
             "stars": 7804,
             "topics": [
               "ai",
@@ -2707,8 +2707,8 @@
             "homepage": "https://agentgateway.dev",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 503,
-            "pushed_at": "2026-12-28T17:24:41Z",
+            "open_issues": 506,
+            "pushed_at": "2026-12-28T17:54:50Z",
             "stars": 7090,
             "topics": [
               "agents",
@@ -2774,7 +2774,7 @@
             "license": "Apache-2.0",
             "open_issues": 16,
             "pushed_at": "2026-12-28T16:55:57Z",
-            "stars": 6413,
+            "stars": 6412,
             "topics": [
               "ai",
               "cli",
@@ -2841,8 +2841,8 @@
             "homepage": "https://maka.apache.org",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 234,
-            "pushed_at": "2026-12-28T17:25:06Z",
+            "open_issues": 233,
+            "pushed_at": "2026-12-28T18:07:18Z",
             "stars": 6174,
             "topics": [
               "agent-runtime",
@@ -2926,14 +2926,14 @@
       },
       "query": "language:Rust topic:ai stars:>=150 pushed:>2026-11-13",
       "raw_file": "live/github_radar_ai.json",
-      "sha256": "dd091d56da23a880760b7deca67e1702ab1e83c0542122a89391de88dfc74bad",
+      "sha256": "ba81ea85f5606122fc1c183c5e051defba508bd5c880633b47bfec28111bdc9b",
       "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Aai+stars%3A%3E%3D150+pushed%3A%3E2026-11-13&sort=stars&order=desc&per_page=30"
     },
     {
       "auth": "token",
       "bytes": 160704,
-      "elapsed_ms": 977,
-      "fetched_at": "2026-12-28T17:39:02Z",
+      "elapsed_ms": 786,
+      "fetched_at": "2026-12-28T18:19:02Z",
       "http_status": 200,
       "name": "github_radar_cli",
       "ok": true,
@@ -2952,7 +2952,7 @@
             "license": "Apache-2.0",
             "open_issues": 1778,
             "pushed_at": "2026-12-28T15:11:11Z",
-            "stars": 91508,
+            "stars": 91512,
             "topics": [
               "agentic-coding",
               "ai-coding",
@@ -3002,14 +3002,14 @@
             "created_at": "2022-10-14T09:32:57Z",
             "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
             "fork": false,
-            "forks": 13199,
+            "forks": 13200,
             "full_name": "tw93/Pake",
             "homepage": "https://pake.run",
             "language": "Rust",
             "license": "GPL-3.0",
             "open_issues": 2,
             "pushed_at": "2026-12-28T02:11:31Z",
-            "stars": 64839,
+            "stars": 64840,
             "topics": [
               "chatgpt",
               "claude",
@@ -3037,12 +3037,12 @@
             "created_at": "2018-04-21T10:52:23Z",
             "description": "A cat(1) clone with wings.",
             "fork": false,
-            "forks": 2017,
+            "forks": 2018,
             "full_name": "sharkdp/bat",
             "homepage": "",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 684,
+            "open_issues": 685,
             "pushed_at": "2026-12-26T11:38:31Z",
             "stars": 61953,
             "topics": [
@@ -3069,7 +3069,7 @@
             "license": "Apache-2.0",
             "open_issues": 656,
             "pushed_at": "2026-12-05T21:06:12Z",
-            "stars": 56733,
+            "stars": 56735,
             "topics": [
               "agent",
               "agent-orchestration",
@@ -3103,8 +3103,8 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "open_issues": 202,
-            "pushed_at": "2026-12-24T17:41:47Z",
-            "stars": 45648,
+            "pushed_at": "2026-12-28T17:42:08Z",
+            "stars": 45650,
             "topics": [
               "cli",
               "command-line",
@@ -3201,7 +3201,7 @@
             "homepage": "https://codewhale.net/",
             "language": "Rust",
             "license": "MIT",
-            "open_issues": 115,
+            "open_issues": 117,
             "pushed_at": "2026-12-28T13:24:52Z",
             "stars": 41316,
             "topics": [
@@ -3231,14 +3231,14 @@
             "created_at": "2026-04-29T03:00:36Z",
             "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
             "fork": false,
-            "forks": 3132,
+            "forks": 3133,
             "full_name": "t8y2/dbx",
             "homepage": "https://dbxio.com",
             "language": "Rust",
             "license": "Apache-2.0",
             "open_issues": 2167,
             "pushed_at": "2026-12-28T17:08:50Z",
-            "stars": 34840,
+            "stars": 34841,
             "topics": [
               "ai",
               "cli",
@@ -3372,7 +3372,7 @@
             "license": "MIT",
             "open_issues": 1639,
             "pushed_at": "2026-12-28T03:26:44Z",
-            "stars": 24209,
+            "stars": 24210,
             "topics": [
               "ai",
               "ai-agent",
@@ -3401,7 +3401,7 @@
             "license": "MIT",
             "open_issues": 193,
             "pushed_at": "2026-12-26T15:33:27Z",
-            "stars": 23705,
+            "stars": 23706,
             "topics": [
               "cli",
               "ratatui",
@@ -3425,7 +3425,7 @@
             "license": "Apache-2.0",
             "open_issues": 209,
             "pushed_at": "2026-12-27T06:56:08Z",
-            "stars": 19492,
+            "stars": 19493,
             "topics": [
               "api-testing",
               "cli",
@@ -3449,8 +3449,8 @@
             "language": "Rust",
             "license": "MIT",
             "open_issues": 64,
-            "pushed_at": "2026-12-28T17:38:43Z",
-            "stars": 18639,
+            "pushed_at": "2026-12-28T17:45:40Z",
+            "stars": 18641,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -3511,7 +3511,7 @@
             "license": "MIT",
             "open_issues": 94,
             "pushed_at": "2026-12-27T21:53:29Z",
-            "stars": 14479,
+            "stars": 14480,
             "topics": [
               "bottom",
               "btm",
@@ -3562,7 +3562,7 @@
             "license": "MIT",
             "open_issues": 20,
             "pushed_at": "2026-12-01T09:30:47Z",
-            "stars": 12341,
+            "stars": 12342,
             "topics": [
               "cli",
               "fake",
@@ -3584,7 +3584,7 @@
             "homepage": "",
             "language": "Rust",
             "license": "Apache-2.0",
-            "open_issues": 32,
+            "open_issues": 33,
             "pushed_at": "2026-12-28T15:40:39Z",
             "stars": 12297,
             "topics": [
@@ -3816,10 +3816,10 @@
       },
       "query": "language:Rust topic:cli stars:>=200 pushed:>2026-11-13",
       "raw_file": "live/github_radar_cli.json",
-      "sha256": "6d1c21d18a907b138d254ba4d56dc8c345fc86a2e869c418df0b73b0c1c88006",
+      "sha256": "2adbddd77b9f4ebbc84ae8fb1eef19b923bb1c0b3426a9663210126abc584ca2",
       "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Acli+stars%3A%3E%3D200+pushed%3A%3E2026-11-13&sort=stars&order=desc&per_page=30"
     }
   ],
-  "started_at": "2026-12-28T17:38:45Z",
+  "started_at": "2026-12-28T18:18:46Z",
   "user_agent": "Iran2027ResearchBot/0.1 (+solo-research; polite; contact: local-dev)"
 }

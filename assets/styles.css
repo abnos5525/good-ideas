@@ -882,6 +882,14 @@ details.econ-assump p b { color: var(--text); font-weight: 600; }
 .seed-card { padding: 11px 0; border-bottom: 1px dashed var(--line); }
 .seed-card:first-child { padding-top: 0; }
 .seed-card:last-child { border-bottom: 0; padding-bottom: 0; }
+.idea-review-panel { margin-top: 16px; }
+.ai-idea-card { padding: 14px 0; border-top: 1px dashed var(--line); }
+.ai-idea-head { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.ai-idea-head h4 { margin:0; font-size:1rem; }
+.ai-idea-head strong { color:var(--lime); direction:ltr; white-space:nowrap; }
+.ai-idea-card p { margin:9px 0; line-height:1.8; }
+.ai-idea-card ul { margin:8px 0; padding-inline-start:20px; color:var(--muted); line-height:1.8; }
+.ai-idea-verdict { color:var(--lime); }
 .seed-label { margin: 0 0 7px; color: var(--amber); font-size: 0.72rem; font-weight: 800; }
 .seed-repos { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
 .seed-repos > span { display: inline-flex; flex-direction: column; gap: 1px; padding: 6px 9px; border: 1px solid var(--line); border-radius: 11px; background: rgba(244, 240, 230, 0.03); min-width: 0; max-width: 100%; }

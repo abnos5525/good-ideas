@@ -15,7 +15,7 @@
       "new_today": 0,
       "proposals": 8,
       "radar_repos": 113,
-      "stars_total": 2315545
+      "stars_total": 2315907
     }
   ],
   "repos": {
@@ -37,7 +37,7 @@
       "full_name": "1jehuang/jcode",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 24209,
+      "stars": 24210,
       "stars_first": 24129,
       "url": "https://github.com/1jehuang/jcode"
     },
@@ -48,7 +48,7 @@
       "full_name": "aaif-goose/goose",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 58321,
+      "stars": 58322,
       "stars_first": 58252,
       "url": "https://github.com/aaif-goose/goose"
     },
@@ -81,7 +81,7 @@
       "full_name": "aliumutidiz/frame-rust",
       "last_seen": "2026-12-28",
       "license": "GPL-3.0",
-      "stars": 2560,
+      "stars": 2565,
       "stars_first": 2200,
       "url": "https://github.com/aliumutidiz/frame-rust"
     },
@@ -103,7 +103,7 @@
       "full_name": "anefzaoui/misterdownloadmanager",
       "last_seen": "2026-12-28",
       "license": "GPL-3.0",
-      "stars": 27766,
+      "stars": 27770,
       "stars_first": 27312,
       "url": "https://github.com/anefzaoui/misterdownloadmanager"
     },
@@ -114,7 +114,7 @@
       "full_name": "anomalyco/baku",
       "last_seen": "2026-12-28",
       "license": null,
-      "stars": 1713,
+      "stars": 1717,
       "stars_first": 1598,
       "url": "https://github.com/anomalyco/baku"
     },
@@ -125,7 +125,7 @@
       "full_name": "anomalyco/darkline",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 2027,
+      "stars": 2031,
       "stars_first": 1852,
       "url": "https://github.com/anomalyco/darkline"
     },
@@ -136,7 +136,7 @@
       "full_name": "anomalyco/rune",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 15184,
+      "stars": 15189,
       "stars_first": 14794,
       "url": "https://github.com/anomalyco/rune"
     },
@@ -147,7 +147,7 @@
       "full_name": "anthropics/rattle",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 34053,
+      "stars": 34062,
       "stars_first": 33440,
       "url": "https://github.com/anthropics/rattle"
     },
@@ -202,7 +202,7 @@
       "full_name": "chroma-core/chroma",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 29969,
+      "stars": 29970,
       "stars_first": 29945,
       "url": "https://github.com/chroma-core/chroma"
     },
@@ -213,7 +213,7 @@
       "full_name": "ClementTsang/bottom",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 14479,
+      "stars": 14480,
       "stars_first": 14467,
       "url": "https://github.com/ClementTsang/bottom"
     },
@@ -257,7 +257,7 @@
       "full_name": "cube-js/cube",
       "last_seen": "2026-12-28",
       "license": null,
-      "stars": 21809,
+      "stars": 21811,
       "stars_first": 21796,
       "url": "https://github.com/cube-js/cube"
     },
@@ -268,7 +268,7 @@
       "full_name": "daedlock/hyperbox",
       "last_seen": "2026-12-28",
       "license": "GPL-3.0",
-      "stars": 2550,
+      "stars": 2554,
       "stars_first": 2307,
       "url": "https://github.com/daedlock/hyperbox"
     },
@@ -356,7 +356,7 @@
       "full_name": "EL4CTEO/rust-blender-mcp",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 1806,
+      "stars": 1807,
       "stars_first": 1767,
       "url": "https://github.com/EL4CTEO/rust-blender-mcp"
     },
@@ -367,7 +367,7 @@
       "full_name": "erkamyaman/rust-anything",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 18639,
+      "stars": 18641,
       "stars_first": 18449,
       "url": "https://github.com/erkamyaman/rust-anything"
     },
@@ -378,7 +378,7 @@
       "full_name": "erkamyaman/sleepytoken",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 2910,
+      "stars": 2912,
       "stars_first": 2794,
       "url": "https://github.com/erkamyaman/sleepytoken"
     },
@@ -400,7 +400,7 @@
       "full_name": "fursonek/smooth",
       "last_seen": "2026-12-28",
       "license": "GPL-3.0",
-      "stars": 10340,
+      "stars": 10382,
       "stars_first": 5269,
       "url": "https://github.com/fursonek/smooth"
     },
@@ -411,7 +411,7 @@
       "full_name": "gelenmedya/rustyfiles",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 25260,
+      "stars": 25293,
       "stars_first": 22816,
       "url": "https://github.com/gelenmedya/rustyfiles"
     },
@@ -433,7 +433,7 @@
       "full_name": "gogoymh/ontology-anything",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 1951,
+      "stars": 1952,
       "stars_first": 1914,
       "url": "https://github.com/gogoymh/ontology-anything"
     },
@@ -477,7 +477,7 @@
       "full_name": "HelixDB/helix-db",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 6413,
+      "stars": 6412,
       "stars_first": 6409,
       "url": "https://github.com/HelixDB/helix-db"
     },
@@ -488,7 +488,7 @@
       "full_name": "herdrdev/herdr",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 56733,
+      "stars": 56735,
       "stars_first": 56542,
       "url": "https://github.com/herdrdev/herdr"
     },
@@ -499,7 +499,7 @@
       "full_name": "horizon-rust/horizon",
       "last_seen": "2026-12-28",
       "license": "LGPL-3.0",
-      "stars": 16251,
+      "stars": 16252,
       "stars_first": 16139,
       "url": "https://github.com/horizon-rust/horizon"
     },
@@ -532,7 +532,7 @@
       "full_name": "HuhDept/WinRust",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 18956,
+      "stars": 18989,
       "stars_first": 15780,
       "url": "https://github.com/HuhDept/WinRust"
     },
@@ -554,7 +554,7 @@
       "full_name": "igorsyrbu/openboard",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 1693,
+      "stars": 1702,
       "stars_first": 1384,
       "url": "https://github.com/igorsyrbu/openboard"
     },
@@ -598,7 +598,7 @@
       "full_name": "jub0t/Concat",
       "last_seen": "2026-12-28",
       "license": "AGPL-3.0",
-      "stars": 30129,
+      "stars": 30131,
       "stars_first": 29825,
       "url": "https://github.com/jub0t/Concat"
     },
@@ -620,7 +620,7 @@
       "full_name": "kajisho5/ffmpeg-skill",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 19017,
+      "stars": 19018,
       "stars_first": 18799,
       "url": "https://github.com/kajisho5/ffmpeg-skill"
     },
@@ -631,7 +631,7 @@
       "full_name": "Koimsurai/Arke",
       "last_seen": "2026-12-28",
       "license": "AGPL-3.0",
-      "stars": 29752,
+      "stars": 29767,
       "stars_first": 27703,
       "url": "https://github.com/Koimsurai/Arke"
     },
@@ -664,7 +664,7 @@
       "full_name": "larp-more-better/larp-more-better",
       "last_seen": "2026-12-28",
       "license": "GPL-3.0",
-      "stars": 2758,
+      "stars": 2762,
       "stars_first": 2440,
       "url": "https://github.com/larp-more-better/larp-more-better"
     },
@@ -686,7 +686,7 @@
       "full_name": "libracoder/kiri",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 19545,
+      "stars": 19551,
       "stars_first": 19129,
       "url": "https://github.com/libracoder/kiri"
     },
@@ -697,7 +697,7 @@
       "full_name": "lymvista/DeskDive",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 6854,
+      "stars": 6859,
       "stars_first": 6482,
       "url": "https://github.com/lymvista/DeskDive"
     },
@@ -785,7 +785,7 @@
       "full_name": "nvdriver/nvdriver-windows",
       "last_seen": "2026-12-28",
       "license": null,
-      "stars": 2259,
+      "stars": 2261,
       "stars_first": 2177,
       "url": "https://github.com/nvdriver/nvdriver-windows"
     },
@@ -807,7 +807,7 @@
       "full_name": "openai/mcpfs",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 4297,
+      "stars": 4298,
       "stars_first": 4262,
       "url": "https://github.com/openai/mcpfs"
     },
@@ -818,7 +818,7 @@
       "full_name": "Orange-OpenSource/hurl",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 19492,
+      "stars": 19493,
       "stars_first": 19482,
       "url": "https://github.com/Orange-OpenSource/hurl"
     },
@@ -840,7 +840,7 @@
       "full_name": "pbakaus/impeccable",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 132089,
+      "stars": 132101,
       "stars_first": 131140,
       "url": "https://github.com/pbakaus/impeccable"
     },
@@ -851,7 +851,7 @@
       "full_name": "pollen-robotics/microduck",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 14750,
+      "stars": 14751,
       "stars_first": 14692,
       "url": "https://github.com/pollen-robotics/microduck"
     },
@@ -884,7 +884,7 @@
       "full_name": "ratatui/ratatui",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 23705,
+      "stars": 23706,
       "stars_first": 23691,
       "url": "https://github.com/ratatui/ratatui"
     },
@@ -895,7 +895,7 @@
       "full_name": "Ray-lea/Argus",
       "last_seen": "2026-12-28",
       "license": "AGPL-3.0",
-      "stars": 41498,
+      "stars": 41535,
       "stars_first": 38317,
       "url": "https://github.com/Ray-lea/Argus"
     },
@@ -906,7 +906,7 @@
       "full_name": "renzyxreal/WacOS",
       "last_seen": "2026-12-28",
       "license": null,
-      "stars": 1478,
+      "stars": 1480,
       "stars_first": 1363,
       "url": "https://github.com/renzyxreal/WacOS"
     },
@@ -917,7 +917,7 @@
       "full_name": "rokartur/rscode",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 16693,
+      "stars": 16698,
       "stars_first": 16278,
       "url": "https://github.com/rokartur/rscode"
     },
@@ -928,7 +928,7 @@
       "full_name": "Rover1218/PixelPerch",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 2374,
+      "stars": 2375,
       "stars_first": 2259,
       "url": "https://github.com/Rover1218/PixelPerch"
     },
@@ -939,7 +939,7 @@
       "full_name": "rtk-ai/rtk",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 91508,
+      "stars": 91512,
       "stars_first": 91234,
       "url": "https://github.com/rtk-ai/rtk"
     },
@@ -950,7 +950,7 @@
       "full_name": "rustyardorg/rustyard",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 1896,
+      "stars": 1898,
       "stars_first": 1723,
       "url": "https://github.com/rustyardorg/rustyard"
     },
@@ -961,7 +961,7 @@
       "full_name": "sai2fast/zword",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 7093,
+      "stars": 7094,
       "stars_first": 6664,
       "url": "https://github.com/sai2fast/zword"
     },
@@ -994,7 +994,7 @@
       "full_name": "sharkdp/fd",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 45648,
+      "stars": 45650,
       "stars_first": 45604,
       "url": "https://github.com/sharkdp/fd"
     },
@@ -1005,7 +1005,7 @@
       "full_name": "stencil-hq/tern",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 3459,
+      "stars": 3461,
       "stars_first": 3342,
       "url": "https://github.com/stencil-hq/tern"
     },
@@ -1016,7 +1016,7 @@
       "full_name": "storytold/artcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 44438,
+      "stars": 44441,
       "stars_first": 44334,
       "url": "https://github.com/storytold/artcraft"
     },
@@ -1027,7 +1027,7 @@
       "full_name": "storytold/craft-anything",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 56642,
+      "stars": 56652,
       "stars_first": 56095,
       "url": "https://github.com/storytold/craft-anything"
     },
@@ -1038,7 +1038,7 @@
       "full_name": "storytold/filmcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 20441,
+      "stars": 20442,
       "stars_first": 20352,
       "url": "https://github.com/storytold/filmcraft"
     },
@@ -1049,7 +1049,7 @@
       "full_name": "storytold/lightcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 17392,
+      "stars": 17395,
       "stars_first": 17269,
       "url": "https://github.com/storytold/lightcraft"
     },
@@ -1060,7 +1060,7 @@
       "full_name": "storytold/pdfcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 24771,
+      "stars": 24777,
       "stars_first": 24520,
       "url": "https://github.com/storytold/pdfcraft"
     },
@@ -1071,7 +1071,7 @@
       "full_name": "storytold/photocraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 86496,
+      "stars": 86505,
       "stars_first": 86096,
       "url": "https://github.com/storytold/photocraft"
     },
@@ -1082,7 +1082,7 @@
       "full_name": "storytold/vectorcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 12809,
+      "stars": 12812,
       "stars_first": 12768,
       "url": "https://github.com/storytold/vectorcraft"
     },
@@ -1093,7 +1093,7 @@
       "full_name": "storytold/wordcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 19794,
+      "stars": 19795,
       "stars_first": 19698,
       "url": "https://github.com/storytold/wordcraft"
     },
@@ -1104,7 +1104,7 @@
       "full_name": "Sujalx77/Rustyrar",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 1148,
+      "stars": 1151,
       "stars_first": 964,
       "url": "https://github.com/Sujalx77/Rustyrar"
     },
@@ -1115,7 +1115,7 @@
       "full_name": "svenstaro/genact",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 12341,
+      "stars": 12342,
       "stars_first": 12336,
       "url": "https://github.com/svenstaro/genact"
     },
@@ -1137,7 +1137,7 @@
       "full_name": "t8y2/dbx",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 34840,
+      "stars": 34841,
       "stars_first": 34657,
       "url": "https://github.com/t8y2/dbx"
     },
@@ -1148,7 +1148,7 @@
       "full_name": "tangency-labs/solidcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 23291,
+      "stars": 23295,
       "stars_first": 23058,
       "url": "https://github.com/tangency-labs/solidcraft"
     },
@@ -1159,7 +1159,7 @@
       "full_name": "TargetZero1/paperbat",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 1304,
+      "stars": 1311,
       "stars_first": 1303,
       "url": "https://github.com/TargetZero1/paperbat"
     },
@@ -1170,7 +1170,7 @@
       "full_name": "thewh1teagle/vibe",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 8562,
+      "stars": 8563,
       "stars_first": 8551,
       "url": "https://github.com/thewh1teagle/vibe"
     },
@@ -1181,7 +1181,7 @@
       "full_name": "tw93/Pake",
       "last_seen": "2026-12-28",
       "license": "GPL-3.0",
-      "stars": 64839,
+      "stars": 64840,
       "stars_first": 64784,
       "url": "https://github.com/tw93/Pake"
     },
@@ -1214,7 +1214,7 @@
       "full_name": "VRonGitHub/RustCord",
       "last_seen": "2026-12-28",
       "license": null,
-      "stars": 1482,
+      "stars": 1483,
       "stars_first": 1420,
       "url": "https://github.com/VRonGitHub/RustCord"
     },
@@ -1225,7 +1225,7 @@
       "full_name": "wrong-nebula/sculta",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 41078,
+      "stars": 41103,
       "stars_first": 39188,
       "url": "https://github.com/wrong-nebula/sculta"
     },
@@ -1258,7 +1258,7 @@
       "full_name": "xirtus/Mapsynth",
       "last_seen": "2026-12-28",
       "license": "MPL-2.0",
-      "stars": 1274,
+      "stars": 1278,
       "stars_first": 1274,
       "url": "https://github.com/xirtus/Mapsynth"
     },
@@ -1280,7 +1280,7 @@
       "full_name": "zeroclaw-labs/zeroclaw",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 33932,
+      "stars": 33933,
       "stars_first": 33918,
       "url": "https://github.com/zeroclaw-labs/zeroclaw"
     },
@@ -1291,7 +1291,7 @@
       "full_name": "ZSeven-W/op-studio",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 8117,
+      "stars": 8121,
       "stars_first": 8076,
       "url": "https://github.com/ZSeven-W/op-studio"
     }
