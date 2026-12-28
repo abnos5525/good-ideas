@@ -11,7 +11,7 @@
       "sources": [
         "github_radar_ai"
       ],
-      "stars": 132108,
+      "stars": 132109,
       "url": "https://github.com/pbakaus/impeccable"
     },
     {
@@ -33,7 +33,7 @@
       "full_name": "storytold/photocraft",
       "in_portfolio": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-28T18:40:41Z",
+      "pushed_at": "2026-12-28T18:49:20Z",
       "sources": [
         "github_radar_modern"
       ],
@@ -76,7 +76,7 @@
       "sources": [
         "github_radar_cli"
       ],
-      "stars": 61955,
+      "stars": 61956,
       "url": "https://github.com/sharkdp/bat"
     },
     {
@@ -155,7 +155,7 @@
       "sources": [
         "github_radar_ai"
       ],
-      "stars": 44441,
+      "stars": 44443,
       "url": "https://github.com/storytold/artcraft"
     },
     {
@@ -168,7 +168,7 @@
       "sources": [
         "github_radar_cli"
       ],
-      "stars": 44365,
+      "stars": 44366,
       "url": "https://github.com/sxyazi/yazi"
     },
     {
@@ -181,7 +181,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 41561,
+      "stars": 41566,
       "url": "https://github.com/Ray-lea/Argus"
     },
     {
@@ -221,7 +221,7 @@
         "github_radar_rising",
         "github_radar_modern"
       ],
-      "stars": 41108,
+      "stars": 41111,
       "url": "https://github.com/wrong-nebula/sculta"
     },
     {
@@ -301,7 +301,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 30135,
+      "stars": 30136,
       "url": "https://github.com/jub0t/Concat"
     },
     {
@@ -327,7 +327,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 29780,
+      "stars": 29783,
       "url": "https://github.com/Koimsurai/Arke"
     },
     {
@@ -379,7 +379,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 27772,
+      "stars": 27773,
       "url": "https://github.com/anefzaoui/misterdownloadmanager"
     },
     {
@@ -405,7 +405,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 25318,
+      "stars": 25328,
       "url": "https://github.com/gelenmedya/rustyfiles"
     },
     {
@@ -418,7 +418,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 24779,
+      "stars": 24780,
       "url": "https://github.com/storytold/pdfcraft"
     },
     {
@@ -480,7 +480,7 @@
       "full_name": "tangency-labs/solidcraft",
       "in_portfolio": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-28T18:33:04Z",
+      "pushed_at": "2026-12-28T18:43:57Z",
       "sources": [
         "github_radar_modern"
       ],
@@ -497,7 +497,7 @@
       "sources": [
         "github_radar_ai"
       ],
-      "stars": 22915,
+      "stars": 22916,
       "url": "https://github.com/jlcodes99/cockpit-tools"
     },
     {
@@ -519,7 +519,7 @@
       "full_name": "cube-js/cube",
       "in_portfolio": false,
       "license": null,
-      "pushed_at": "2026-12-28T18:42:24Z",
+      "pushed_at": "2026-12-28T18:49:15Z",
       "sources": [
         "github_radar_ai"
       ],
@@ -536,7 +536,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 20442,
+      "stars": 20443,
       "url": "https://github.com/storytold/filmcraft"
     },
     {
@@ -549,7 +549,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 19797,
+      "stars": 19798,
       "url": "https://github.com/storytold/wordcraft"
     },
     {
@@ -601,7 +601,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 19020,
+      "stars": 19021,
       "url": "https://github.com/kajisho5/ffmpeg-skill"
     },
     {
@@ -610,11 +610,11 @@
       "full_name": "HuhDept/WinRust",
       "in_portfolio": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-28T17:52:03Z",
+      "pushed_at": "2026-12-28T18:47:36Z",
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 19008,
+      "stars": 19014,
       "url": "https://github.com/HuhDept/WinRust"
     },
     {
@@ -663,11 +663,11 @@
       "full_name": "storytold/lightcraft",
       "in_portfolio": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-28T18:39:33Z",
+      "pushed_at": "2026-12-28T18:47:53Z",
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 17395,
+      "stars": 17396,
       "url": "https://github.com/storytold/lightcraft"
     },
     {
@@ -680,7 +680,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 16701,
+      "stars": 16703,
       "url": "https://github.com/rokartur/rscode"
     },
     {
@@ -689,7 +689,7 @@
       "full_name": "horizon-rust/horizon",
       "in_portfolio": false,
       "license": "LGPL-3.0",
-      "pushed_at": "2026-12-28T18:41:12Z",
+      "pushed_at": "2026-12-28T18:50:18Z",
       "sources": [
         "github_radar_modern"
       ],
@@ -771,7 +771,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 12826,
+      "stars": 12827,
       "url": "https://github.com/crmne/spotifast"
     },
     {
@@ -797,7 +797,7 @@
       "sources": [
         "github_radar_cli"
       ],
-      "stars": 12793,
+      "stars": 12794,
       "url": "https://github.com/orf/gping"
     },
     {
@@ -889,7 +889,7 @@
       "sources": [
         "github_radar_rising"
       ],
-      "stars": 10410,
+      "stars": 10420,
       "url": "https://github.com/fursonek/smooth"
     },
     {
@@ -967,7 +967,7 @@
       "sources": [
         "github_radar_ai"
       ],
-      "stars": 8563,
+      "stars": 8562,
       "url": "https://github.com/thewh1teagle/vibe"
     },
     {
@@ -1032,7 +1032,7 @@
       "sources": [
         "github_radar_ai"
       ],
-      "stars": 7244,
+      "stars": 7245,
       "url": "https://github.com/macro-inc/macro"
     },
     {
@@ -1045,7 +1045,7 @@
       "sources": [
         "github_radar_rising"
       ],
-      "stars": 7100,
+      "stars": 7101,
       "url": "https://github.com/sai2fast/zword"
     },
     {
@@ -1054,7 +1054,7 @@
       "full_name": "agentgateway/agentgateway",
       "in_portfolio": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-28T18:19:13Z",
+      "pushed_at": "2026-12-28T18:44:50Z",
       "sources": [
         "github_radar_ai"
       ],
@@ -1071,7 +1071,7 @@
       "sources": [
         "github_radar_rising"
       ],
-      "stars": 6863,
+      "stars": 6864,
       "url": "https://github.com/lymvista/DeskDive"
     },
     {
@@ -1080,7 +1080,7 @@
       "full_name": "kucherenko/jscpd",
       "in_portfolio": false,
       "license": "MIT",
-      "pushed_at": "2026-12-28T16:16:40Z",
+      "pushed_at": "2026-12-28T18:47:26Z",
       "sources": [
         "github_radar_ai"
       ],
@@ -1240,7 +1240,7 @@
       "sources": [
         "github_radar_rising"
       ],
-      "stars": 2557,
+      "stars": 2558,
       "url": "https://github.com/daedlock/hyperbox"
     },
     {
@@ -1262,7 +1262,7 @@
       "full_name": "nvdriver/nvdriver-windows",
       "in_portfolio": false,
       "license": null,
-      "pushed_at": "2026-12-28T18:39:48Z",
+      "pushed_at": "2026-12-28T18:51:22Z",
       "sources": [
         "github_radar_rising"
       ],
@@ -1279,7 +1279,7 @@
       "sources": [
         "github_radar_rising"
       ],
-      "stars": 2033,
+      "stars": 2034,
       "url": "https://github.com/anomalyco/darkline"
     },
     {
@@ -1318,7 +1318,7 @@
       "sources": [
         "github_radar_rising"
       ],
-      "stars": 1808,
+      "stars": 1809,
       "url": "https://github.com/EL4CTEO/rust-blender-mcp"
     },
     {
@@ -1344,7 +1344,7 @@
       "sources": [
         "github_radar_rising"
       ],
-      "stars": 1704,
+      "stars": 1709,
       "url": "https://github.com/igorsyrbu/openboard"
     },
     {
@@ -1409,7 +1409,7 @@
       "sources": [
         "github_radar_rising"
       ],
-      "stars": 1279,
+      "stars": 1280,
       "url": "https://github.com/xirtus/Mapsynth"
     },
     {
@@ -1418,7 +1418,7 @@
       "full_name": "hridaya423/kelvin",
       "in_portfolio": false,
       "license": "GPL-3.0",
-      "pushed_at": "2026-12-28T18:32:55Z",
+      "pushed_at": "2026-12-28T18:52:35Z",
       "sources": [
         "github_radar_rising"
       ],
@@ -1502,7 +1502,7 @@
       "idea_id": "invoice_bridge",
       "license": "Apache-2.0",
       "repo_name": "PdfCraft",
-      "stars": 24779,
+      "stars": 24780,
       "url": "https://github.com/storytold/pdfcraft"
     },
     {
@@ -1510,7 +1510,7 @@
       "idea_id": "harper_fa",
       "license": "MIT",
       "repo_name": "Vibe",
-      "stars": 8563,
+      "stars": 8562,
       "url": "https://github.com/thewh1teagle/vibe"
     }
   ],
@@ -1553,7 +1553,7 @@
             "ok": true
           },
           {
-            "detail": "19,020 ستاره در لحظه‌ی خزش",
+            "detail": "19,021 ستاره در لحظه‌ی خزش",
             "key": "stars",
             "label": "محبوبیت ≥ 80 ستاره",
             "ok": true
@@ -1642,7 +1642,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 19020,
+      "stars": 19021,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2013,7 +2013,7 @@
             "ok": true
           },
           {
-            "detail": "6,863 ستاره در لحظه‌ی خزش",
+            "detail": "6,864 ستاره در لحظه‌ی خزش",
             "key": "stars",
             "label": "محبوبیت ≥ 80 ستاره",
             "ok": true
@@ -2095,7 +2095,7 @@
       "sources": [
         "github_radar_rising"
       ],
-      "stars": 6863,
+      "stars": 6864,
       "topics": [
         "claude-code",
         "codex",
@@ -2210,7 +2210,7 @@
             "ok": true
           },
           {
-            "detail": "41,108 ستاره در لحظه‌ی خزش",
+            "detail": "41,111 ستاره در لحظه‌ی خزش",
             "key": "stars",
             "label": "محبوبیت ≥ 80 ستاره",
             "ok": true
@@ -2289,7 +2289,7 @@
         "github_radar_rising",
         "github_radar_modern"
       ],
-      "stars": 41108,
+      "stars": 41111,
       "topics": [
         "3d",
         "3mf",
@@ -2409,7 +2409,7 @@
   ],
   "queries": [
     {
-      "fetched_at": "2026-12-28T18:43:37Z",
+      "fetched_at": "2026-12-28T18:52:43Z",
       "http_status": 200,
       "label": "تازه‌های نوظهور",
       "name": "github_radar_rising",
@@ -2422,7 +2422,7 @@
       "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D60+created%3A%3E2026-11-28&sort=stars&order=desc&per_page=30"
     },
     {
-      "fetched_at": "2026-12-28T18:43:39Z",
+      "fetched_at": "2026-12-28T18:52:45Z",
       "http_status": 200,
       "label": "موج مدرن",
       "name": "github_radar_modern",
@@ -2435,7 +2435,7 @@
       "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D300+created%3A%3E2026-07-01&sort=stars&order=desc&per_page=30"
     },
     {
-      "fetched_at": "2026-12-28T18:43:42Z",
+      "fetched_at": "2026-12-28T18:52:47Z",
       "http_status": 200,
       "label": "هوش مصنوعی",
       "name": "github_radar_ai",
@@ -2448,7 +2448,7 @@
       "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Aai+stars%3A%3E%3D150+pushed%3A%3E2026-11-13&sort=stars&order=desc&per_page=30"
     },
     {
-      "fetched_at": "2026-12-28T18:43:44Z",
+      "fetched_at": "2026-12-28T18:52:49Z",
       "http_status": 200,
       "label": "ابزارهای خط فرمان",
       "name": "github_radar_cli",
@@ -2666,7 +2666,7 @@
         }
       ],
       "name": "agentgateway",
-      "pushed_at": "2026-12-28T18:19:13Z",
+      "pushed_at": "2026-12-28T18:44:50Z",
       "pushed_days": 0,
       "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «agentgateway/agentgateway» با کلیدواژه‌های mcp، gateway، proxy به «درگاه MCP سازمانی» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
       "replace_repo": null,
@@ -2702,7 +2702,7 @@
             "ok": false
           },
           {
-            "detail": "2,557 ستاره در لحظه‌ی خزش",
+            "detail": "2,558 ستاره در لحظه‌ی خزش",
             "key": "stars",
             "label": "محبوبیت ≥ 80 ستاره",
             "ok": true
@@ -2778,7 +2778,7 @@
       "sources": [
         "github_radar_rising"
       ],
-      "stars": 2557,
+      "stars": 2558,
       "topics": [
         "calendar",
         "desktop-app",
@@ -2807,7 +2807,7 @@
             "ok": false
           },
           {
-            "detail": "30,135 ستاره در لحظه‌ی خزش",
+            "detail": "30,136 ستاره در لحظه‌ی خزش",
             "key": "stars",
             "label": "محبوبیت ≥ 80 ستاره",
             "ok": true
@@ -2888,7 +2888,7 @@
       "sources": [
         "github_radar_modern"
       ],
-      "stars": 30135,
+      "stars": 30136,
       "topics": [
         "ffmpeg",
         "free-video-editor",
@@ -3366,7 +3366,7 @@
           "license": "Apache-2.0",
           "name": "impeccable",
           "pushed_at": "2026-12-28T17:34:33Z",
-          "stars": 132108,
+          "stars": 132109,
           "topics": [
             "agent-skills",
             "ai",
@@ -3515,7 +3515,7 @@
         "new_today": 0,
         "proposals": 8,
         "radar_repos": 113,
-        "stars_total": 2316116
+        "stars_total": 2316181
       }
     ],
     "updated_at": "2026-12-28"

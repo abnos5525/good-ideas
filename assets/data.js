@@ -4292,7 +4292,7 @@ window.__CAPITAL_DATA__ = {
     "crawl": {
       "crawler": "iran2027-crawler 0.2.0 (Rust, reqwest + scraper; GitHub radar)",
       "delay_ms": 1200,
-      "finished_at": "2026-12-28T18:43:45Z",
+      "finished_at": "2026-12-28T18:52:51Z",
       "github_auth": "token",
       "robots_aware": true,
       "sources": [
@@ -4310,15 +4310,15 @@ window.__CAPITAL_DATA__ = {
           "url": "https://rustyard.store/api/v1/apps.json"
         },
         {
-          "bytes": 530717,
+          "bytes": 541701,
           "error": null,
           "http_status": 200,
-          "items": 10,
+          "items": 11,
           "name": "github_trending_daily",
           "ok": true,
           "query": null,
           "raw_file": "live/github_trending_daily.html",
-          "sha256": "fe4847e5dbebd529bda0fad17218a570094b5cff42848c8ec5bfe1ac967ced82",
+          "sha256": "4c279c6338315269efb10555a9593d64b63e73bc857895ee350db28e2b37758a",
           "status": null,
           "url": "https://github.com/trending"
         },
@@ -4336,7 +4336,7 @@ window.__CAPITAL_DATA__ = {
           "url": "https://github.com/trending/rust?since=weekly"
         },
         {
-          "bytes": 69448,
+          "bytes": 74138,
           "error": null,
           "http_status": 200,
           "items": null,
@@ -4344,12 +4344,12 @@ window.__CAPITAL_DATA__ = {
           "ok": true,
           "query": null,
           "raw_file": "live/hn_show_hn.json",
-          "sha256": "23d7cebcf7e0b296622c65323597c4680b5bf63a71ee4e61f793895932452e6f",
+          "sha256": "a1048fa3fd8d8812e7eb3a604b4cf87fbe551030c65876d6179ca6c7aba6dbf7",
           "status": null,
           "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=50"
         },
         {
-          "bytes": 44394,
+          "bytes": 44344,
           "error": null,
           "http_status": 200,
           "items": 50,
@@ -4357,7 +4357,7 @@ window.__CAPITAL_DATA__ = {
           "ok": true,
           "query": null,
           "raw_file": "live/producthunt_feed.xml",
-          "sha256": "10124388d20fb69211df5964fd388292c86cae66f63232bfd312ee918a864eb1",
+          "sha256": "082c31f8c385698e899ddd3da4a08124398042be895464e25182e621379887a3",
           "status": null,
           "url": "https://www.producthunt.com/feed"
         },
@@ -4370,7 +4370,7 @@ window.__CAPITAL_DATA__ = {
           "ok": false,
           "query": null,
           "raw_file": null,
-          "sha256": "13dcee06f2e32d7df3b24352fa4d09cefb5857d1a449cd2d71902a49d5f8d4f9",
+          "sha256": "d8d1e2a8828597db2bac4cdf2259cfb74f02c01c3332d7116dd0dec3b7582f53",
           "status": null,
           "url": "https://www.indiehackers.com/feed.xml"
         },
@@ -4383,7 +4383,7 @@ window.__CAPITAL_DATA__ = {
           "ok": true,
           "query": "language:Rust stars:>=60 created:>2026-11-28",
           "raw_file": "live/github_radar_rising.json",
-          "sha256": "16669c9e44947b1549f341c9356c163981dbc3af6aaae4effe3328d129519f6f",
+          "sha256": "437a53f8006ebf21f569351d9bc214df9d59416bce4577d03c3015fb4145d0d8",
           "status": null,
           "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D60+created%3A%3E2026-11-28&sort=stars&order=desc&per_page=30"
         },
@@ -4396,7 +4396,7 @@ window.__CAPITAL_DATA__ = {
           "ok": true,
           "query": "language:Rust stars:>=300 created:>2026-07-01",
           "raw_file": "live/github_radar_modern.json",
-          "sha256": "fb99f7aaac73765f316fa4ca6c718ce767691a61d09aa1d9c32f037307cb6f94",
+          "sha256": "11e7b21038801d6e8de688005a01176280b4f004dabe21ed726932298409316f",
           "status": null,
           "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D300+created%3A%3E2026-07-01&sort=stars&order=desc&per_page=30"
         },
@@ -4409,7 +4409,7 @@ window.__CAPITAL_DATA__ = {
           "ok": true,
           "query": "language:Rust topic:ai stars:>=150 pushed:>2026-11-13",
           "raw_file": "live/github_radar_ai.json",
-          "sha256": "f12e017db3b1a4003aa94829025aeff1d2b6d466ba36ace658bbe68833650ddc",
+          "sha256": "157d56e4efab04d55297dd5a2e3fb133dbb11f61d36a566a691d8275cce7554b",
           "status": null,
           "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Aai+stars%3A%3E%3D150+pushed%3A%3E2026-11-13&sort=stars&order=desc&per_page=30"
         },
@@ -4422,12 +4422,12 @@ window.__CAPITAL_DATA__ = {
           "ok": true,
           "query": "language:Rust topic:cli stars:>=200 pushed:>2026-11-13",
           "raw_file": "live/github_radar_cli.json",
-          "sha256": "a6c812156b755c8a4a843638598bb9fc495b660c348ba991eda1e5a1cadccc16",
+          "sha256": "0b676b61b67e4d819de35847ff78a8e966a249ad1d7364138401181c97af44f9",
           "status": null,
           "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Acli+stars%3A%3E%3D200+pushed%3A%3E2026-11-13&sort=stars&order=desc&per_page=30"
         }
       ],
-      "started_at": "2026-12-28T18:43:26Z"
+      "started_at": "2026-12-28T18:52:34Z"
     },
     "criteria": [
       {
@@ -4769,7 +4769,7 @@ window.__CAPITAL_DATA__ = {
         "idea_id": "invoice_bridge",
         "license": "Apache-2.0",
         "repo_name": "PdfCraft",
-        "stars": 24779,
+        "stars": 24780,
         "url": "https://github.com/storytold/pdfcraft"
       },
       {
@@ -4777,7 +4777,7 @@ window.__CAPITAL_DATA__ = {
         "idea_id": "harper_fa",
         "license": "MIT",
         "repo_name": "Vibe",
-        "stars": 8563,
+        "stars": 8562,
         "url": "https://github.com/thewh1teagle/vibe"
       }
     ],
@@ -4820,7 +4820,7 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "19,020 ستاره در لحظه‌ی خزش",
+              "detail": "19,021 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
@@ -4909,7 +4909,7 @@ window.__CAPITAL_DATA__ = {
         "sources": [
           "github_radar_modern"
         ],
-        "stars": 19020,
+        "stars": 19021,
         "topics": [
           "agent-skills",
           "ai-agents",
@@ -5280,7 +5280,7 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "6,863 ستاره در لحظه‌ی خزش",
+              "detail": "6,864 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
@@ -5362,7 +5362,7 @@ window.__CAPITAL_DATA__ = {
         "sources": [
           "github_radar_rising"
         ],
-        "stars": 6863,
+        "stars": 6864,
         "topics": [
           "claude-code",
           "codex",
@@ -5477,7 +5477,7 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "41,108 ستاره در لحظه‌ی خزش",
+              "detail": "41,111 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
@@ -5556,7 +5556,7 @@ window.__CAPITAL_DATA__ = {
           "github_radar_rising",
           "github_radar_modern"
         ],
-        "stars": 41108,
+        "stars": 41111,
         "topics": [
           "3d",
           "3mf",
@@ -5676,7 +5676,7 @@ window.__CAPITAL_DATA__ = {
     ],
     "queries": [
       {
-        "fetched_at": "2026-12-28T18:43:37Z",
+        "fetched_at": "2026-12-28T18:52:43Z",
         "http_status": 200,
         "label": "تازه‌های نوظهور",
         "name": "github_radar_rising",
@@ -5689,7 +5689,7 @@ window.__CAPITAL_DATA__ = {
         "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D60+created%3A%3E2026-11-28&sort=stars&order=desc&per_page=30"
       },
       {
-        "fetched_at": "2026-12-28T18:43:39Z",
+        "fetched_at": "2026-12-28T18:52:45Z",
         "http_status": 200,
         "label": "موج مدرن",
         "name": "github_radar_modern",
@@ -5702,7 +5702,7 @@ window.__CAPITAL_DATA__ = {
         "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D300+created%3A%3E2026-07-01&sort=stars&order=desc&per_page=30"
       },
       {
-        "fetched_at": "2026-12-28T18:43:42Z",
+        "fetched_at": "2026-12-28T18:52:47Z",
         "http_status": 200,
         "label": "هوش مصنوعی",
         "name": "github_radar_ai",
@@ -5715,7 +5715,7 @@ window.__CAPITAL_DATA__ = {
         "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Aai+stars%3A%3E%3D150+pushed%3A%3E2026-11-13&sort=stars&order=desc&per_page=30"
       },
       {
-        "fetched_at": "2026-12-28T18:43:44Z",
+        "fetched_at": "2026-12-28T18:52:49Z",
         "http_status": 200,
         "label": "ابزارهای خط فرمان",
         "name": "github_radar_cli",
@@ -5933,7 +5933,7 @@ window.__CAPITAL_DATA__ = {
           }
         ],
         "name": "agentgateway",
-        "pushed_at": "2026-12-28T18:19:13Z",
+        "pushed_at": "2026-12-28T18:44:50Z",
         "pushed_days": 0,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «agentgateway/agentgateway» با کلیدواژه‌های mcp، gateway، proxy به «درگاه MCP سازمانی» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
@@ -5969,7 +5969,7 @@ window.__CAPITAL_DATA__ = {
               "ok": false
             },
             {
-              "detail": "2,557 ستاره در لحظه‌ی خزش",
+              "detail": "2,558 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
@@ -6045,7 +6045,7 @@ window.__CAPITAL_DATA__ = {
         "sources": [
           "github_radar_rising"
         ],
-        "stars": 2557,
+        "stars": 2558,
         "topics": [
           "calendar",
           "desktop-app",
@@ -6074,7 +6074,7 @@ window.__CAPITAL_DATA__ = {
               "ok": false
             },
             {
-              "detail": "30,135 ستاره در لحظه‌ی خزش",
+              "detail": "30,136 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
@@ -6155,7 +6155,7 @@ window.__CAPITAL_DATA__ = {
         "sources": [
           "github_radar_modern"
         ],
-        "stars": 30135,
+        "stars": 30136,
         "topics": [
           "ffmpeg",
           "free-video-editor",
@@ -6633,7 +6633,7 @@ window.__CAPITAL_DATA__ = {
             "license": "Apache-2.0",
             "name": "impeccable",
             "pushed_at": "2026-12-28T17:34:33Z",
-            "stars": 132108,
+            "stars": 132109,
             "topics": [
               "agent-skills",
               "ai",
@@ -6782,7 +6782,7 @@ window.__CAPITAL_DATA__ = {
           "new_today": 0,
           "proposals": 8,
           "radar_repos": 113,
-          "stars_total": 2316116
+          "stars_total": 2316181
         }
       ],
       "updated_at": "2026-12-28"

@@ -15,7 +15,7 @@
       "new_today": 0,
       "proposals": 8,
       "radar_repos": 113,
-      "stars_total": 2316116
+      "stars_total": 2316181
     }
   ],
   "repos": {
@@ -103,7 +103,7 @@
       "full_name": "anefzaoui/misterdownloadmanager",
       "last_seen": "2026-12-28",
       "license": "GPL-3.0",
-      "stars": 27772,
+      "stars": 27773,
       "stars_first": 27312,
       "url": "https://github.com/anefzaoui/misterdownloadmanager"
     },
@@ -125,7 +125,7 @@
       "full_name": "anomalyco/darkline",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 2033,
+      "stars": 2034,
       "stars_first": 1852,
       "url": "https://github.com/anomalyco/darkline"
     },
@@ -246,7 +246,7 @@
       "full_name": "crmne/spotifast",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 12826,
+      "stars": 12827,
       "stars_first": 12823,
       "url": "https://github.com/crmne/spotifast"
     },
@@ -268,7 +268,7 @@
       "full_name": "daedlock/hyperbox",
       "last_seen": "2026-12-28",
       "license": "GPL-3.0",
-      "stars": 2557,
+      "stars": 2558,
       "stars_first": 2307,
       "url": "https://github.com/daedlock/hyperbox"
     },
@@ -356,7 +356,7 @@
       "full_name": "EL4CTEO/rust-blender-mcp",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 1808,
+      "stars": 1809,
       "stars_first": 1767,
       "url": "https://github.com/EL4CTEO/rust-blender-mcp"
     },
@@ -400,7 +400,7 @@
       "full_name": "fursonek/smooth",
       "last_seen": "2026-12-28",
       "license": "GPL-3.0",
-      "stars": 10410,
+      "stars": 10420,
       "stars_first": 5269,
       "url": "https://github.com/fursonek/smooth"
     },
@@ -411,7 +411,7 @@
       "full_name": "gelenmedya/rustyfiles",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 25318,
+      "stars": 25328,
       "stars_first": 22816,
       "url": "https://github.com/gelenmedya/rustyfiles"
     },
@@ -532,7 +532,7 @@
       "full_name": "HuhDept/WinRust",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 19008,
+      "stars": 19014,
       "stars_first": 15780,
       "url": "https://github.com/HuhDept/WinRust"
     },
@@ -554,7 +554,7 @@
       "full_name": "igorsyrbu/openboard",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 1704,
+      "stars": 1709,
       "stars_first": 1384,
       "url": "https://github.com/igorsyrbu/openboard"
     },
@@ -587,7 +587,7 @@
       "full_name": "jlcodes99/cockpit-tools",
       "last_seen": "2026-12-28",
       "license": null,
-      "stars": 22915,
+      "stars": 22916,
       "stars_first": 22774,
       "url": "https://github.com/jlcodes99/cockpit-tools"
     },
@@ -598,7 +598,7 @@
       "full_name": "jub0t/Concat",
       "last_seen": "2026-12-28",
       "license": "AGPL-3.0",
-      "stars": 30135,
+      "stars": 30136,
       "stars_first": 29825,
       "url": "https://github.com/jub0t/Concat"
     },
@@ -620,7 +620,7 @@
       "full_name": "kajisho5/ffmpeg-skill",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 19020,
+      "stars": 19021,
       "stars_first": 18799,
       "url": "https://github.com/kajisho5/ffmpeg-skill"
     },
@@ -631,7 +631,7 @@
       "full_name": "Koimsurai/Arke",
       "last_seen": "2026-12-28",
       "license": "AGPL-3.0",
-      "stars": 29780,
+      "stars": 29783,
       "stars_first": 27703,
       "url": "https://github.com/Koimsurai/Arke"
     },
@@ -697,7 +697,7 @@
       "full_name": "lymvista/DeskDive",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 6863,
+      "stars": 6864,
       "stars_first": 6482,
       "url": "https://github.com/lymvista/DeskDive"
     },
@@ -708,7 +708,7 @@
       "full_name": "macro-inc/macro",
       "last_seen": "2026-12-28",
       "license": "AGPL-3.0",
-      "stars": 7244,
+      "stars": 7245,
       "stars_first": 7217,
       "url": "https://github.com/macro-inc/macro"
     },
@@ -829,7 +829,7 @@
       "full_name": "orf/gping",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 12793,
+      "stars": 12794,
       "stars_first": 12792,
       "url": "https://github.com/orf/gping"
     },
@@ -840,7 +840,7 @@
       "full_name": "pbakaus/impeccable",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 132108,
+      "stars": 132109,
       "stars_first": 131140,
       "url": "https://github.com/pbakaus/impeccable"
     },
@@ -895,7 +895,7 @@
       "full_name": "Ray-lea/Argus",
       "last_seen": "2026-12-28",
       "license": "AGPL-3.0",
-      "stars": 41561,
+      "stars": 41566,
       "stars_first": 38317,
       "url": "https://github.com/Ray-lea/Argus"
     },
@@ -917,7 +917,7 @@
       "full_name": "rokartur/rscode",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 16701,
+      "stars": 16703,
       "stars_first": 16278,
       "url": "https://github.com/rokartur/rscode"
     },
@@ -961,7 +961,7 @@
       "full_name": "sai2fast/zword",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 7100,
+      "stars": 7101,
       "stars_first": 6664,
       "url": "https://github.com/sai2fast/zword"
     },
@@ -983,7 +983,7 @@
       "full_name": "sharkdp/bat",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 61955,
+      "stars": 61956,
       "stars_first": 61898,
       "url": "https://github.com/sharkdp/bat"
     },
@@ -1016,7 +1016,7 @@
       "full_name": "storytold/artcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 44441,
+      "stars": 44443,
       "stars_first": 44334,
       "url": "https://github.com/storytold/artcraft"
     },
@@ -1038,7 +1038,7 @@
       "full_name": "storytold/filmcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 20442,
+      "stars": 20443,
       "stars_first": 20352,
       "url": "https://github.com/storytold/filmcraft"
     },
@@ -1049,7 +1049,7 @@
       "full_name": "storytold/lightcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 17395,
+      "stars": 17396,
       "stars_first": 17269,
       "url": "https://github.com/storytold/lightcraft"
     },
@@ -1060,7 +1060,7 @@
       "full_name": "storytold/pdfcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 24779,
+      "stars": 24780,
       "stars_first": 24520,
       "url": "https://github.com/storytold/pdfcraft"
     },
@@ -1093,7 +1093,7 @@
       "full_name": "storytold/wordcraft",
       "last_seen": "2026-12-28",
       "license": "Apache-2.0",
-      "stars": 19797,
+      "stars": 19798,
       "stars_first": 19698,
       "url": "https://github.com/storytold/wordcraft"
     },
@@ -1126,7 +1126,7 @@
       "full_name": "sxyazi/yazi",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 44365,
+      "stars": 44366,
       "stars_first": 44325,
       "url": "https://github.com/sxyazi/yazi"
     },
@@ -1170,7 +1170,7 @@
       "full_name": "thewh1teagle/vibe",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 8563,
+      "stars": 8562,
       "stars_first": 8551,
       "url": "https://github.com/thewh1teagle/vibe"
     },
@@ -1225,7 +1225,7 @@
       "full_name": "wrong-nebula/sculta",
       "last_seen": "2026-12-28",
       "license": "MIT",
-      "stars": 41108,
+      "stars": 41111,
       "stars_first": 39188,
       "url": "https://github.com/wrong-nebula/sculta"
     },
@@ -1258,7 +1258,7 @@
       "full_name": "xirtus/Mapsynth",
       "last_seen": "2026-12-28",
       "license": "MPL-2.0",
-      "stars": 1279,
+      "stars": 1280,
       "stars_first": 1274,
       "url": "https://github.com/xirtus/Mapsynth"
     },
