@@ -1,5 +1,6 @@
 app/target
 crawler/target
+target/
 .cursor/
 **/__pycache__/
 *.py[cod]

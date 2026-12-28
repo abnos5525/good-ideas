@@ -11,13 +11,14 @@
 | داشبورد/API | Rust، Axum، داده و assetهای embed شده | باینری سرویس مستقل است؛ داده هنگام build در باینری تثبیت می‌شود. |
 | crawler | Rust، reqwest و scraper | خزش ترتیبی و دارای مکث ثابت است؛ محدودیت دسترسی ثبت می‌شود، اما پشتیبانی robots.txt ساده است و retry/Retry-After ندارد. |
 | امتیازدهی و تولید داده | Python در `scripts/build_data.py` و `scripts/build_radar.py` به‌همراه دادهٔ تعریف‌شده در `content_base.py` و `content_top7.py` | بخش اصلی منطق محصول هنوز Rust نیست. |
-| گزارش و انتشار استاتیک | Python در `scripts/build_report.py` و `scripts/export_site.py` | Pages مستقیماً از خروجی Rust تولید نمی‌شود. |
+| گزارش Markdown | Python در `scripts/build_report.py` | هنوز مهاجرت نشده است. |
+| انتشار استاتیک | exporter معادل در `pipeline/` با Rust اضافه شده و خروجی Pages را از `dashboard.json` می‌سازد؛ اسکریپت Python قدیمی فعلاً برای مقایسه نگه داشته شده است. | خروجی Rust روی `site/` بازتولید و بررسی شده است؛ هنوز ورودی داده و امتیازدهی از Python می‌آیند. |
 | رابط | HTML/CSS/JavaScript فارسی با فونت Vazirmatn | متن و صفحه راست‌چین‌اند و اعداد/تاریخ‌ها در مرورگر به قالب فارسی نمایش داده می‌شوند؛ payload تاریخ و نرخ ارز ثابت دارد. |
 | انتشار روزانه | در این checkout فایل workflow زمان‌بندی‌شدهٔ GitHub Actions وجود ندارد | ادعای «اکشن زمان‌بندی‌شده» در داده/متد با تنظیمات مخزن محلی هم‌خوان نیست و باید پیش از انتشار روزانه راستی‌آزمایی شود. |
 
 ## مسیر مهاجرت پیشنهادی
 
-1. تبدیل دو manifest موجود به یک Cargo workspace بدون تغییر خروجی برنامه‌ها.
+1. **انجام شد:** تبدیل دو manifest موجود به یک Cargo workspace و افزودن crate `pipeline`.
 2. استخراج مدل‌های مشترک (`Source`, `CrawlRecord`, `Repo`, `Idea`, `Score`) و اعتبارسنجی schema در crate داده.
 3. انتقال وزن‌ها، معیارها، تعریف ۲۶ ایده، جزئیات هفت ایده و سناریوهای مالی از Python به فایل‌های JSON/YAML با schema version؛ Rust مسئول اعتبارسنجی و محاسبه باشد تا متن محتوایی از منطق امتیاز جدا بماند.
 4. انتقال محاسبهٔ گیت، رتبه‌بندی، ساخت رادار و اعمال تصمیم تأییدشده به Rust؛ تولید خروجی‌های `dashboard.json`, `ideas.json`, `top7.json`, `sources.json` و گزارش Markdown از همان مدل.
@@ -35,6 +36,6 @@
 
 ## منابع فنی راهنما
 
-- پیاده‌سازی فعلی: `crawler/Cargo.toml`, `crawler/src/main.rs`, `app/Cargo.toml`, `app/src/main.rs` و `scripts/`.
+- پیاده‌سازی فعلی: workspace در `Cargo.toml`، crawler در `crawler/`، سرور در `app/`، exporter در `pipeline/` و مراحل باقیمانده در `scripts/`.
 - [Spire](https://docs.rs/spire/latest/spire/) به‌عنوان مرجع طراحی crawler Rust برای routing، concurrency محدود، robots و politeness بررسی شده است؛ در وضعیت فعلی وابستگی پروژه نیست.
 - قواعد محلی Cursor در `.cursor/` قرار دارند و بنا بر درخواست پروژه در `.gitignore` هستند؛ بنابراین روی cloneها یا GitHub در دسترس نخواهند بود.

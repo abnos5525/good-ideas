@@ -13,7 +13,3 @@ serde_json = "1"
 [dev-dependencies]
 tower = { version = "0.5", features = ["util"] }
 
-[profile.release]
-opt-level = 3
-lto = "thin"
-strip = true

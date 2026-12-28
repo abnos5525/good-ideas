@@ -1,0 +1,10 @@
+[package]
+name = "capital-pipeline"
+version = "0.1.0"
+edition = "2021"
+description = "Rust data validation and static GitHub Pages export for دفتر سرمایه"
+license = "MIT"
+
+[dependencies]
+serde_json = "1"
+
