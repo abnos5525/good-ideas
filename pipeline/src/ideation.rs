@@ -302,6 +302,7 @@ pub fn run(data_dir: &Path, content_path: &Path) -> Result<(), Box<dyn Error>> {
         .as_array()
         .into_iter()
         .flatten()
+        .filter(|candidate| candidate.is_object())
         .take(1)
         .cloned()
         .map(|candidate| review(candidate, &allowed_urls, &allowed_repos))
