@@ -16,6 +16,11 @@
 
 ```powershell
 cargo check --workspace
+cargo run -p iran2027-crawler
+cargo run -p capital-pipeline -- radar
+cargo run -p capital-pipeline -- build
+python scripts/build_report.py
+cargo run -p capital-desk-2027 --manifest-path app/Cargo.toml
 cargo run -p capital-pipeline -- export --out target/site-preview
 ```
 
@@ -33,8 +38,12 @@ cargo run -p capital-desk-2027 --manifest-path app/Cargo.toml
 
 سرور داده و assetها را هنگام کامپایل در binary قرار می‌دهد. برای دیدن دادهٔ جدید باید ابتدا دادهٔ داشبورد را بسازید و سپس سرویس را دوباره کامپایل کنید.
 
+رادار ورودی `research/data/crawl_report.json` و snapshots زیر `research/data/live/` را می‌خواند و `radar.json`, `radar_state.json` و `radar_applied.json` را می‌سازد. برای بازسازی تاریخ‌محور در محیط توسعه می‌توان `--today YYYY-MM-DD` داد. خروجی پیش‌فرض به مسیر `research/data/` می‌نویسد.
+
+محتوای کاتالوگ از `pipeline/content.json` خوانده می‌شود و JSONهای قابل انتشار در `research/data/` ساخته می‌شوند. crawler نیز مسیر داده را از محل crate پیدا می‌کند و لازم نیست shell از پوشهٔ خاصی اجرا شود. workflow در `.github/workflows/daily-research.yml` روی push به `main`، زمان‌بندی روزانه و اجرای دستی کار می‌کند؛ برای انتشار واقعی باید منبع GitHub Pages در تنظیمات مخزن روی **GitHub Actions** باشد.
+
 ## مرزهای فعلی مهاجرت
 
-سرور، crawler و exporter اکنون crateهای Rust در یک workspace هستند. منطق اصلی ساخت ایده‌ها و امتیازها و تولید رادار هنوز در `scripts/build_data.py` و `scripts/build_radar.py` است؛ گزارش Markdown هم در `scripts/build_report.py` ساخته می‌شود. تا زمان انتقال و جایگزینی این مراحل، pipeline پژوهش هنوز یکپارچه و تماماً Rust نیست.
+سرور، crawler، ساخت رادار، محاسبه و ساخت JSONهای داشبورد و exporter اکنون crateهای Rust در یک workspace هستند. تولید گزارش Markdown هنوز در `scripts/build_report.py` انجام می‌شود. crawler و ساخت داشبورد نیاز به دسترسی شبکه/API دارند؛ دستورهای `--offline` فقط برای توسعه و بازسازی دادهٔ موجود‌اند.
 
 رادار عمومی GitHub پیشنهاد می‌سازد. افزودن یا جایگزینی ایده و مخزن نیازمند تصمیم صریح ثبت‌شده است؛ اجرای crawler به‌تنهایی نباید سبد منتشرشده را عوض کند.

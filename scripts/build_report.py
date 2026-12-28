@@ -2,7 +2,7 @@
 """Generate research/report.md (Persian, cited research report) from research/data/dashboard.json.
 
 The report is derived from the same dataset that powers the interactive dashboard, so the daily
-GitHub radar run can regenerate both without hand-editing. Run after scripts/build_data.py:
+GitHub radar run can regenerate both without hand-editing. Run after the Rust data pipeline:
 
     python scripts/build_report.py
 
@@ -377,7 +377,7 @@ def build(d: dict) -> str:
         add("")
         add(f"- آستانه‌ی امتیاز تطابق: {pol.get('match_threshold')} · حداقل ستاره: {pol.get('min_stars')} · حداکثر عمر مخزن: {pol.get('max_created_days')} روز · حداکثر فاصله‌ی آخرین تغییر: {pol.get('max_pushed_days')} روز · حداکثر مخزن در هر ایده: {pol.get('max_repos_per_idea')}")
         add(f"- مجوزهای مجاز: {', '.join(pol.get('permissive_licenses', []))}")
-        add("- افزودن یا جایگزینی فقط با ثبت تصمیم `approve` در `research/data/radar_decisions.json` و سپس اجرای `build_radar.py` و `build_data.py` اعمال می‌شود؛ همه‌ی موارد دیگر فقط پیشنهاد می‌مانند.")
+        add("- افزودن یا جایگزینی فقط با ثبت تصمیم `approve` در `research/data/radar_decisions.json` و سپس اجرای `cargo run -p capital-pipeline -- radar` و `cargo run -p capital-pipeline -- build` اعمال می‌شود؛ همه‌ی موارد دیگر فقط پیشنهاد می‌مانند.")
         hist = (radar.get("state") or {}).get("history", [])
         if hist:
             add("")
@@ -434,9 +434,9 @@ def build(d: dict) -> str:
     add("# ۱) خزش زنده (نیاز به اجرا از پوشه‌ی crawler؛ در GitHub Actions با GITHUB_TOKEN)")
     add("cd crawler && cargo run --release && cd ..")
     add("# ۲) رادار: مقایسه‌ی مخازن تازه با ۲۶ ایده، ساخت پیشنهادها و بذرها")
-    add("python scripts/build_radar.py")
+    add("cargo run -p capital-pipeline -- radar")
     add("# ۳) اعتبارسنجی و ساخت داده‌ی داشبورد (گیت ساخت سریع + اعمال تأییدهای رادار)")
-    add("python scripts/build_data.py")
+    add("cargo run -p capital-pipeline -- build")
     add("# ۴) گزارش، تست‌ها و خروجی استاتیک GitHub Pages")
     add("python scripts/build_report.py")
     add("cargo test --manifest-path app/Cargo.toml")
@@ -445,14 +445,14 @@ def build(d: dict) -> str:
     add("")
     add("گردش کار روزانه در `.github/workflows/daily.yml` همین مراحل را هر روز اجرا می‌کند، داده‌های به‌روزشده را در `research/data/` کامیت می‌کند و سایت استاتیک را روی GitHub Pages منتشر می‌کند.")
     add("")
-    add("> این گزارش به‌صورت خودکار از `research/data/dashboard.json` با `scripts/build_report.py` ساخته می‌شود؛ برای ویرایش دستی محتوا، `scripts/content_base.py`، `scripts/content_top7.py` یا `scripts/build_radar.py` را تغییر دهید و خط لوله را دوباره اجرا کنید.")
+    add("> این گزارش به‌صورت خودکار از `research/data/dashboard.json` با `scripts/build_report.py` ساخته می‌شود؛ محتوای ایده‌ها در `pipeline/content.json` و قواعد رادار در `pipeline/radar_rules.json` نگهداری می‌شوند.")
     add("")
     return "\n".join(L)
 
 
 def main() -> None:
     if not DATA.exists():
-        raise SystemExit("dashboard.json not found; run scripts/build_data.py first")
+        raise SystemExit("dashboard.json not found; run `cargo run -p capital-pipeline -- build` first")
     d = json.loads(DATA.read_text(encoding="utf-8"))
     md = build(d)
     OUT.write_text(md, encoding="utf-8", newline="\n")

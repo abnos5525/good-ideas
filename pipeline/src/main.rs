@@ -5,20 +5,27 @@ use std::fs;
 use std::io;
 use std::path::{Path, PathBuf};
 
+mod build;
+mod radar;
+
 const CSP: &str = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'";
 const NOSCRIPT_OLD: &str = "برای مشاهده‌ی داشبورد تعاملی، جاوااسکریپت را فعال کنید. داده‌ها از مسیر <code>/api/dashboard</code> نیز در دسترس‌اند.";
 const NOSCRIPT_NEW: &str = "برای مشاهده‌ی داشبورد تعاملی، جاوااسکریپت را فعال کنید. داده‌ها در فایل assets/data.js هم موجود است.";
 
 struct Config {
+    command: String,
     out: PathBuf,
     base: String,
     data: PathBuf,
     assets: PathBuf,
+    data_dir: PathBuf,
+    content: PathBuf,
+    today: Option<String>,
     clean: bool,
 }
 
 fn usage() -> &'static str {
-    "capital-pipeline export [--out PATH] [--base /good-ideas/] [--data PATH] [--assets PATH] [--clean]"
+    "capital-pipeline build [--data-dir PATH] [--content PATH]\ncapital-pipeline radar [--data-dir PATH] [--today YYYY-MM-DD]\ncapital-pipeline export [--out PATH] [--base /good-ideas/] [--data PATH] [--assets PATH] [--clean]"
 }
 
 fn parse_args() -> Result<Config, Box<dyn Error>> {
@@ -32,14 +39,18 @@ fn parse_args() -> Result<Config, Box<dyn Error>> {
         println!("{}", usage());
         std::process::exit(0);
     }
-    if command != "export" {
+    if command != "export" && command != "radar" && command != "build" {
         return Err(format!("unknown command `{command}`\n{}", usage()).into());
     }
     let mut config = Config {
+        command,
         out: root.join("site-rust"),
         base: "/good-ideas/".to_owned(),
         data: root.join("research/data/dashboard.json"),
         assets: root.join("app/assets"),
+        data_dir: root.join("research/data"),
+        content: root.join("pipeline/content.json"),
+        today: None,
         clean: false,
     };
     while let Some(arg) = args.next() {
@@ -50,6 +61,13 @@ fn parse_args() -> Result<Config, Box<dyn Error>> {
             "--assets" => {
                 config.assets = PathBuf::from(args.next().ok_or("--assets requires a path")?)
             }
+            "--data-dir" => {
+                config.data_dir = PathBuf::from(args.next().ok_or("--data-dir requires a path")?)
+            }
+            "--content" => {
+                config.content = PathBuf::from(args.next().ok_or("--content requires a path")?)
+            }
+            "--today" => config.today = Some(args.next().ok_or("--today requires YYYY-MM-DD")?),
             "--clean" => config.clean = true,
             "--help" | "-h" => {
                 println!("{}", usage());
@@ -259,7 +277,30 @@ fn export(config: Config) -> Result<(), Box<dyn Error>> {
 }
 
 fn main() {
-    let result = parse_args().and_then(export);
+    let result = parse_args().and_then(|config| {
+        if config.command == "radar" {
+            let data_dir = if config.data_dir.is_absolute() {
+                config.data_dir
+            } else {
+                env::current_dir()?.join(config.data_dir)
+            };
+            radar::build(&data_dir, config.today.as_deref())
+        } else if config.command == "build" {
+            let data_dir = if config.data_dir.is_absolute() {
+                config.data_dir
+            } else {
+                env::current_dir()?.join(config.data_dir)
+            };
+            let content = if config.content.is_absolute() {
+                config.content
+            } else {
+                env::current_dir()?.join(config.content)
+            };
+            build::build(&data_dir, &content)
+        } else {
+            export(config)
+        }
+    });
     if let Err(error) = result {
         eprintln!("capital-pipeline: {error}");
         std::process::exit(2);

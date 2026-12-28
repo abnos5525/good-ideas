@@ -51,7 +51,7 @@
   const dom = {};
   function cacheDom() {
     [
-      'heroRing', 'ticketCategory', 'ticketTitle', 'ticketTagline', 'ticketTags', 'ticketScore', 'ticketSpeed', 'ticketRevenue',
+      'heroRing', 'ticketCategory', 'ticketTitle', 'ticketTagline', 'ticketTags', 'ticketScore', 'ticketSpeed', 'ticketRevenue', 'liveDate',
       'ticketComp', 'tickerTrack', 'heroStats', 'barChart', 'scatterChart', 'radarSelect', 'radarChart', 'insightsList',
       'top7Grid', 'econMetric', 'economicsChart', 'econFoot', 'matrixSearch', 'sectorFilters', 'tierFilters', 'matrixSort',
       'matrixCount', 'matrixHead', 'matrixBody', 'matrixEmpty', 'clearFilters', 'constraintsGrid', 'methodSteps', 'crawlMeta',
@@ -90,7 +90,7 @@
     const items = [
       faInt(reg.apps || 712) + ' اپلیکیشن راست در رجیستری Rustyard',
       faInt(state.meta.stats.ideas) + ' ایده در سه لایه؛ ' + faInt(state.meta.stats.top7) + ' برنده نهایی',
-      'دلار آزاد ≈ ' + faNum(state.meta.fx.usd_toman) + ' تومان',
+      'دلار آزاد ≈ ' + faNum(state.meta.fx.usd_toman) + ' تومان · ثبت ' + state.meta.fx.date,
       faInt(reg.verified_build || 527) + ' ساخت تأییدشده در رجیستری',
       (lic ? faInt(lic.count) + ' اپ با مجوز ' + lic.key : 'MIT، Apache، GPL و AGPL') + '؛ تنوع مجوزها',
       faInt(state.meta.stats.repos) + ' مخزن ترکیب‌شده؛ ' + faInt(state.meta.stats.sources) + ' منبع ثبت‌شده',
@@ -430,7 +430,7 @@
     const r = state.radar;
     if (!dom.radarWrap) return;
     if (!r) {
-      dom.radarWrap.innerHTML = '<div class="panel"><p class="empty-state" style="margin:0">داده‌ی رادار هنوز ساخته نشده است. خزنده را اجرا کنید و سپس <code dir="ltr">python scripts/build_radar.py</code> و <code dir="ltr">python scripts/build_data.py</code>.</p></div>';
+      dom.radarWrap.innerHTML = '<div class="panel"><p class="empty-state" style="margin:0">داده‌ی رادار هنوز ساخته نشده است. ابتدا خزنده را اجرا کنید، سپس <code dir="ltr">cargo run -p capital-pipeline -- radar</code> و <code dir="ltr">cargo run -p capital-pipeline -- build</code>.</p></div>';
       return;
     }
     const st = r.stats || {};
@@ -992,6 +992,7 @@
   function prepare() {
     const d = state.data;
     state.meta = d.meta;
+    if (dom.liveDate) dom.liveDate.textContent = 'داده ' + faDate(state.meta.generated_at || state.meta.fx.date);
     state.ideas = d.ideas;
     state.top7 = d.ideas.filter((i) => i.tier === 'top7');
     state.byId = new Map(d.ideas.map((i) => [i.id, i]));

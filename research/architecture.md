@@ -10,21 +10,22 @@
 |---|---|---|
 | داشبورد/API | Rust، Axum، داده و assetهای embed شده | باینری سرویس مستقل است؛ داده هنگام build در باینری تثبیت می‌شود. |
 | crawler | Rust، reqwest و scraper | خزش ترتیبی و دارای مکث ثابت است؛ محدودیت دسترسی ثبت می‌شود، اما پشتیبانی robots.txt ساده است و retry/Retry-After ندارد. |
-| امتیازدهی و تولید داده | Python در `scripts/build_data.py` و `scripts/build_radar.py` به‌همراه دادهٔ تعریف‌شده در `content_base.py` و `content_top7.py` | بخش اصلی منطق محصول هنوز Rust نیست. |
+| امتیازدهی و تولید داشبورد | Rust در `pipeline/src/build.rs` با کاتالوگ محتوایی `pipeline/content.json` | فرمول رتبه‌بندی و تولید JSONها منتقل شده؛ گزارش Markdown همچنان Python است. |
+| رادار روزانه | Rust در `pipeline/src/radar.rs`؛ قواعد واژه/تم در `pipeline/radar_rules.json` | snapshot، state و تصمیم‌ها را از داده‌های محلی می‌خواند؛ جایگزینی ایده نیازمند تأیید انسانی است. |
 | گزارش Markdown | Python در `scripts/build_report.py` | هنوز مهاجرت نشده است. |
 | انتشار استاتیک | exporter معادل در `pipeline/` با Rust اضافه شده و خروجی Pages را از `dashboard.json` می‌سازد؛ اسکریپت Python قدیمی فعلاً برای مقایسه نگه داشته شده است. | خروجی Rust روی `site/` بازتولید و بررسی شده است؛ هنوز ورودی داده و امتیازدهی از Python می‌آیند. |
 | رابط | HTML/CSS/JavaScript فارسی با فونت Vazirmatn | متن و صفحه راست‌چین‌اند و اعداد/تاریخ‌ها در مرورگر به قالب فارسی نمایش داده می‌شوند؛ payload تاریخ و نرخ ارز ثابت دارد. |
-| انتشار روزانه | در این checkout فایل workflow زمان‌بندی‌شدهٔ GitHub Actions وجود ندارد | ادعای «اکشن زمان‌بندی‌شده» در داده/متد با تنظیمات مخزن محلی هم‌خوان نیست و باید پیش از انتشار روزانه راستی‌آزمایی شود. |
+| انتشار روزانه | workflow در `.github/workflows/daily-research.yml` برای push به `main`، اجرای روزانه و اجرای دستی تعریف شده است | اجرای واقعی تا push شدن workflow و تنظیم GitHub Pages روی منبع Actions تأیید نمی‌شود. |
 
 ## مسیر مهاجرت پیشنهادی
 
 1. **انجام شد:** تبدیل دو manifest موجود به یک Cargo workspace و افزودن crate `pipeline`.
 2. استخراج مدل‌های مشترک (`Source`, `CrawlRecord`, `Repo`, `Idea`, `Score`) و اعتبارسنجی schema در crate داده.
-3. انتقال وزن‌ها، معیارها، تعریف ۲۶ ایده، جزئیات هفت ایده و سناریوهای مالی از Python به فایل‌های JSON/YAML با schema version؛ Rust مسئول اعتبارسنجی و محاسبه باشد تا متن محتوایی از منطق امتیاز جدا بماند.
-4. انتقال محاسبهٔ گیت، رتبه‌بندی، ساخت رادار و اعمال تصمیم تأییدشده به Rust؛ تولید خروجی‌های `dashboard.json`, `ideas.json`, `top7.json`, `sources.json` و گزارش Markdown از همان مدل.
+3. **انجام شد:** انتقال کاتالوگ محتوا به `pipeline/content.json` و فرمول امتیازدهی، گیت و تولید `dashboard.json`, `ideas.json`, `top7.json`, `sources.json` به `pipeline/src/build.rs`.
+4. انتقال گزارش Markdown به Rust؛ گزارش فعلاً با `scripts/build_report.py` ساخته می‌شود.
 5. بهبود crawler با concurrency محدود، زمان‌بندی per-origin، `Retry-After`، retry محدود، سقف اندازهٔ پاسخ، مدیریت redirect و robots parser استاندارد. API رسمی GitHub نسبت به scraping صفحهٔ Trending اولویت دارد.
 6. حفظ دروازهٔ انسانی برای هر جایگزینی ایده یا مخزن. نگهداری تاریخچهٔ snapshot و ثبت توضیح، شواهد و نام تصمیم‌گیرنده؛ اجرای روزانه فقط پیشنهاد و diff بسازد.
-7. ساخت GitHub Actions روزانه پس از تکمیل pipeline Rust: اجرای crawl/build، نگهداری artifact و گزارش شکست، سپس انتشار Pages. هیچ کلید سرویس مدل زبانی در workflow لازم نباشد؛ اگر تولید متن با مدل اضافه شد، فقط پیشنهادِ قابل بازبینی تولید کند.
+7. **workflow آماده است:** اجرای crawl/build، ذخیرهٔ snapshot و گزارش، سپس انتشار Pages؛ هیچ کلید سرویس مدل زبانی لازم ندارد. برای فعال شدن انتشار، Pages باید روی GitHub Actions تنظیم باشد.
 8. یک منبع زمان/منطقهٔ زمانی مشخص برای `Asia/Tehran`، تاریخ جلالی برای نمایش و ISO 8601 برای ذخیره؛ نرخ ارز باید منبع، زمان مشاهده و وضعیت برآورد را داشته باشد و با دادهٔ قدیمی به‌عنوان زنده نمایش داده نشود.
 
 ## قواعد امتیاز و جایگزینی

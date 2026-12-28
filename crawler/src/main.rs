@@ -413,7 +413,11 @@ fn parse_atom(xml: &str) -> Value {
 
 #[tokio::main]
 async fn main() {
-    let out_dir = PathBuf::from("..").join("research").join("data");
+    let out_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+        .parent()
+        .expect("crawler crate has a workspace parent")
+        .join("research")
+        .join("data");
     let _ = std::fs::create_dir_all(out_dir.join("live"));
     let client = reqwest::Client::builder()
         .user_agent(UA)
