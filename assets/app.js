@@ -516,7 +516,7 @@
 
     const ai = r.ideation || {};
     const candidates = ai.candidates || [];
-    dom.radarAiMeta.textContent = ai.status === 'reviewed' ? faDate(ai.generated_at) + ' · یک درخواست مدل' : 'نیازمند تنظیم مدل';
+    dom.radarAiMeta.textContent = ai.status === 'reviewed' ? faDate(ai.generated_at) + (ai.promoted ? ' · ارتقا انجام شد' : ' · یک درخواست مدل') : 'نیازمند تنظیم مدل';
     dom.radarAiIdeas.innerHTML = candidates.length ? candidates.map((c) => {
       const debate = c.debate || {};
       const evidence = c.demand_evidence || [];
@@ -525,7 +525,7 @@
         '<p><b>MVP:</b> ' + esc(c.mvp || 'نامشخص') + ' · <b>قیمت:</b> ' + esc(c.price_toman || 'نیازمند بررسی') + '</p>' +
         (evidence.length ? '<ul class="ai-evidence">' + evidence.slice(0, 3).map((e) => '<li>' + esc(e.claim || 'شاهد بازار') + ' · <a href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener noreferrer">منبع ↗</a></li>').join('') + '</ul>' : '') +
         '<ul>' + [['founder','بنیان‌گذار'],['buyer','خریدار شکاک'],['engineer','مهندس'],['growth','رشد'],['investor','سرمایه‌گذار']].map(([role,label]) => debate[role] ? '<li><b>' + label + ':</b> ' + esc(debate[role]) + '</li>' : '').join('') + '</ul>' +
-        '<p class="ai-idea-verdict">' + esc(c.decision || '') + '</p></section>';
+        '<p class="ai-idea-verdict">' + esc(ai.promoted ? ('به امتیاز ' + ai.candidates[0].weighted_score_100 + ' رسید و ایده‌ی ' + (ai.replaced_id || '') + ' را جایگزین کرد.') : (ai.promotion_reason || c.decision || '')) + '</p></section>';
     }).join('') : '<p class="empty-state" style="margin:0">' + (ai.status === 'needs_configuration' ? 'داوری مولد هنوز فعال نیست. برای اجرای روزانه، IDEA_API_KEY را در GitHub Secrets و IDEA_API_URL و IDEA_MODEL را در Variables ثبت کن.' : 'در این اجرا نامزد تازه‌ای برای داوری ساخته نشد.') + '</p>';
 
     const hist = (r.state && r.state.history) || [];
