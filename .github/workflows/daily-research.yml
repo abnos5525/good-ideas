@@ -25,6 +25,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     env:
       GITHUB_TOKEN: ${{ github.token }}
+      IDEA_API_KEY: ${{ secrets.IDEA_API_KEY }}
+      IDEA_API_URL: ${{ vars.IDEA_API_URL }}
+      IDEA_MODEL: ${{ vars.IDEA_MODEL }}
 
     steps:
       - name: Get repository
@@ -44,6 +47,7 @@ jobs:
       - name: Build radar and dashboard data
         run: |
           cargo run --release --locked -p capital-pipeline -- radar
+          cargo run --release --locked -p capital-pipeline -- ideate
           cargo run --release --locked -p capital-pipeline -- build
 
       - name: Render Persian research report

@@ -370,6 +370,12 @@ pub fn build(data_dir: &Path, content_path: &Path) -> Result<(), Box<dyn Error>>
         r["catalog_count"] = json!(arr(&radar["catalog"]).len());
         r["applied"] = applied_doc["applied"].clone();
         r["decision_errors"] = applied_doc["errors"].clone();
+        let ideation_path = data_dir.join("ai_ideas.json");
+        r["ideation"] = if ideation_path.is_file() {
+            serde_json::from_slice(&fs::read(ideation_path)?)?
+        } else {
+            json!({"status":"not_run","candidates":[]})
+        };
         r
     };
     let top7: Vec<Value> = ideas

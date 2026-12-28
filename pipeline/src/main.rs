@@ -6,6 +6,7 @@ use std::io;
 use std::path::{Path, PathBuf};
 
 mod build;
+mod ideation;
 mod radar;
 
 const CSP: &str = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'";
@@ -25,7 +26,7 @@ struct Config {
 }
 
 fn usage() -> &'static str {
-    "capital-pipeline build [--data-dir PATH] [--content PATH]\ncapital-pipeline radar [--data-dir PATH] [--today YYYY-MM-DD]\ncapital-pipeline export [--out PATH] [--base /good-ideas/] [--data PATH] [--assets PATH] [--clean]"
+    "capital-pipeline build [--data-dir PATH] [--content PATH]\ncapital-pipeline radar [--data-dir PATH] [--today YYYY-MM-DD]\ncapital-pipeline ideate [--data-dir PATH] [--content PATH]\ncapital-pipeline export [--out PATH] [--base /good-ideas/] [--data PATH] [--assets PATH] [--clean]"
 }
 
 fn parse_args() -> Result<Config, Box<dyn Error>> {
@@ -39,7 +40,7 @@ fn parse_args() -> Result<Config, Box<dyn Error>> {
         println!("{}", usage());
         std::process::exit(0);
     }
-    if command != "export" && command != "radar" && command != "build" {
+    if command != "export" && command != "radar" && command != "build" && command != "ideate" {
         return Err(format!("unknown command `{command}`\n{}", usage()).into());
     }
     let mut config = Config {
@@ -297,6 +298,18 @@ fn main() {
                 env::current_dir()?.join(config.content)
             };
             build::build(&data_dir, &content)
+        } else if config.command == "ideate" {
+            let data_dir = if config.data_dir.is_absolute() {
+                config.data_dir
+            } else {
+                env::current_dir()?.join(config.data_dir)
+            };
+            let content = if config.content.is_absolute() {
+                config.content
+            } else {
+                env::current_dir()?.join(config.content)
+            };
+            ideation::run(&data_dir, &content)
         } else {
             export(config)
         }
