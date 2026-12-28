@@ -52,11 +52,19 @@ jobs:
       - name: Export static site
         run: cargo run --release --locked -p capital-pipeline -- export --out site --clean --base /good-ideas/
 
+      - name: Publish files for the current Pages branch source
+        run: |
+          cp site/index.html ./index.html
+          cp site/404.html ./404.html
+          cp site/.nojekyll ./.nojekyll
+          mkdir -p assets
+          cp -R site/assets/. assets/
+
       - name: Save daily snapshots and report
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research/data/ research/report.md
+          git add research/data/ research/report.md index.html 404.html .nojekyll assets/
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh daily research snapshots [skip ci]"
             git push
