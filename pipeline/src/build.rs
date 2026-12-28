@@ -142,8 +142,256 @@ fn output_json(path: &Path, value: &Value) -> Result<(), Box<dyn Error>> {
     Ok(())
 }
 
+fn keep_current(ai_path: &Path, review: &mut Value, reason: &str) -> Result<bool, Box<dyn Error>> {
+    review["promoted"] = json!(false);
+    review["promotion_reason"] = json!(reason);
+    output_json(ai_path, review)?;
+    Ok(false)
+}
+
+fn promote_ai_candidate(
+    content: &mut Value,
+    data_dir: &Path,
+    content_path: &Path,
+) -> Result<bool, Box<dyn Error>> {
+    let ai_path = data_dir.join("ai_ideas.json");
+    if !ai_path.is_file() {
+        return Ok(false);
+    }
+    let mut review: Value = serde_json::from_slice(&fs::read(&ai_path)?)?;
+    if review["promotion_blocked"] == true {
+        return Ok(false);
+    }
+    let Some(candidate) = arr(&review["candidates"])
+        .iter()
+        .find(|c| c["qualified"] == true)
+        .cloned()
+    else {
+        return Ok(false);
+    };
+    let mut idea = candidate["idea"].clone();
+    let new_id = s(&idea, "id").to_owned();
+    if new_id.is_empty()
+        || content["ideas"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .any(|i| s(i, "id") == new_id)
+    {
+        return Ok(false);
+    }
+    let weights = &content["meta"]["weights"];
+    let weighted = score(&idea, weights)?;
+    if weighted < 95.0 {
+        return keep_current(
+            &ai_path,
+            &mut review,
+            "امتیاز باز‌محاسبه‌شده در Rust کمتر از ۹۵ است.",
+        );
+    }
+
+    let data_root = Path::new(env!("CARGO_MANIFEST_DIR"));
+    let rules: Value = serde_json::from_slice(&fs::read(data_root.join("radar_rules.json"))?)?;
+    let permissive: HashSet<String> = arr(&rules["PERMISSIVE"])
+        .iter()
+        .filter_map(Value::as_str)
+        .map(str::to_owned)
+        .collect();
+    let radar: Value = serde_json::from_slice(&fs::read(data_dir.join("radar.json"))?)?;
+    let catalog: HashMap<String, &Value> = arr(&radar["catalog"])
+        .iter()
+        .map(|r| (s(r, "url").trim_end_matches('/').to_ascii_lowercase(), r))
+        .collect();
+    let mut repos = Vec::new();
+    let selected_urls: HashSet<String> = arr(&candidate["repo_urls"])
+        .iter()
+        .filter_map(Value::as_str)
+        .map(|url| url.trim_end_matches('/').to_ascii_lowercase())
+        .collect();
+    let mut role_urls = HashSet::new();
+    for role in arr(&candidate["repo_roles"]) {
+        let url = s(role, "url").trim_end_matches('/').to_ascii_lowercase();
+        if !selected_urls.contains(&url) || !role_urls.insert(url.clone()) {
+            return keep_current(
+                &ai_path,
+                &mut review,
+                "نقش‌های مخازن با فهرست دقیق repoهای امتیازگرفته‌شده جور نیست.",
+            );
+        }
+        let Some(record) = catalog.get(&url) else {
+            return keep_current(
+                &ai_path,
+                &mut review,
+                "یکی از مخازن نامزد در رادار امروز پیدا نشد.",
+            );
+        };
+        if !permissive.contains(s(record, "license")) {
+            return keep_current(
+                &ai_path,
+                &mut review,
+                "مجوز یکی از مخازن برای استفاده‌ی تجاری روشن و مجاز نیست.",
+            );
+        }
+        let name = s(record, "name");
+        repos.push(json!({"name":name,"url":record["url"],"stars":record["stars"],"license":record["license"],
+            "role":role["role"],"why":role["why"],"source":"ai-ideation"}));
+    }
+    if !(2..=5).contains(&repos.len()) || role_urls != selected_urls {
+        return keep_current(
+            &ai_path,
+            &mut review,
+            "ترکیب نهایی باید ۲ تا ۵ مخزن معتبر داشته باشد.",
+        );
+    }
+    idea["repos"] = json!(repos);
+    idea["repoNotes"] = json!(repos
+        .iter()
+        .map(|r| json!({
+            "name":r["name"],"note":format!("{}؛ {}",s(r,"role"),s(r,"why"))
+        }))
+        .collect::<Vec<_>>());
+    idea["scores"] = candidate["scores"].clone();
+    idea["weightedRaw"] = json!(weighted);
+    idea["tier"] = json!("top7");
+    idea["sources"] = candidate["idea"]["sources"].clone();
+    let source_ids: HashSet<String> = arr(&content["sources"])
+        .iter()
+        .map(|v| s(v, "id").to_owned())
+        .collect();
+    let source_urls: HashMap<String, String> = arr(&content["sources"])
+        .iter()
+        .map(|v| (s(v, "id").to_owned(), s(v, "url").to_owned()))
+        .collect();
+    if arr(&idea["sources"]).len() < 2
+        || arr(&idea["sources"])
+            .iter()
+            .any(|v| !source_ids.contains(v.as_str().unwrap_or("")))
+    {
+        return keep_current(
+            &ai_path,
+            &mut review,
+            "دو منبع تقاضای ثبت‌شده برای پرونده‌ی کامل تأیید نشد.",
+        );
+    }
+    for competitor in arr(&idea["competitors"]) {
+        let source_id = s(competitor, "source");
+        let Some(source_url) = source_urls.get(source_id) else {
+            return keep_current(
+                &ai_path,
+                &mut review,
+                "شاهد رقیب به منبع ثبت‌شده‌ی معتبر وصل نیست.",
+            );
+        };
+        if !s(competitor, "url").is_empty() && s(competitor, "url") != source_url {
+            return keep_current(
+                &ai_path,
+                &mut review,
+                "URL رقیب با URL منبع ثبت‌شده تطبیق ندارد.",
+            );
+        }
+    }
+    let required = [
+        "concept",
+        "audience",
+        "problem",
+        "gapDetail",
+        "competitors",
+        "architecture",
+        "revenueModelDetail",
+        "pricing",
+        "scenarios",
+        "mvp",
+        "acquisition",
+        "viralLoop",
+        "risks",
+        "plan30",
+        "kpis",
+        "sources",
+    ];
+    if required.iter().any(|key| idea[*key].is_null()) || arr(&idea["scenarios"]["rows"]).len() != 3
+    {
+        return keep_current(
+            &ai_path,
+            &mut review,
+            "پرونده‌ی ایده یا سه سناریوی مالی کامل نیست.",
+        );
+    }
+    let full_gate = gate(&idea, true);
+    if full_gate["passed"] != true {
+        return keep_current(
+            &ai_path,
+            &mut review,
+            "گیت ساخت Rust راستی‌آزمایی نهایی را نپذیرفت.",
+        );
+    }
+    idea["gate"] = full_gate;
+
+    let ids: Vec<Value> = arr(&content["top7_ids"]).to_vec();
+    if ids.len() != 7 {
+        return Err("top7_ids must contain seven ideas before promotion".into());
+    }
+    let current_ideas = arr(&content["ideas"]);
+    let mut weakest: Option<(&Value, f64)> = None;
+    for id in ids.iter().filter_map(Value::as_str) {
+        let Some(existing) = current_ideas.iter().find(|i| s(i, "id") == id) else {
+            return Err(format!("top7 idea `{id}` missing during promotion").into());
+        };
+        let current_score = score(existing, weights)?;
+        if weakest.is_none_or(|(_, score)| current_score < score) {
+            weakest = Some((existing, current_score));
+        }
+    }
+    let (replaced, replaced_score) = weakest.ok_or("top7 list is empty")?;
+    if weighted <= replaced_score {
+        review["promoted"] = json!(false);
+        review["promotion_reason"] = json!(format!(
+            "نمره‌ی {weighted} از ضعیف‌ترین برنده‌ی فعلی ({replaced_score}) بالاتر نیست."
+        ));
+        output_json(&ai_path, &review)?;
+        return Ok(false);
+    }
+    let old_id = s(replaced, "id").to_owned();
+    let old_snapshot = replaced.clone();
+    let date = s(&review, "generated_at").to_owned();
+    let history_path = data_dir.join("ai_promotion_history.json");
+    let mut history: Value = if history_path.is_file() {
+        serde_json::from_slice(&fs::read(&history_path)?)?
+    } else {
+        json!({"version":1,"events":[]})
+    };
+    let event_id = format!("{date}:{new_id}");
+    history["events"]
+        .as_array_mut()
+        .ok_or("promotion history events must be an array")?
+        .push(json!({
+            "event_id":event_id,"date":date,"promoted_id":new_id,"replaced_id":old_id,
+            "new_score":weighted,"replaced_score":replaced_score,"reverted_at":Value::Null,
+            "replaced_snapshot":old_snapshot,"promoted_snapshot":idea.clone()
+        }));
+    content["ideas"]
+        .as_array_mut()
+        .ok_or("content ideas must be an array")?
+        .push(idea);
+    let mut top_ids: Vec<Value> = ids.iter().cloned().collect();
+    if let Some(slot) = top_ids.iter_mut().find(|id| id.as_str() == Some(&old_id)) {
+        *slot = json!(new_id);
+    }
+    content["top7_ids"] = json!(top_ids);
+    output_json(&history_path, &history)?;
+    output_json(content_path, content)?;
+    review["promoted"] = json!(true);
+    review["replaced_id"] = json!(old_id);
+    review["promotion_event"] = json!(event_id);
+    output_json(&ai_path, &review)?;
+    println!(
+        "ideation: promoted {new_id} ({weighted}/100), replaced {old_id} ({replaced_score}/100)"
+    );
+    Ok(true)
+}
+
 pub fn build(data_dir: &Path, content_path: &Path) -> Result<(), Box<dyn Error>> {
-    let content: Value = serde_json::from_slice(&fs::read(content_path)?)?;
+    let mut content: Value = serde_json::from_slice(&fs::read(content_path)?)?;
+    promote_ai_candidate(&mut content, data_dir, content_path)?;
     let mut ideas = content["ideas"]
         .as_array()
         .cloned()
@@ -415,6 +663,61 @@ pub fn build(data_dir: &Path, content_path: &Path) -> Result<(), Box<dyn Error>>
         dashboard["meta"]["stats"]["top7"].as_u64().unwrap_or(0),
         distinct.len(),
         arr(&dashboard["sources"]).len()
+    );
+    Ok(())
+}
+
+pub fn rollback_ai_promotion(
+    data_dir: &Path,
+    content_path: &Path,
+    promoted_id: &str,
+) -> Result<(), Box<dyn Error>> {
+    let history_path = data_dir.join("ai_promotion_history.json");
+    let mut history: Value = serde_json::from_slice(&fs::read(&history_path)?)?;
+    let event = history["events"]
+        .as_array_mut()
+        .ok_or("promotion history events must be an array")?
+        .iter_mut()
+        .rev()
+        .find(|event| s(event, "promoted_id") == promoted_id && event["reverted_at"].is_null())
+        .ok_or_else(|| format!("no active promotion found for `{promoted_id}`"))?;
+    let replaced_id = s(event, "replaced_id").to_owned();
+    let mut content: Value = serde_json::from_slice(&fs::read(content_path)?)?;
+    if !arr(&content["ideas"])
+        .iter()
+        .any(|idea| s(idea, "id") == replaced_id)
+    {
+        return Err(format!("saved idea `{replaced_id}` is missing from content.json").into());
+    }
+    let top_ids = content["top7_ids"]
+        .as_array_mut()
+        .ok_or("top7_ids must be an array")?;
+    let Some(slot) = top_ids
+        .iter_mut()
+        .find(|id| id.as_str() == Some(promoted_id))
+    else {
+        return Err(format!("promoted idea `{promoted_id}` is no longer in the top 7").into());
+    };
+    *slot = json!(replaced_id);
+    content["ideas"]
+        .as_array_mut()
+        .ok_or("content ideas must be an array")?
+        .retain(|idea| s(idea, "id") != promoted_id);
+    event["reverted_at"] = json!(utc_date());
+    output_json(&history_path, &history)?;
+    output_json(content_path, &content)?;
+    let ai_path = data_dir.join("ai_ideas.json");
+    if ai_path.is_file() {
+        let mut review: Value = serde_json::from_slice(&fs::read(&ai_path)?)?;
+        review["promoted"] = json!(false);
+        review["promotion_blocked"] = json!(true);
+        review["promotion_reason"] = json!(format!(
+            "ارتقای {promoted_id} برگردانده شد و {replaced_id} بازگشت."
+        ));
+        output_json(&ai_path, &review)?;
+    }
+    println!(
+        "ideation: rolled back {promoted_id}; restored {replaced_id}; rebuild dashboard to publish"
     );
     Ok(())
 }

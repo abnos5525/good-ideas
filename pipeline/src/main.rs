@@ -22,11 +22,12 @@ struct Config {
     data_dir: PathBuf,
     content: PathBuf,
     today: Option<String>,
+    rollback_id: Option<String>,
     clean: bool,
 }
 
 fn usage() -> &'static str {
-    "capital-pipeline build [--data-dir PATH] [--content PATH]\ncapital-pipeline radar [--data-dir PATH] [--today YYYY-MM-DD]\ncapital-pipeline ideate [--data-dir PATH] [--content PATH]\ncapital-pipeline export [--out PATH] [--base /good-ideas/] [--data PATH] [--assets PATH] [--clean]"
+    "capital-pipeline build [--data-dir PATH] [--content PATH]\ncapital-pipeline radar [--data-dir PATH] [--today YYYY-MM-DD]\ncapital-pipeline ideate [--data-dir PATH] [--content PATH]\ncapital-pipeline rollback-idea --id IDEA_ID [--data-dir PATH] [--content PATH]\ncapital-pipeline export [--out PATH] [--base /good-ideas/] [--data PATH] [--assets PATH] [--clean]"
 }
 
 fn parse_args() -> Result<Config, Box<dyn Error>> {
@@ -40,7 +41,12 @@ fn parse_args() -> Result<Config, Box<dyn Error>> {
         println!("{}", usage());
         std::process::exit(0);
     }
-    if command != "export" && command != "radar" && command != "build" && command != "ideate" {
+    if command != "export"
+        && command != "radar"
+        && command != "build"
+        && command != "ideate"
+        && command != "rollback-idea"
+    {
         return Err(format!("unknown command `{command}`\n{}", usage()).into());
     }
     let mut config = Config {
@@ -52,6 +58,7 @@ fn parse_args() -> Result<Config, Box<dyn Error>> {
         data_dir: root.join("research/data"),
         content: root.join("pipeline/content.json"),
         today: None,
+        rollback_id: None,
         clean: false,
     };
     while let Some(arg) = args.next() {
@@ -69,6 +76,9 @@ fn parse_args() -> Result<Config, Box<dyn Error>> {
                 config.content = PathBuf::from(args.next().ok_or("--content requires a path")?)
             }
             "--today" => config.today = Some(args.next().ok_or("--today requires YYYY-MM-DD")?),
+            "--id" if config.command == "rollback-idea" => {
+                config.rollback_id = Some(args.next().ok_or("--id requires an idea id")?)
+            }
             "--clean" => config.clean = true,
             "--help" | "-h" => {
                 println!("{}", usage());
@@ -310,6 +320,22 @@ fn main() {
                 env::current_dir()?.join(config.content)
             };
             ideation::run(&data_dir, &content)
+        } else if config.command == "rollback-idea" {
+            let data_dir = if config.data_dir.is_absolute() {
+                config.data_dir
+            } else {
+                env::current_dir()?.join(config.data_dir)
+            };
+            let content = if config.content.is_absolute() {
+                config.content
+            } else {
+                env::current_dir()?.join(config.content)
+            };
+            let idea_id = config
+                .rollback_id
+                .as_deref()
+                .ok_or("rollback-idea requires --id")?;
+            build::rollback_ai_promotion(&data_dir, &content, idea_id)
         } else {
             export(config)
         }

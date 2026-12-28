@@ -235,7 +235,7 @@ async fn fetch_source(
                 match parser {
                     "json" | "github" => parse_json(name, &text, dir),
                     "html" => parse_trending(&text),
-                    _ => parse_atom(&text),
+                    _ => parse_feed(&text),
                 }
             } else {
                 json!({"error": format!("http_{}", status.as_u16())})
@@ -385,28 +385,51 @@ fn parse_trending(html: &str) -> Value {
     json!({"count": repos.len(), "repos": repos})
 }
 
-fn parse_atom(xml: &str) -> Value {
-    let entry_re = Regex::new(r"(?s)<entry[^>]*>(.*?)</entry>").unwrap();
+fn parse_feed(xml: &str) -> Value {
+    let entry_re = Regex::new(r"(?is)<(?:entry|item)\b[^>]*>(.*?)</(?:entry|item)>").unwrap();
     let title_re = Regex::new(r"(?s)<title[^>]*>(.*?)</title>").unwrap();
     let link_re = Regex::new(r#"(?s)<link[^>]*href="([^"]+)"[^>]*/?>"#).unwrap();
-    let date_re =
-        Regex::new(r"(?s)<(?:published|updated)[^>]*>(.*?)</(?:published|updated)>").unwrap();
+    let link_text_re = Regex::new(r"(?is)<link[^>]*>(.*?)</link>").unwrap();
+    let date_re = Regex::new(
+        r"(?is)<(?:published|updated|pubDate)[^>]*>(.*?)</(?:published|updated|pubDate)>",
+    )
+    .unwrap();
+    let description_re =
+        Regex::new(r"(?is)<(?:description|summary)[^>]*>(.*?)</(?:description|summary)>").unwrap();
     let mut entries = Vec::new();
     for cap in entry_re.captures_iter(xml) {
         let body = &cap[1];
+        let decode = |value: &str| {
+            value
+                .trim()
+                .replace("<![CDATA[", "")
+                .replace("]]>", "")
+                .replace("&amp;", "&")
+                .replace("&quot;", "\"")
+                .replace("&#39;", "'")
+                .replace("&lt;", "<")
+                .replace("&gt;", ">")
+        };
         let title = title_re
             .captures(body)
-            .map(|c| c[1].trim().to_string())
+            .map(|c| decode(&c[1]))
             .unwrap_or_default();
         let link = link_re
             .captures(body)
             .map(|c| c[1].to_string())
+            .or_else(|| link_text_re.captures(body).map(|c| decode(&c[1])))
             .unwrap_or_default();
         let date = date_re
             .captures(body)
-            .map(|c| c[1].trim().to_string())
+            .map(|c| decode(&c[1]))
             .unwrap_or_default();
-        entries.push(json!({"title": title, "url": link, "date": date}));
+        let summary = description_re
+            .captures(body)
+            .map(|c| decode(&c[1]))
+            .unwrap_or_default();
+        if !title.is_empty() && !link.is_empty() {
+            entries.push(json!({"title": title, "url": link, "date": date, "summary": summary}));
+        }
     }
     json!({"count": entries.len(), "entries": entries.into_iter().take(40).collect::<Vec<_>>()})
 }
