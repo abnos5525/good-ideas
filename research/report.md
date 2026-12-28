@@ -1117,7 +1117,7 @@ SaaS چندمستأجری تلگرام‌محور با مدل «توکن بات 
 اجرای `2026-12-28` — فراداده عمومی GitHub (ستاره، مجوز، تاریخ، توضیح) → تطابق کلیدواژه‌ای با ایده‌ها → گیت ساخت سریع؛ امتیاز تطابق با امتیاز ایده هم‌مقیاس نیست و این سیگنال‌ها اثبات تقاضا یا درآمد نیستند.
 
 - **مخازن اسکن‌شده:** ۱۱۳ (یکتای راست) · **در حافظه‌ی رادار:** ۱۱۶ · **روزهای ثبت‌شده:** ۲
-- **تازه برای سبد ۲۶ ایده:** ۳۶ · **تازه امروز:** ۴ · **از مخازن فعلی دوباره دیده شد:** ۴
+- **تازه برای سبد ۲۶ ایده:** ۳۶ · **تازه امروز:** ۰ · **از مخازن فعلی دوباره دیده شد:** ۴
 - **پیشنهاد ردشده از گیت:** ۸ (۶ افزودن، ۲ جایگزینی) · **بذر ایده‌ی تازه:** ۳ · **اعمال‌شده با تأیید انسان:** ۰
 - **ردشده از گیت:** ۵۳ · **بدون تطابق با ۲۶ ایده:** ۳۵ · **مجوز نامشخص یا غیرآزاد:** ۲۷
 
@@ -1125,7 +1125,7 @@ SaaS چندمستأجری تلگرام‌محور با مدل «توکن بات 
 
 | کوئری | پوشش | عبارت جست‌وجو | وضعیت | کل نتیجه | بازخوانی |
 |---|---|---|---|---|---|
-| تازه‌های نوظهور | ساخته‌شده در ۳۰ روز اخیر · ≥۶۰ ستاره | `language:Rust stars:>=60 created:>2026-11-28` | موفق | 2368 | 30 |
+| تازه‌های نوظهور | ساخته‌شده در ۳۰ روز اخیر · ≥۶۰ ستاره | `language:Rust stars:>=60 created:>2026-11-28` | موفق | 2369 | 30 |
 | موج مدرن | ساخته‌شده در ۱۸۰ روز اخیر · ≥۳۰۰ ستاره | `language:Rust stars:>=300 created:>2026-07-01` | موفق | 2657 | 30 |
 | هوش مصنوعی | موضوع ai · ≥۱۵۰ ستاره · فعال در ۴۵ روز اخیر | `language:Rust topic:ai stars:>=150 pushed:>2026-11-13` | موفق | 203 | 30 |
 | ابزارهای خط فرمان | موضوع cli · ≥۲۰۰ ستاره · فعال در ۴۵ روز اخیر | `language:Rust topic:cli stars:>=200 pushed:>2026-11-13` | موفق | 383 | 30 |
@@ -1134,14 +1134,14 @@ SaaS چندمستأجری تلگرام‌محور با مدل «توکن بات 
 
 | مخزن | ستاره | مجوز | نوع | ایده‌ی هدف | جایگزین | امتیاز تطابق* | کلمات مشترک |
 |---|---|---|---|---|---|---|---|
-| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 19016 | MIT | افزودن | استودیو ویس | — | 100 | audio، video، subtitles، captions، ffmpeg |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 19017 | MIT | افزودن | استودیو ویس | — | 100 | audio، video، subtitles، captions، ffmpeg |
 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | 28041 | Apache-2.0 | جایگزینی | جعبه دانش سازمانی | Diting | 100 | rag، vector، memory، search، mcp |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | 41316 | MIT | افزودن | استقرارگاه | — | 89 | ollama، agent، local، llm |
 | [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | 1951 | Apache-2.0 | جایگزینی | جعبه دانش سازمانی | Diting | 87 | rag، knowledge، mcp |
-| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 6851 | Apache-2.0 | افزودن | استقرارگاه | — | 74 | ollama، agent، agents |
-| [openai/mcpfs](https://github.com/openai/mcpfs) | 4295 | Apache-2.0 | افزودن | درگاه MCP سازمانی | — | 72 | mcp، filesystem |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 41074 | MIT | افزودن | درگاه MCP سازمانی | — | 59 | mcp |
-| [TargetZero1/paperbat](https://github.com/TargetZero1/paperbat) | 1303 | MIT | افزودن | بایگانی هوشمند مطب | — | 57 | ocr، pdf |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 6854 | Apache-2.0 | افزودن | استقرارگاه | — | 74 | ollama، agent، agents |
+| [openai/mcpfs](https://github.com/openai/mcpfs) | 4297 | Apache-2.0 | افزودن | درگاه MCP سازمانی | — | 72 | mcp، filesystem |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 41078 | MIT | افزودن | درگاه MCP سازمانی | — | 59 | mcp |
+| [TargetZero1/paperbat](https://github.com/TargetZero1/paperbat) | 1304 | MIT | افزودن | بایگانی هوشمند مطب | — | 57 | ocr، pdf |
 
 \* امتیاز تطابق کلیدواژه‌ای (۰ تا ۱۰۰) فقط برای رتبه‌بندی نامزدهاست و با امتیاز وزنی ۲۶ ایده هم‌مقیاس نیست.
 
@@ -1158,9 +1158,9 @@ SaaS چندمستأجری تلگرام‌محور با مدل «توکن بات 
 
 **بذر ایده‌های تازه (جفت مخازن هم‌تم بدون تطابق با ۲۶ ایده؛ بدون امتیاز وزنی):**
 
-- **دستیارهای عامل و MCP:** [impeccable](https://github.com/pbakaus/impeccable) (132087★، Apache-2.0) + [rtk](https://github.com/rtk-ai/rtk) (91507★، Apache-2.0) — هر دو با تم «دستیارهای عامل و MCP» (agent، agentic، claude، llm) جورند و به هیچ‌کدام از ۲۶ ایده‌ی فعلی نچسبیدند؛ نامزد ساخت یک ایده‌ی تازه‌اند، نه امتیاز وزنی.
-- **زیرساخت و داده:** [rtk](https://github.com/rtk-ai/rtk) (91507★، Apache-2.0) + [herdr](https://github.com/herdrdev/herdr) (56732★، Apache-2.0) — هر دو با تم «زیرساخت و داده» (proxy، runtime) جورند و به هیچ‌کدام از ۲۶ ایده‌ی فعلی نچسبیدند؛ نامزد ساخت یک ایده‌ی تازه‌اند، نه امتیاز وزنی.
-- **توسعه‌دهنده و ترمینال:** [rtk](https://github.com/rtk-ai/rtk) (91507★، Apache-2.0) + [herdr](https://github.com/herdrdev/herdr) (56732★، Apache-2.0) — هر دو با تم «توسعه‌دهنده و ترمینال» (cli، code) جورند و به هیچ‌کدام از ۲۶ ایده‌ی فعلی نچسبیدند؛ نامزد ساخت یک ایده‌ی تازه‌اند، نه امتیاز وزنی.
+- **دستیارهای عامل و MCP:** [impeccable](https://github.com/pbakaus/impeccable) (132089★، Apache-2.0) + [rtk](https://github.com/rtk-ai/rtk) (91508★، Apache-2.0) — هر دو با تم «دستیارهای عامل و MCP» (agent، agentic، claude، llm) جورند و به هیچ‌کدام از ۲۶ ایده‌ی فعلی نچسبیدند؛ نامزد ساخت یک ایده‌ی تازه‌اند، نه امتیاز وزنی.
+- **زیرساخت و داده:** [rtk](https://github.com/rtk-ai/rtk) (91508★، Apache-2.0) + [herdr](https://github.com/herdrdev/herdr) (56733★، Apache-2.0) — هر دو با تم «زیرساخت و داده» (proxy، runtime) جورند و به هیچ‌کدام از ۲۶ ایده‌ی فعلی نچسبیدند؛ نامزد ساخت یک ایده‌ی تازه‌اند، نه امتیاز وزنی.
+- **توسعه‌دهنده و ترمینال:** [rtk](https://github.com/rtk-ai/rtk) (91508★، Apache-2.0) + [herdr](https://github.com/herdrdev/herdr) (56733★، Apache-2.0) — هر دو با تم «توسعه‌دهنده و ترمینال» (cli، code) جورند و به هیچ‌کدام از ۲۶ ایده‌ی فعلی نچسبیدند؛ نامزد ساخت یک ایده‌ی تازه‌اند، نه امتیاز وزنی.
 
 **نمونه‌ی پشت دروازه مانده‌ها (چرا پیشنهاد نشدند):**
 
@@ -1169,7 +1169,7 @@ SaaS چندمستأجری تلگرام‌محور با مدل «توکن بات 
 | [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex) | 12081 | Apache-2.0 | مدرن (ساخت ≤ 540 روز پیش) |
 | [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) | 7090 | Apache-2.0 | مدرن (ساخت ≤ 540 روز پیش) |
 | [daedlock/hyperbox](https://github.com/daedlock/hyperbox) | 2550 | GPL-3.0 | مجوز روشن و تجاری |
-| [jub0t/Concat](https://github.com/jub0t/Concat) | 30126 | AGPL-3.0 | مجوز روشن و تجاری |
+| [jub0t/Concat](https://github.com/jub0t/Concat) | 30129 | AGPL-3.0 | مجوز روشن و تجاری |
 | [Nasiko-Labs/nasiko](https://github.com/Nasiko-Labs/nasiko) | 11827 | نامشخص | مجوز روشن و تجاری |
 | [HelixDB/helix-db](https://github.com/HelixDB/helix-db) | 6413 | Apache-2.0 | مدرن (ساخت ≤ 540 روز پیش) |
 | [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | 22888 | نامشخص | مجوز روشن و تجاری؛ مدرن (ساخت ≤ 540 روز پیش) |
@@ -1186,7 +1186,7 @@ SaaS چندمستأجری تلگرام‌محور با مدل «توکن بات 
 | تاریخ | مخزن اسکن‌شده | تازه برای سبد | تازه امروز | پیشنهاد | مجموع ستاره |
 |---|---|---|---|---|---|
 | 2026-12-26 | 112 | 34 | 108 | 7 | 2283968 |
-| 2026-12-28 | 113 | 36 | 4 | 8 | 2315407 |
+| 2026-12-28 | 113 | 36 | 0 | 8 | 2315545 |
 
 ## ۶. محدودیت‌ها، صداقت داده و خزش
 
@@ -1197,20 +1197,20 @@ SaaS چندمستأجری تلگرام‌محور با مدل «توکن بات 
 - Indie Hackers با ۴۰۳ مسدود شد و Reddit/Product Hunt به‌صورت عمیق کاوش نشدند؛ سیگنال‌ها از HN و PH محدود به نمایه عمومی‌اند.
 - پیشنهادهای رادار روزانه خودکار و ابتکاری‌اند: فقط از فراداده‌ی عمومی GitHub (ستاره، مجوز، تاریخ، توضیح) ساخته می‌شوند، امتیاز تطبیق آن‌ها با امتیاز وزنی ۲۶ ایده قابل مقایسه نیست و هیچ‌کدام تا داوری انسانی وارد ماتریس اصلی یا هفت‌گانه نمی‌شوند.
 
-**خزش زنده (iran2027-crawler 0.2.0 (Rust, reqwest + scraper; GitHub radar)):** شروع `2026-12-28T17:20:16Z`، پایان `2026-12-28T17:20:46Z`، تأخیر بین درخواست‌ها 1200 میلی‌ثانیه، احراز هویت GitHub: `token`، robots-aware: `True`.
+**خزش زنده (iran2027-crawler 0.2.0 (Rust, reqwest + scraper; GitHub radar)):** شروع `2026-12-28T17:38:45Z`، پایان `2026-12-28T17:39:03Z`، تأخیر بین درخواست‌ها 1200 میلی‌ثانیه، احراز هویت GitHub: `token`، robots-aware: `True`.
 
 | منبع | وضعیت | HTTP | تعداد/توضیح | SHA-256 (۱۲ رقم اول) |
 |---|---|---|---|---|
 | rustyard_apps | موفق | 200 | 740 | e764fb63aed4 |
-| github_trending_daily | موفق | 200 | 10 | d11da611852a |
+| github_trending_daily | موفق | 200 | 10 | 978cdaaad607 |
 | github_trending_rust_weekly | robots_disallowed | — | robots_disallowed | — |
-| hn_show_hn | موفق | 200 | — | 2f308a333502 |
-| producthunt_feed | موفق | 200 | 50 | 500a76988b8e |
-| indiehackers_feed | خطا | 404 | — | b41b415c3385 |
-| github_radar_rising | موفق | 200 | 30 | 2bc21a0d8328 |
-| github_radar_modern | موفق | 200 | 30 | fd53e8367dc2 |
-| github_radar_ai | موفق | 200 | 30 | 50f40c4fd6da |
-| github_radar_cli | موفق | 200 | 30 | c6080b54e151 |
+| hn_show_hn | موفق | 200 | — | c5374d7ce31a |
+| producthunt_feed | موفق | 200 | 50 | 7db01b3913bd |
+| indiehackers_feed | خطا | 404 | — | 548c35c454db |
+| github_radar_rising | موفق | 200 | 30 | 03b4c1264666 |
+| github_radar_modern | موفق | 200 | 30 | 3a39d5d5b194 |
+| github_radar_ai | موفق | 200 | 30 | dd091d56da23 |
+| github_radar_cli | موفق | 200 | 30 | 6d1c21d18a90 |
 
 **رجیستری Rustyard (2026-12-28T13:05:28Z):** 740 اپلیکیشن، 550 ساخت تأییدشده، 592 اپ کاملاً یا عمدتاً راست. توزیع مجوزها: MIT 320، Apache-2.0 199، GPL-3.0 95، AGPL-3.0 46، none 34، MPL-2.0 16، BSD-3-Clause 6، Unlicense 5، GPL-2.0 4، EUPL-1.2 3.
 
