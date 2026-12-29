@@ -1,6 +1,6 @@
 {
   "candidates": [],
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "promotion": "هیچ ایده‌ای بدون عبور از آستانه و شواهد تقاضا جایگزین نمی‌شود.",
   "reason": "برای فعال‌کردن داوری روزانه، IDEA_API_KEY، IDEA_API_URL و IDEA_MODEL را به‌عنوان GitHub Secrets/Variables تنظیم کنید.",
   "status": "needs_configuration",

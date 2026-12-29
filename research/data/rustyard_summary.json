@@ -1,16 +1,16 @@
 {
-  "apps": 740,
+  "apps": 751,
   "categories_total": 11,
-  "feature_keywords_total": 763,
-  "generated_at": "2026-12-28T13:05:28Z",
-  "rust_only_or_mostly": 592,
+  "feature_keywords_total": 834,
+  "generated_at": "2026-12-29T00:35:49Z",
+  "rust_only_or_mostly": 600,
   "top_categories": [
     {
       "count": 213,
       "key": "development"
     },
     {
-      "count": 192,
+      "count": 199,
       "key": "productivity"
     },
     {
@@ -18,7 +18,7 @@
       "key": "terminal"
     },
     {
-      "count": 100,
+      "count": 102,
       "key": "system"
     },
     {
@@ -38,7 +38,7 @@
       "key": "games"
     },
     {
-      "count": 1,
+      "count": 3,
       "key": "media"
     },
     {
@@ -52,15 +52,15 @@
   ],
   "top_licenses": [
     {
-      "count": 320,
+      "count": 329,
       "key": "MIT"
     },
     {
-      "count": 199,
+      "count": 200,
       "key": "Apache-2.0"
     },
     {
-      "count": 95,
+      "count": 96,
       "key": "GPL-3.0"
     },
     {
@@ -111,7 +111,7 @@
     },
     {
       "name": "Tauri",
-      "stars": 114320
+      "stars": 114333
     },
     {
       "name": "Deno",
@@ -134,5 +134,5 @@
       "stars": 91463
     }
   ],
-  "verified_build": 550
+  "verified_build": 559
 }
