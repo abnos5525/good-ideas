@@ -1,16 +1,16 @@
 {
-  "apps": 771,
+  "apps": 796,
   "categories_total": 11,
-  "feature_keywords_total": 916,
-  "generated_at": "2026-12-30T01:11:50Z",
-  "rust_only_or_mostly": 613,
+  "feature_keywords_total": 965,
+  "generated_at": "2026-12-31T01:35:41Z",
+  "rust_only_or_mostly": 635,
   "top_categories": [
     {
-      "count": 216,
+      "count": 229,
       "key": "development"
     },
     {
-      "count": 206,
+      "count": 212,
       "key": "productivity"
     },
     {
@@ -18,7 +18,7 @@
       "key": "terminal"
     },
     {
-      "count": 106,
+      "count": 108,
       "key": "system"
     },
     {
@@ -26,11 +26,11 @@
       "key": "server"
     },
     {
-      "count": 22,
+      "count": 23,
       "key": "data"
     },
     {
-      "count": 14,
+      "count": 15,
       "key": "games"
     },
     {
@@ -42,25 +42,25 @@
       "key": "media"
     },
     {
-      "count": 1,
-      "key": "uncategorised"
+      "count": 3,
+      "key": "utilities"
     },
     {
       "count": 1,
-      "key": "utilities"
+      "key": "uncategorised"
     }
   ],
   "top_licenses": [
     {
-      "count": 343,
+      "count": 358,
       "key": "MIT"
     },
     {
-      "count": 202,
+      "count": 207,
       "key": "Apache-2.0"
     },
     {
-      "count": 99,
+      "count": 101,
       "key": "GPL-3.0"
     },
     {
@@ -68,7 +68,7 @@
       "key": "AGPL-3.0"
     },
     {
-      "count": 34,
+      "count": 35,
       "key": "none"
     },
     {
@@ -80,11 +80,11 @@
       "key": "BSD-3-Clause"
     },
     {
-      "count": 5,
+      "count": 6,
       "key": "Unlicense"
     },
     {
-      "count": 4,
+      "count": 5,
       "key": "GPL-2.0"
     },
     {
@@ -95,11 +95,11 @@
   "top_stars": [
     {
       "name": "Clash Verge Rev",
-      "stars": 168672
+      "stars": 169001
     },
     {
       "name": "CC Switch",
-      "stars": 164972
+      "stars": 165310
     },
     {
       "name": "Codex",
@@ -107,32 +107,32 @@
     },
     {
       "name": "RustDesk",
-      "stars": 138374
+      "stars": 138579
     },
     {
       "name": "Tauri",
-      "stars": 114359
+      "stars": 114401
     },
     {
       "name": "Deno",
-      "stars": 109142
+      "stars": 109128
     },
     {
       "name": "Zed",
-      "stars": 97819
+      "stars": 97883
     },
     {
       "name": "Bun",
-      "stars": 97649
+      "stars": 97665
     },
     {
       "name": "uv",
-      "stars": 94038
+      "stars": 94062
     },
     {
       "name": "RTK",
-      "stars": 91657
+      "stars": 91797
     }
   ],
-  "verified_build": 576
+  "verified_build": 601
 }
