@@ -1,24 +1,24 @@
 {
-  "apps": 796,
+  "apps": 820,
   "categories_total": 11,
-  "feature_keywords_total": 965,
-  "generated_at": "2026-12-31T01:35:41Z",
-  "rust_only_or_mostly": 635,
+  "feature_keywords_total": 1055,
+  "generated_at": "2027-01-01T00:45:35Z",
+  "rust_only_or_mostly": 655,
   "top_categories": [
     {
-      "count": 229,
+      "count": 232,
       "key": "development"
     },
     {
-      "count": 212,
+      "count": 220,
       "key": "productivity"
     },
     {
-      "count": 130,
+      "count": 133,
       "key": "terminal"
     },
     {
-      "count": 108,
+      "count": 117,
       "key": "system"
     },
     {
@@ -30,7 +30,7 @@
       "key": "data"
     },
     {
-      "count": 15,
+      "count": 16,
       "key": "games"
     },
     {
@@ -52,23 +52,23 @@
   ],
   "top_licenses": [
     {
-      "count": 358,
+      "count": 368,
       "key": "MIT"
     },
     {
-      "count": 207,
+      "count": 209,
       "key": "Apache-2.0"
     },
     {
-      "count": 101,
+      "count": 111,
       "key": "GPL-3.0"
     },
     {
-      "count": 47,
+      "count": 48,
       "key": "AGPL-3.0"
     },
     {
-      "count": 35,
+      "count": 36,
       "key": "none"
     },
     {
@@ -95,11 +95,11 @@
   "top_stars": [
     {
       "name": "Clash Verge Rev",
-      "stars": 169001
+      "stars": 169311
     },
     {
       "name": "CC Switch",
-      "stars": 165310
+      "stars": 165516
     },
     {
       "name": "Codex",
@@ -107,32 +107,32 @@
     },
     {
       "name": "RustDesk",
-      "stars": 138579
+      "stars": 138854
     },
     {
       "name": "Tauri",
-      "stars": 114401
+      "stars": 114432
     },
     {
       "name": "Deno",
-      "stars": 109128
+      "stars": 109140
     },
     {
       "name": "Zed",
-      "stars": 97883
+      "stars": 97949
     },
     {
       "name": "Bun",
-      "stars": 97665
+      "stars": 97703
     },
     {
       "name": "uv",
-      "stars": 94062
+      "stars": 94109
     },
     {
       "name": "RTK",
-      "stars": 91797
+      "stars": 91953
     }
   ],
-  "verified_build": 601
+  "verified_build": 624
 }
