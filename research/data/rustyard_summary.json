@@ -1,16 +1,16 @@
 {
-  "apps": 820,
+  "apps": 829,
   "categories_total": 11,
-  "feature_keywords_total": 1055,
-  "generated_at": "2027-01-01T00:45:35Z",
-  "rust_only_or_mostly": 655,
+  "feature_keywords_total": 1090,
+  "generated_at": "2027-01-02T01:44:43Z",
+  "rust_only_or_mostly": 658,
   "top_categories": [
     {
       "count": 232,
       "key": "development"
     },
     {
-      "count": 220,
+      "count": 223,
       "key": "productivity"
     },
     {
@@ -18,11 +18,11 @@
       "key": "terminal"
     },
     {
-      "count": 117,
+      "count": 120,
       "key": "system"
     },
     {
-      "count": 59,
+      "count": 61,
       "key": "server"
     },
     {
@@ -34,7 +34,7 @@
       "key": "games"
     },
     {
-      "count": 13,
+      "count": 14,
       "key": "social"
     },
     {
@@ -52,19 +52,19 @@
   ],
   "top_licenses": [
     {
-      "count": 368,
+      "count": 372,
       "key": "MIT"
     },
     {
-      "count": 209,
+      "count": 211,
       "key": "Apache-2.0"
     },
     {
-      "count": 111,
+      "count": 112,
       "key": "GPL-3.0"
     },
     {
-      "count": 48,
+      "count": 49,
       "key": "AGPL-3.0"
     },
     {
@@ -72,7 +72,7 @@
       "key": "none"
     },
     {
-      "count": 16,
+      "count": 17,
       "key": "MPL-2.0"
     },
     {
@@ -95,44 +95,44 @@
   "top_stars": [
     {
       "name": "Clash Verge Rev",
-      "stars": 169311
+      "stars": 169561
     },
     {
       "name": "CC Switch",
-      "stars": 165516
+      "stars": 165631
     },
     {
       "name": "Codex",
-      "stars": 140564
+      "stars": 140930
     },
     {
       "name": "RustDesk",
-      "stars": 138854
+      "stars": 139034
     },
     {
       "name": "Tauri",
-      "stars": 114432
+      "stars": 114466
     },
     {
       "name": "Deno",
-      "stars": 109140
+      "stars": 109173
     },
     {
       "name": "Zed",
-      "stars": 97949
+      "stars": 97993
     },
     {
       "name": "Bun",
-      "stars": 97703
+      "stars": 97762
     },
     {
       "name": "uv",
-      "stars": 94109
+      "stars": 94162
     },
     {
       "name": "RTK",
-      "stars": 91953
+      "stars": 92052
     }
   ],
-  "verified_build": 624
+  "verified_build": 634
 }

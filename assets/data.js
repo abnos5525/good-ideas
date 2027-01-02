@@ -4292,33 +4292,33 @@ window.__CAPITAL_DATA__ = {
     "crawl": {
       "crawler": "iran2027-crawler 0.2.0 (Rust, reqwest + scraper; GitHub radar)",
       "delay_ms": 1200,
-      "finished_at": "2027-01-01T01:55:33Z",
+      "finished_at": "2027-01-02T01:59:44Z",
       "github_auth": "token",
       "robots_aware": true,
       "sources": [
         {
-          "bytes": 992530,
+          "bytes": 1004818,
           "error": null,
           "http_status": 200,
-          "items": 820,
+          "items": 829,
           "name": "rustyard_apps",
           "ok": true,
           "query": null,
           "raw_file": "live/rustyard_apps.json",
-          "sha256": "e74449e46a79a28e8f4c8022aefdeef9805ac750f7de01b5dc1b5ef21558d146",
+          "sha256": "a58f44b9825446e32a21dd39bd4901eb6349a070a958680c01e65a782e8b93f3",
           "status": null,
           "url": "https://rustyard.store/api/v1/apps.json"
         },
         {
-          "bytes": 549323,
+          "bytes": 595854,
           "error": null,
           "http_status": 200,
-          "items": 11,
+          "items": 15,
           "name": "github_trending_daily",
           "ok": true,
           "query": null,
           "raw_file": "live/github_trending_daily.html",
-          "sha256": "59e9a7e3dc0034e671301fae03368f4cd41b3772f1fc6ae452fd9307324a1e96",
+          "sha256": "682216905ba99e678cb55f1fec1e0509545d4d8e0a1df46dcd5f154b5dcdf8f7",
           "status": null,
           "url": "https://github.com/trending"
         },
@@ -4336,7 +4336,7 @@ window.__CAPITAL_DATA__ = {
           "url": "https://github.com/trending/rust?since=weekly"
         },
         {
-          "bytes": 78337,
+          "bytes": 87988,
           "error": null,
           "http_status": 200,
           "items": null,
@@ -4344,12 +4344,12 @@ window.__CAPITAL_DATA__ = {
           "ok": true,
           "query": null,
           "raw_file": "live/hn_show_hn.json",
-          "sha256": "51acc1654676ef89f88f931da6728d7cdec815760607d4c44fccaceaacc0ef15",
+          "sha256": "9d381dac0d6e29cbf0afbb3462c7ede28769ca04f862b243181775fbfd271fed",
           "status": null,
           "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=50"
         },
         {
-          "bytes": 43986,
+          "bytes": 43841,
           "error": null,
           "http_status": 200,
           "items": 50,
@@ -4357,7 +4357,7 @@ window.__CAPITAL_DATA__ = {
           "ok": true,
           "query": null,
           "raw_file": "live/producthunt_feed.xml",
-          "sha256": "0413479a943521efbb723426ab2a9f1ebe70813c3a5b862cea58983802a8900b",
+          "sha256": "01badcbf58b6b6934c37cbccd99acd42b931b7eb228d142363512cb5da912733",
           "status": null,
           "url": "https://www.producthunt.com/feed"
         },
@@ -4370,64 +4370,64 @@ window.__CAPITAL_DATA__ = {
           "ok": false,
           "query": null,
           "raw_file": null,
-          "sha256": "bf5edaf9aacf41ccf023a82438eca9e8249a6b6d0c3fc7ded9f77502c1c27a77",
+          "sha256": "d6bbfc2d1d358d6fd8968e5db7ad92a5bbc9bae20f63db5607e15468269a7180",
           "status": null,
           "url": "https://www.indiehackers.com/feed.xml"
         },
         {
-          "bytes": 165857,
+          "bytes": 166205,
           "error": null,
           "http_status": 200,
           "items": 30,
           "name": "github_radar_rising",
           "ok": true,
-          "query": "language:Rust stars:>=60 created:>2026-12-02",
+          "query": "language:Rust stars:>=60 created:>2026-12-03",
           "raw_file": "live/github_radar_rising.json",
-          "sha256": "439a81c385a651d17f1663648172d505eeec07fe8e828dd51cb55d994367086d",
+          "sha256": "ece902f09c83c40f1a6e189f1bee0c2c2c332c6c63015edc5f469c37bb5ee45b",
           "status": null,
-          "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D60+created%3A%3E2026-12-02&sort=stars&order=desc&per_page=30"
+          "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D60+created%3A%3E2026-12-03&sort=stars&order=desc&per_page=30"
         },
         {
-          "bytes": 163553,
+          "bytes": 163552,
           "error": null,
           "http_status": 200,
           "items": 30,
           "name": "github_radar_modern",
           "ok": true,
-          "query": "language:Rust stars:>=300 created:>2026-07-05",
+          "query": "language:Rust stars:>=300 created:>2026-07-06",
           "raw_file": "live/github_radar_modern.json",
-          "sha256": "85a6cdc094a6f7e868e6640d07c60335acc9ce8a15c056d3b767ed9b8c32f21c",
+          "sha256": "9a020bd3fe733972ff1a1451db7d1833718471c7de49c7bfee945c33305dede3",
           "status": null,
-          "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D300+created%3A%3E2026-07-05&sort=stars&order=desc&per_page=30"
+          "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D300+created%3A%3E2026-07-06&sort=stars&order=desc&per_page=30"
         },
         {
-          "bytes": 165219,
+          "bytes": 165221,
           "error": null,
           "http_status": 200,
           "items": 30,
           "name": "github_radar_ai",
           "ok": true,
-          "query": "language:Rust topic:ai stars:>=150 pushed:>2026-11-17",
+          "query": "language:Rust topic:ai stars:>=150 pushed:>2026-11-18",
           "raw_file": "live/github_radar_ai.json",
-          "sha256": "4174da405f0319e70dabc75efffea3c2044dfb3086e31e97e27b52e8ec1bf8fb",
+          "sha256": "be55c7d6779a9394f20be6f1e73f4c5df6505e22460ad39340e1047455423f6f",
           "status": null,
-          "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Aai+stars%3A%3E%3D150+pushed%3A%3E2026-11-17&sort=stars&order=desc&per_page=30"
+          "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Aai+stars%3A%3E%3D150+pushed%3A%3E2026-11-18&sort=stars&order=desc&per_page=30"
         },
         {
-          "bytes": 160809,
+          "bytes": 160819,
           "error": null,
           "http_status": 200,
           "items": 30,
           "name": "github_radar_cli",
           "ok": true,
-          "query": "language:Rust topic:cli stars:>=200 pushed:>2026-11-17",
+          "query": "language:Rust topic:cli stars:>=200 pushed:>2026-11-18",
           "raw_file": "live/github_radar_cli.json",
-          "sha256": "d8b7cfafc6ca96f67ccf001cf6b2fb07f6316e80de0330b6d4b1a9210fa7b05a",
+          "sha256": "4d6ff4bdf948967af82f4e060497fd49f03be1de20e24e0e4a68c062710b6712",
           "status": null,
-          "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Acli+stars%3A%3E%3D200+pushed%3A%3E2026-11-17&sort=stars&order=desc&per_page=30"
+          "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Acli+stars%3A%3E%3D200+pushed%3A%3E2026-11-18&sort=stars&order=desc&per_page=30"
         }
       ],
-      "started_at": "2027-01-01T01:55:18Z"
+      "started_at": "2027-01-02T01:59:26Z"
     },
     "criteria": [
       {
@@ -4502,7 +4502,7 @@ window.__CAPITAL_DATA__ = {
       ],
       "usd_toman": 287000
     },
-    "generated_at": "2027-01-01",
+    "generated_at": "2027-01-02",
     "method": {
       "gates": {
         "items": [
@@ -4556,18 +4556,18 @@ window.__CAPITAL_DATA__ = {
       ]
     },
     "registry": {
-      "apps": 820,
+      "apps": 829,
       "categories_total": 11,
-      "feature_keywords_total": 1055,
-      "generated_at": "2027-01-01T00:45:35Z",
-      "rust_only_or_mostly": 655,
+      "feature_keywords_total": 1090,
+      "generated_at": "2027-01-02T01:44:43Z",
+      "rust_only_or_mostly": 658,
       "top_categories": [
         {
           "count": 232,
           "key": "development"
         },
         {
-          "count": 220,
+          "count": 223,
           "key": "productivity"
         },
         {
@@ -4575,11 +4575,11 @@ window.__CAPITAL_DATA__ = {
           "key": "terminal"
         },
         {
-          "count": 117,
+          "count": 120,
           "key": "system"
         },
         {
-          "count": 59,
+          "count": 61,
           "key": "server"
         },
         {
@@ -4591,7 +4591,7 @@ window.__CAPITAL_DATA__ = {
           "key": "games"
         },
         {
-          "count": 13,
+          "count": 14,
           "key": "social"
         },
         {
@@ -4609,19 +4609,19 @@ window.__CAPITAL_DATA__ = {
       ],
       "top_licenses": [
         {
-          "count": 368,
+          "count": 372,
           "key": "MIT"
         },
         {
-          "count": 209,
+          "count": 211,
           "key": "Apache-2.0"
         },
         {
-          "count": 111,
+          "count": 112,
           "key": "GPL-3.0"
         },
         {
-          "count": 48,
+          "count": 49,
           "key": "AGPL-3.0"
         },
         {
@@ -4629,7 +4629,7 @@ window.__CAPITAL_DATA__ = {
           "key": "none"
         },
         {
-          "count": 16,
+          "count": 17,
           "key": "MPL-2.0"
         },
         {
@@ -4652,46 +4652,46 @@ window.__CAPITAL_DATA__ = {
       "top_stars": [
         {
           "name": "Clash Verge Rev",
-          "stars": 169311
+          "stars": 169561
         },
         {
           "name": "CC Switch",
-          "stars": 165516
+          "stars": 165631
         },
         {
           "name": "Codex",
-          "stars": 140564
+          "stars": 140930
         },
         {
           "name": "RustDesk",
-          "stars": 138854
+          "stars": 139034
         },
         {
           "name": "Tauri",
-          "stars": 114432
+          "stars": 114466
         },
         {
           "name": "Deno",
-          "stars": 109140
+          "stars": 109173
         },
         {
           "name": "Zed",
-          "stars": 97949
+          "stars": 97993
         },
         {
           "name": "Bun",
-          "stars": 97703
+          "stars": 97762
         },
         {
           "name": "uv",
-          "stars": 94109
+          "stars": 94162
         },
         {
           "name": "RTK",
-          "stars": 91953
+          "stars": 92052
         }
       ],
-      "verified_build": 624
+      "verified_build": 634
     },
     "stats": {
       "avg_top7_score": 73.1,
@@ -4700,10 +4700,10 @@ window.__CAPITAL_DATA__ = {
       "ideas": 26,
       "parked": 12,
       "radar_applied": 0,
-      "radar_new_today": 4,
+      "radar_new_today": 3,
       "radar_proposals": 8,
       "radar_repos": 113,
-      "registry_apps": 820,
+      "registry_apps": 829,
       "repos": 13,
       "sectorCounts": {
         "آموزش": 3,
@@ -4738,10 +4738,10 @@ window.__CAPITAL_DATA__ = {
     "applied": [],
     "catalog_count": 113,
     "decision_errors": [],
-    "generated_at": "2027-01-01",
+    "generated_at": "2027-01-02",
     "ideation": {
       "candidates": [],
-      "generated_at": "2027-01-01",
+      "generated_at": "2027-01-02",
       "promotion": "هیچ ایده‌ای بدون عبور از آستانه و شواهد تقاضا جایگزین نمی‌شود.",
       "reason": "برای فعال‌کردن داوری روزانه، IDEA_API_KEY، IDEA_API_URL و IDEA_MODEL را به‌عنوان GitHub Secrets/Variables تنظیم کنید.",
       "status": "needs_configuration",
@@ -4753,7 +4753,7 @@ window.__CAPITAL_DATA__ = {
         "idea_id": "invoice_bridge",
         "license": "Apache-2.0",
         "repo_name": "ZeroClaw",
-        "stars": 33970,
+        "stars": 33994,
         "url": "https://github.com/zeroclaw-labs/zeroclaw"
       },
       {
@@ -4761,7 +4761,7 @@ window.__CAPITAL_DATA__ = {
         "idea_id": "meetmind",
         "license": "MIT",
         "repo_name": "Meetily",
-        "stars": 33894,
+        "stars": 33915,
         "url": "https://github.com/Zackriya-Solutions/meetily"
       },
       {
@@ -4769,7 +4769,7 @@ window.__CAPITAL_DATA__ = {
         "idea_id": "invoice_bridge",
         "license": "Apache-2.0",
         "repo_name": "PdfCraft",
-        "stars": 25119,
+        "stars": 25199,
         "url": "https://github.com/storytold/pdfcraft"
       },
       {
@@ -4777,7 +4777,7 @@ window.__CAPITAL_DATA__ = {
         "idea_id": "harper_fa",
         "license": "MIT",
         "repo_name": "Vibe",
-        "stars": 8582,
+        "stars": 8587,
         "url": "https://github.com/thewh1teagle/vibe"
       }
     ],
@@ -4807,7 +4807,7 @@ window.__CAPITAL_DATA__ = {
     "proposals": [
       {
         "created_at": "2026-06-30T04:32:45Z",
-        "created_days": 185,
+        "created_days": 186,
         "decision": "pending",
         "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
         "full_name": "xerj-org/xerj",
@@ -4820,7 +4820,7 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "27,858 ستاره در لحظه‌ی خزش",
+              "detail": "27,863 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
@@ -4832,7 +4832,7 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "185 روز از ساخت",
+              "detail": "186 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": true
@@ -4902,7 +4902,7 @@ window.__CAPITAL_DATA__ = {
           }
         ],
         "name": "xerj",
-        "pushed_at": "2027-01-01T00:29:36Z",
+        "pushed_at": "2027-01-02T00:37:05Z",
         "pushed_days": 0,
         "reason": "سبد این ایده پر است (۵ مخزن)؛ ضعیف‌ترین مخزن از نظر ستاره «Diting» است. «xerj-org/xerj» با rag، vector، memory، search، mcp پیشنهاد جایگزینی است؛ اول باید نقش و مجوزش مقایسه شود.",
         "replace_repo": {
@@ -4914,7 +4914,7 @@ window.__CAPITAL_DATA__ = {
         "sources": [
           "github_radar_cli"
         ],
-        "stars": 27858,
+        "stars": 27863,
         "topics": [
           "agent-memory",
           "ai-agents",
@@ -4927,7 +4927,7 @@ window.__CAPITAL_DATA__ = {
       },
       {
         "created_at": "2026-01-19T18:21:01Z",
-        "created_days": 347,
+        "created_days": 348,
         "decision": "pending",
         "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
         "full_name": "codewhale-hq/Codewhale",
@@ -4952,7 +4952,7 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "347 روز از ساخت",
+              "detail": "348 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": true
@@ -5017,7 +5017,7 @@ window.__CAPITAL_DATA__ = {
           }
         ],
         "name": "Codewhale",
-        "pushed_at": "2027-01-01T01:51:19Z",
+        "pushed_at": "2027-01-02T01:06:33Z",
         "pushed_days": 0,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «codewhale-hq/Codewhale» با کلیدواژه‌های ollama، agent، local، llm به «استقرارگاه» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
@@ -5037,7 +5037,7 @@ window.__CAPITAL_DATA__ = {
       },
       {
         "created_at": "2026-12-06T03:33:08Z",
-        "created_days": 26,
+        "created_days": 27,
         "decision": "pending",
         "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
         "full_name": "gogoymh/ontology-anything",
@@ -5050,19 +5050,19 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "1,989 ستاره در لحظه‌ی خزش",
+              "detail": "2,002 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
             },
             {
-              "detail": "آخرین push: 4 روز پیش",
+              "detail": "آخرین push: 5 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "26 روز از ساخت",
+              "detail": "27 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": true
@@ -5128,7 +5128,7 @@ window.__CAPITAL_DATA__ = {
         ],
         "name": "ontology-anything",
         "pushed_at": "2026-12-28T13:01:30Z",
-        "pushed_days": 4,
+        "pushed_days": 5,
         "reason": "سبد این ایده پر است (۵ مخزن)؛ ضعیف‌ترین مخزن از نظر ستاره «Diting» است. «gogoymh/ontology-anything» با rag، knowledge، mcp پیشنهاد جایگزینی است؛ اول باید نقش و مجوزش مقایسه شود.",
         "replace_repo": {
           "name": "Diting",
@@ -5139,7 +5139,7 @@ window.__CAPITAL_DATA__ = {
         "sources": [
           "github_radar_rising"
         ],
-        "stars": 1989,
+        "stars": 2002,
         "topics": [
           "ai-agents",
           "entity-extraction",
@@ -5151,116 +5151,8 @@ window.__CAPITAL_DATA__ = {
         "url": "https://github.com/gogoymh/ontology-anything"
       },
       {
-        "created_at": "2026-12-15T09:45:49Z",
-        "created_days": 17,
-        "decision": "pending",
-        "description": "Native Rust alternative to OpenAI Skydive (\u003c= 25 MiB) for Linux, macOS & Windows. \u003c6 ms capture, MCP for coding agents, instant takeover, any model.",
-        "full_name": "lymvista/DeskDive",
-        "gate": {
-          "checks": [
-            {
-              "detail": "Apache-2.0 — اجازه‌ی استفاده‌ی تجاری با نگه‌داشتن اعلان مجوز",
-              "key": "license",
-              "label": "مجوز روشن و تجاری",
-              "ok": true
-            },
-            {
-              "detail": "7,471 ستاره در لحظه‌ی خزش",
-              "key": "stars",
-              "label": "محبوبیت ≥ 80 ستاره",
-              "ok": true
-            },
-            {
-              "detail": "آخرین push: 3 روز پیش",
-              "key": "active",
-              "label": "فعال در 60 روز اخیر",
-              "ok": true
-            },
-            {
-              "detail": "17 روز از ساخت",
-              "key": "modern",
-              "label": "مدرن (ساخت ≤ 540 روز پیش)",
-              "ok": true
-            },
-            {
-              "detail": "بهترین تطابق: «استقرارگاه» با امتیاز 74 از ۱۰۰",
-              "key": "match",
-              "label": "تطابق با یکی از ۲۶ ایده ≥ 45",
-              "ok": true
-            }
-          ],
-          "passed": true
-        },
-        "kind": "add",
-        "license": "Apache-2.0",
-        "match": {
-          "idea_id": "startup_sprint",
-          "idea_title": "استقرارگاه",
-          "repos_count": 4,
-          "score": 74,
-          "shared": [
-            "ollama",
-            "agent",
-            "agents"
-          ],
-          "weight_sum": 4
-        },
-        "matches": [
-          {
-            "idea_id": "startup_sprint",
-            "idea_title": "استقرارگاه",
-            "repos_count": 4,
-            "score": 74,
-            "shared": [
-              "ollama",
-              "agent",
-              "agents"
-            ],
-            "weight_sum": 4
-          },
-          {
-            "idea_id": "mcp_hub",
-            "idea_title": "درگاه MCP سازمانی",
-            "repos_count": 4,
-            "score": 59,
-            "shared": [
-              "mcp"
-            ],
-            "weight_sum": 3
-          },
-          {
-            "idea_id": "knowledge_box",
-            "idea_title": "جعبه دانش سازمانی",
-            "repos_count": 5,
-            "score": 29,
-            "shared": [
-              "mcp"
-            ],
-            "weight_sum": 1
-          }
-        ],
-        "name": "DeskDive",
-        "pushed_at": "2026-12-29T13:16:48Z",
-        "pushed_days": 3,
-        "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «lymvista/DeskDive» با کلیدواژه‌های ollama، agent، agents به «استقرارگاه» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
-        "replace_repo": null,
-        "sources": [
-          "github_radar_rising"
-        ],
-        "stars": 7471,
-        "topics": [
-          "claude-code",
-          "codex",
-          "computer-use",
-          "computer-use-agent",
-          "deepseek",
-          "desktop-agent"
-        ],
-        "url": "https://github.com/lymvista/DeskDive"
-      },
-      {
         "created_at": "2026-12-02T18:09:07Z",
-        "created_days": 30,
+        "created_days": 31,
         "decision": "pending",
         "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
         "full_name": "wrong-nebula/sculta",
@@ -5273,19 +5165,19 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "43,117 ستاره در لحظه‌ی خزش",
+              "detail": "43,701 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
             },
             {
-              "detail": "آخرین push: 3 روز پیش",
+              "detail": "آخرین push: 4 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "30 روز از ساخت",
+              "detail": "31 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": true
@@ -5345,13 +5237,13 @@ window.__CAPITAL_DATA__ = {
         ],
         "name": "sculta",
         "pushed_at": "2026-12-29T09:22:53Z",
-        "pushed_days": 3,
+        "pushed_days": 4,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «wrong-nebula/sculta» با کلیدواژه‌های mcp به «درگاه MCP سازمانی» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
         "sources": [
           "github_radar_modern"
         ],
-        "stars": 43117,
+        "stars": 43701,
         "topics": [
           "3d",
           "3mf",
@@ -5364,7 +5256,7 @@ window.__CAPITAL_DATA__ = {
       },
       {
         "created_at": "2026-04-29T03:00:36Z",
-        "created_days": 247,
+        "created_days": 248,
         "decision": "pending",
         "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
         "full_name": "t8y2/dbx",
@@ -5377,19 +5269,19 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "35,582 ستاره در لحظه‌ی خزش",
+              "detail": "35,675 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
             },
             {
-              "detail": "آخرین push: 0 روز پیش",
+              "detail": "آخرین push: 1 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "247 روز از ساخت",
+              "detail": "248 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": true
@@ -5448,15 +5340,15 @@ window.__CAPITAL_DATA__ = {
           }
         ],
         "name": "dbx",
-        "pushed_at": "2027-01-01T01:25:02Z",
-        "pushed_days": 0,
+        "pushed_at": "2027-01-01T21:13:49Z",
+        "pushed_days": 1,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «t8y2/dbx» با کلیدواژه‌های mcp به «درگاه MCP سازمانی» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
         "sources": [
           "github_radar_ai",
           "github_radar_cli"
         ],
-        "stars": 35582,
+        "stars": 35675,
         "topics": [
           "ai",
           "cli",
@@ -5468,39 +5360,39 @@ window.__CAPITAL_DATA__ = {
         "url": "https://github.com/t8y2/dbx"
       },
       {
-        "created_at": "2026-12-09T19:52:19Z",
-        "created_days": 23,
+        "created_at": "2026-05-27T15:46:05Z",
+        "created_days": 220,
         "decision": "pending",
-        "description": "Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server.",
-        "full_name": "TargetZero1/paperbat",
+        "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
+        "full_name": "apache/maka",
         "gate": {
           "checks": [
             {
-              "detail": "MIT — اجازه‌ی استفاده‌ی تجاری با نگه‌داشتن اعلان مجوز",
+              "detail": "Apache-2.0 — اجازه‌ی استفاده‌ی تجاری با نگه‌داشتن اعلان مجوز",
               "key": "license",
               "label": "مجوز روشن و تجاری",
               "ok": true
             },
             {
-              "detail": "1,560 ستاره در لحظه‌ی خزش",
+              "detail": "6,187 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
             },
             {
-              "detail": "آخرین push: 0 روز پیش",
+              "detail": "آخرین push: 1 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "23 روز از ساخت",
+              "detail": "220 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": true
             },
             {
-              "detail": "بهترین تطابق: «بایگانی هوشمند مطب» با امتیاز 57 از ۱۰۰",
+              "detail": "بهترین تطابق: «استقرارگاه» با امتیاز 59 از ۱۰۰",
               "key": "match",
               "label": "تطابق با یکی از ۲۶ ایده ≥ 45",
               "ok": true
@@ -5509,73 +5401,55 @@ window.__CAPITAL_DATA__ = {
           "passed": true
         },
         "kind": "add",
-        "license": "MIT",
+        "license": "Apache-2.0",
         "match": {
-          "idea_id": "clinic_archive",
-          "idea_title": "بایگانی هوشمند مطب",
+          "idea_id": "startup_sprint",
+          "idea_title": "استقرارگاه",
           "repos_count": 4,
-          "score": 57,
+          "score": 59,
           "shared": [
-            "ocr",
-            "pdf"
+            "agent",
+            "local",
+            "llm"
           ],
           "weight_sum": 3
         },
         "matches": [
           {
-            "idea_id": "clinic_archive",
-            "idea_title": "بایگانی هوشمند مطب",
+            "idea_id": "startup_sprint",
+            "idea_title": "استقرارگاه",
             "repos_count": 4,
-            "score": 57,
+            "score": 59,
             "shared": [
-              "ocr",
-              "pdf"
-            ],
-            "weight_sum": 3
-          },
-          {
-            "idea_id": "free_kit",
-            "idea_title": "جعبه ابزار آفلاین آموزشگاهی",
-            "repos_count": 4,
-            "score": 57,
-            "shared": [
-              "offline"
-            ],
-            "weight_sum": 3
-          },
-          {
-            "idea_id": "mcp_hub",
-            "idea_title": "درگاه MCP سازمانی",
-            "repos_count": 4,
-            "score": 57,
-            "shared": [
-              "mcp"
+              "agent",
+              "local",
+              "llm"
             ],
             "weight_sum": 3
           }
         ],
-        "name": "paperbat",
-        "pushed_at": "2027-01-01T01:36:54Z",
-        "pushed_days": 0,
-        "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «TargetZero1/paperbat» با کلیدواژه‌های ocr، pdf به «بایگانی هوشمند مطب» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
+        "name": "maka",
+        "pushed_at": "2027-01-01T20:18:30Z",
+        "pushed_days": 1,
+        "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «apache/maka» با کلیدواژه‌های agent، local، llm به «استقرارگاه» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
         "sources": [
-          "github_radar_rising"
+          "github_radar_ai"
         ],
-        "stars": 1560,
+        "stars": 6187,
         "topics": [
-          "adobe-acrobat",
-          "adobe-acrobat-alternative",
+          "agent-runtime",
+          "ai",
+          "ai-agent",
+          "apache",
           "cli",
-          "cross-platform",
-          "desktop-app",
-          "hayro"
+          "desktop"
         ],
-        "url": "https://github.com/TargetZero1/paperbat"
+        "url": "https://github.com/apache/maka"
       },
       {
         "created_at": "2026-12-15T10:48:42Z",
-        "created_days": 17,
+        "created_days": 18,
         "decision": "pending",
         "description": "Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.",
         "full_name": "LocalMaxxer/LocalMaxxer",
@@ -5588,19 +5462,19 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "1,545 ستاره در لحظه‌ی خزش",
+              "detail": "1,697 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
             },
             {
-              "detail": "آخرین push: 2 روز پیش",
+              "detail": "آخرین push: 3 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "17 روز از ساخت",
+              "detail": "18 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": true
@@ -5652,13 +5526,13 @@ window.__CAPITAL_DATA__ = {
         ],
         "name": "LocalMaxxer",
         "pushed_at": "2026-12-30T21:44:32Z",
-        "pushed_days": 2,
+        "pushed_days": 3,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «LocalMaxxer/LocalMaxxer» با کلیدواژه‌های offline به «جعبه ابزار آفلاین آموزشگاهی» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
         "sources": [
           "github_radar_rising"
         ],
-        "stars": 1545,
+        "stars": 1697,
         "topics": [
           "ai-agent",
           "local-ai",
@@ -5668,66 +5542,173 @@ window.__CAPITAL_DATA__ = {
           "offline-ai"
         ],
         "url": "https://github.com/LocalMaxxer/LocalMaxxer"
+      },
+      {
+        "created_at": "2026-12-25T15:26:17Z",
+        "created_days": 8,
+        "decision": "pending",
+        "description": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+        "full_name": "AliSharjeell/BUADive",
+        "gate": {
+          "checks": [
+            {
+              "detail": "MIT — اجازه‌ی استفاده‌ی تجاری با نگه‌داشتن اعلان مجوز",
+              "key": "license",
+              "label": "مجوز روشن و تجاری",
+              "ok": true
+            },
+            {
+              "detail": "1,682 ستاره در لحظه‌ی خزش",
+              "key": "stars",
+              "label": "محبوبیت ≥ 80 ستاره",
+              "ok": true
+            },
+            {
+              "detail": "آخرین push: 0 روز پیش",
+              "key": "active",
+              "label": "فعال در 60 روز اخیر",
+              "ok": true
+            },
+            {
+              "detail": "8 روز از ساخت",
+              "key": "modern",
+              "label": "مدرن (ساخت ≤ 540 روز پیش)",
+              "ok": true
+            },
+            {
+              "detail": "بهترین تطابق: «ویس‌آپ» با امتیاز 57 از ۱۰۰",
+              "key": "match",
+              "label": "تطابق با یکی از ۲۶ ایده ≥ 45",
+              "ok": true
+            }
+          ],
+          "passed": true
+        },
+        "kind": "add",
+        "license": "MIT",
+        "match": {
+          "idea_id": "voice_notes",
+          "idea_title": "ویس‌آپ",
+          "repos_count": 4,
+          "score": 57,
+          "shared": [
+            "voice",
+            "speech"
+          ],
+          "weight_sum": 3
+        },
+        "matches": [
+          {
+            "idea_id": "voice_notes",
+            "idea_title": "ویس‌آپ",
+            "repos_count": 4,
+            "score": 57,
+            "shared": [
+              "voice",
+              "speech"
+            ],
+            "weight_sum": 3
+          },
+          {
+            "idea_id": "startup_sprint",
+            "idea_title": "استقرارگاه",
+            "repos_count": 4,
+            "score": 42,
+            "shared": [
+              "agent",
+              "local"
+            ],
+            "weight_sum": 2
+          },
+          {
+            "idea_id": "meetmind",
+            "idea_title": "صورت‌جلسه‌ی محرمانه",
+            "repos_count": 5,
+            "score": 27,
+            "shared": [
+              "speech"
+            ],
+            "weight_sum": 1
+          }
+        ],
+        "name": "BUADive",
+        "pushed_at": "2027-01-02T01:35:32Z",
+        "pushed_days": 0,
+        "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «AliSharjeell/BUADive» با کلیدواژه‌های voice، speech به «ویس‌آپ» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
+        "replace_repo": null,
+        "sources": [
+          "github_radar_rising"
+        ],
+        "stars": 1682,
+        "topics": [
+          "ai-agent",
+          "computer-use",
+          "computer-vision",
+          "desktop-automation",
+          "local-first",
+          "rust"
+        ],
+        "url": "https://github.com/AliSharjeell/BUADive"
       }
     ],
     "queries": [
       {
-        "fetched_at": "2027-01-01T01:55:26Z",
+        "fetched_at": "2027-01-02T01:59:37Z",
         "http_status": 200,
         "label": "تازه‌های نوظهور",
         "name": "github_radar_rising",
         "ok": true,
-        "query": "language:Rust stars:>=60 created:>2026-12-02",
+        "query": "language:Rust stars:>=60 created:>2026-12-03",
         "returned": 30,
         "scope": "ساخته‌شده در ۳۰ روز اخیر · ≥۶۰ ستاره",
         "status": "ok",
-        "total_count": 1737,
-        "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D60+created%3A%3E2026-12-02&sort=stars&order=desc&per_page=30"
+        "total_count": 1740,
+        "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D60+created%3A%3E2026-12-03&sort=stars&order=desc&per_page=30"
       },
       {
-        "fetched_at": "2027-01-01T01:55:28Z",
+        "fetched_at": "2027-01-02T01:59:39Z",
         "http_status": 200,
         "label": "موج مدرن",
         "name": "github_radar_modern",
         "ok": true,
-        "query": "language:Rust stars:>=300 created:>2026-07-05",
+        "query": "language:Rust stars:>=300 created:>2026-07-06",
         "returned": 30,
         "scope": "ساخته‌شده در ۱۸۰ روز اخیر · ≥۳۰۰ ستاره",
         "status": "ok",
-        "total_count": 1360,
-        "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D300+created%3A%3E2026-07-05&sort=stars&order=desc&per_page=30"
+        "total_count": 1368,
+        "url": "https://api.github.com/search/repositories?q=language%3ARust+stars%3A%3E%3D300+created%3A%3E2026-07-06&sort=stars&order=desc&per_page=30"
       },
       {
-        "fetched_at": "2027-01-01T01:55:30Z",
+        "fetched_at": "2027-01-02T01:59:41Z",
         "http_status": 200,
         "label": "هوش مصنوعی",
         "name": "github_radar_ai",
         "ok": true,
-        "query": "language:Rust topic:ai stars:>=150 pushed:>2026-11-17",
+        "query": "language:Rust topic:ai stars:>=150 pushed:>2026-11-18",
         "returned": 30,
         "scope": "موضوع ai · ≥۱۵۰ ستاره · فعال در ۴۵ روز اخیر",
         "status": "ok",
-        "total_count": 210,
-        "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Aai+stars%3A%3E%3D150+pushed%3A%3E2026-11-17&sort=stars&order=desc&per_page=30"
+        "total_count": 211,
+        "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Aai+stars%3A%3E%3D150+pushed%3A%3E2026-11-18&sort=stars&order=desc&per_page=30"
       },
       {
-        "fetched_at": "2027-01-01T01:55:32Z",
+        "fetched_at": "2027-01-02T01:59:43Z",
         "http_status": 200,
         "label": "ابزارهای خط فرمان",
         "name": "github_radar_cli",
         "ok": true,
-        "query": "language:Rust topic:cli stars:>=200 pushed:>2026-11-17",
+        "query": "language:Rust topic:cli stars:>=200 pushed:>2026-11-18",
         "returned": 30,
         "scope": "موضوع cli · ≥۲۰۰ ستاره · فعال در ۴۵ روز اخیر",
         "status": "ok",
-        "total_count": 364,
-        "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Acli+stars%3A%3E%3D200+pushed%3A%3E2026-11-17&sort=stars&order=desc&per_page=30"
+        "total_count": 365,
+        "url": "https://api.github.com/search/repositories?q=language%3ARust+topic%3Acli+stars%3A%3E%3D200+pushed%3A%3E2026-11-18&sort=stars&order=desc&per_page=30"
       }
     ],
     "recent": [
       {
         "created_at": "2026-09-03T14:33:38Z",
-        "created_days": 120,
+        "created_days": 121,
         "decision": "pending",
         "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
         "failed_labels": [
@@ -5743,7 +5724,7 @@ window.__CAPITAL_DATA__ = {
               "ok": false
             },
             {
-              "detail": "19,798 ستاره در لحظه‌ی خزش",
+              "detail": "20,110 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
@@ -5755,7 +5736,7 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "120 روز از ساخت",
+              "detail": "121 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": true
@@ -5825,14 +5806,14 @@ window.__CAPITAL_DATA__ = {
           }
         ],
         "name": "ffmpeg-skill",
-        "pushed_at": "2027-01-01T01:27:37Z",
+        "pushed_at": "2027-01-02T01:45:30Z",
         "pushed_days": 0,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «kajisho5/ffmpeg-skill» با کلیدواژه‌های audio، video، subtitles، captions، ffmpeg به «استودیو ویس» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
         "sources": [
           "github_radar_modern"
         ],
-        "stars": 19798,
+        "stars": 20110,
         "topics": [
           "agent-skills",
           "ai-agents",
@@ -5845,7 +5826,7 @@ window.__CAPITAL_DATA__ = {
       },
       {
         "created_at": "2025-03-03T23:03:09Z",
-        "created_days": 669,
+        "created_days": 670,
         "decision": "pending",
         "description": "Incremental engine for long horizon agents 🌟 Star if you like it!",
         "failed_labels": [
@@ -5861,19 +5842,19 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "12,087 ستاره در لحظه‌ی خزش",
+              "detail": "12,090 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
             },
             {
-              "detail": "آخرین push: 2 روز پیش",
+              "detail": "آخرین push: 0 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "669 روز از ساخت",
+              "detail": "670 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": false
@@ -5931,8 +5912,8 @@ window.__CAPITAL_DATA__ = {
           }
         ],
         "name": "cocoindex",
-        "pushed_at": "2026-12-30T06:03:48Z",
-        "pushed_days": 2,
+        "pushed_at": "2027-01-02T00:41:06Z",
+        "pushed_days": 0,
         "reason": "سبد این ایده پر است (۵ مخزن)؛ ضعیف‌ترین مخزن از نظر ستاره «Diting» است. «cocoindex-io/cocoindex» با rag، knowledge، semantic، search پیشنهاد جایگزینی است؛ اول باید نقش و مجوزش مقایسه شود.",
         "replace_repo": {
           "name": "Diting",
@@ -5943,7 +5924,7 @@ window.__CAPITAL_DATA__ = {
         "sources": [
           "github_radar_ai"
         ],
-        "stars": 12087,
+        "stars": 12090,
         "topics": [
           "agentic-data-framework",
           "ai",
@@ -5956,7 +5937,7 @@ window.__CAPITAL_DATA__ = {
       },
       {
         "created_at": "2025-03-18T20:55:22Z",
-        "created_days": 654,
+        "created_days": 655,
         "decision": "pending",
         "description": "Agentgateway is a next Generation Agentic Proxy for AI Agents and MCP servers",
         "failed_labels": [
@@ -5972,7 +5953,7 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "7,170 ستاره در لحظه‌ی خزش",
+              "detail": "7,186 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
@@ -5984,7 +5965,7 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "654 روز از ساخت",
+              "detail": "655 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": false
@@ -6048,14 +6029,14 @@ window.__CAPITAL_DATA__ = {
           }
         ],
         "name": "agentgateway",
-        "pushed_at": "2026-12-31T08:25:08Z",
+        "pushed_at": "2027-01-01T08:24:08Z",
         "pushed_days": 1,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «agentgateway/agentgateway» با کلیدواژه‌های mcp، gateway، proxy به «درگاه MCP سازمانی» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
         "sources": [
           "github_radar_ai"
         ],
-        "stars": 7170,
+        "stars": 7186,
         "topics": [
           "agents",
           "ai",
@@ -6068,7 +6049,7 @@ window.__CAPITAL_DATA__ = {
       },
       {
         "created_at": "2026-08-25T18:34:47Z",
-        "created_days": 129,
+        "created_days": 130,
         "decision": "pending",
         "description": "The open-source CapCut alternative (with MCP).",
         "failed_labels": [
@@ -6084,19 +6065,19 @@ window.__CAPITAL_DATA__ = {
               "ok": false
             },
             {
-              "detail": "31,159 ستاره در لحظه‌ی خزش",
+              "detail": "31,430 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
             },
             {
-              "detail": "آخرین push: 1 روز پیش",
+              "detail": "آخرین push: 2 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "129 روز از ساخت",
+              "detail": "130 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": true
@@ -6159,13 +6140,13 @@ window.__CAPITAL_DATA__ = {
         ],
         "name": "Concat",
         "pushed_at": "2026-12-31T21:59:48Z",
-        "pushed_days": 1,
+        "pushed_days": 2,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «jub0t/Concat» با کلیدواژه‌های offline، self-hosted به «جعبه ابزار آفلاین آموزشگاهی» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
         "sources": [
           "github_radar_modern"
         ],
-        "stars": 31159,
+        "stars": 31430,
         "topics": [
           "ffmpeg",
           "free-video-editor",
@@ -6178,7 +6159,7 @@ window.__CAPITAL_DATA__ = {
       },
       {
         "created_at": "2026-02-12T10:45:29Z",
-        "created_days": 323,
+        "created_days": 324,
         "decision": "pending",
         "description": "The Open Runtime for AI Agents",
         "failed_labels": [
@@ -6194,19 +6175,19 @@ window.__CAPITAL_DATA__ = {
               "ok": false
             },
             {
-              "detail": "11,814 ستاره در لحظه‌ی خزش",
+              "detail": "11,809 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
             },
             {
-              "detail": "آخرین push: 1 روز پیش",
+              "detail": "آخرین push: 2 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "323 روز از ساخت",
+              "detail": "324 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": true
@@ -6269,14 +6250,14 @@ window.__CAPITAL_DATA__ = {
         ],
         "name": "nasiko",
         "pushed_at": "2026-12-31T16:47:14Z",
-        "pushed_days": 1,
+        "pushed_days": 2,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «Nasiko-Labs/nasiko» با کلیدواژه‌های mcp، gateway به «درگاه MCP سازمانی» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
         "sources": [
           "github_radar_ai",
           "github_radar_cli"
         ],
-        "stars": 11814,
+        "stars": 11809,
         "topics": [
           "agent-security",
           "ai",
@@ -6289,7 +6270,7 @@ window.__CAPITAL_DATA__ = {
       },
       {
         "created_at": "2024-11-23T11:02:14Z",
-        "created_days": 769,
+        "created_days": 770,
         "decision": "pending",
         "description": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
         "failed_labels": [
@@ -6311,13 +6292,13 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "آخرین push: 1 روز پیش",
+              "detail": "آخرین push: 0 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "769 روز از ساخت",
+              "detail": "770 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": false
@@ -6380,8 +6361,8 @@ window.__CAPITAL_DATA__ = {
           }
         ],
         "name": "helix-db",
-        "pushed_at": "2026-12-31T17:35:04Z",
-        "pushed_days": 1,
+        "pushed_at": "2027-01-02T00:35:53Z",
+        "pushed_days": 0,
         "reason": "سبد این ایده پر است (۵ مخزن)؛ ضعیف‌ترین مخزن از نظر ستاره «Diting» است. «HelixDB/helix-db» با rag، vector، search پیشنهاد جایگزینی است؛ اول باید نقش و مجوزش مقایسه شود.",
         "replace_repo": {
           "name": "Diting",
@@ -6405,7 +6386,7 @@ window.__CAPITAL_DATA__ = {
       },
       {
         "created_at": "2024-06-19T13:23:56Z",
-        "created_days": 926,
+        "created_days": 927,
         "decision": "pending",
         "description": "YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
         "failed_labels": [
@@ -6422,19 +6403,19 @@ window.__CAPITAL_DATA__ = {
               "ok": false
             },
             {
-              "detail": "22,929 ستاره در لحظه‌ی خزش",
+              "detail": "22,933 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
             },
             {
-              "detail": "آخرین push: 1 روز پیش",
+              "detail": "آخرین push: 2 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "926 روز از ساخت",
+              "detail": "927 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": false
@@ -6501,13 +6482,13 @@ window.__CAPITAL_DATA__ = {
         ],
         "name": "screenpipe",
         "pushed_at": "2026-12-31T06:53:17Z",
-        "pushed_days": 1,
+        "pushed_days": 2,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «screenpipe/screenpipe» با کلیدواژه‌های agent، agents، local، llm به «استقرارگاه» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
         "sources": [
           "github_radar_ai"
         ],
-        "stars": 22929,
+        "stars": 22933,
         "topics": [
           "agents",
           "agi",
@@ -6520,7 +6501,7 @@ window.__CAPITAL_DATA__ = {
       },
       {
         "created_at": "2025-04-23T14:33:43Z",
-        "created_days": 618,
+        "created_days": 619,
         "decision": "pending",
         "description": "ML framework for Rust via XLA/PJRT for all backends.",
         "failed_labels": [
@@ -6536,19 +6517,19 @@ window.__CAPITAL_DATA__ = {
               "ok": true
             },
             {
-              "detail": "6,218 ستاره در لحظه‌ی خزش",
+              "detail": "6,217 ستاره در لحظه‌ی خزش",
               "key": "stars",
               "label": "محبوبیت ≥ 80 ستاره",
               "ok": true
             },
             {
-              "detail": "آخرین push: 6 روز پیش",
+              "detail": "آخرین push: 7 روز پیش",
               "key": "active",
               "label": "فعال در 60 روز اخیر",
               "ok": true
             },
             {
-              "detail": "618 روز از ساخت",
+              "detail": "619 روز از ساخت",
               "key": "modern",
               "label": "مدرن (ساخت ≤ 540 روز پیش)",
               "ok": false
@@ -6613,13 +6594,13 @@ window.__CAPITAL_DATA__ = {
         ],
         "name": "jacobi",
         "pushed_at": "2026-12-26T22:52:18Z",
-        "pushed_days": 6,
+        "pushed_days": 7,
         "reason": "بین ۲ تا ۵ مخزن جای خالی دارد؛ «cactus-compute/jacobi» با کلیدواژه‌های inference، rag، llm به «استقرارگاه» می‌خورد و می‌تواند مخزن مکمل تازه باشد.",
         "replace_repo": null,
         "sources": [
           "github_radar_ai"
         ],
-        "stars": 6218,
+        "stars": 6217,
         "topics": [
           "ai",
           "android",
@@ -6642,8 +6623,8 @@ window.__CAPITAL_DATA__ = {
             "full_name": "pbakaus/impeccable",
             "license": "Apache-2.0",
             "name": "impeccable",
-            "pushed_at": "2027-01-01T01:48:53Z",
-            "stars": 134699,
+            "pushed_at": "2027-01-01T14:12:06Z",
+            "stars": 135137,
             "topics": [
               "agent-skills",
               "ai",
@@ -6659,8 +6640,8 @@ window.__CAPITAL_DATA__ = {
             "full_name": "rtk-ai/rtk",
             "license": "Apache-2.0",
             "name": "rtk",
-            "pushed_at": "2026-12-31T17:41:59Z",
-            "stars": 92010,
+            "pushed_at": "2027-01-01T20:11:26Z",
+            "stars": 92160,
             "topics": [
               "agentic-coding",
               "ai-coding",
@@ -6690,8 +6671,8 @@ window.__CAPITAL_DATA__ = {
             "full_name": "rtk-ai/rtk",
             "license": "Apache-2.0",
             "name": "rtk",
-            "pushed_at": "2026-12-31T17:41:59Z",
-            "stars": 92010,
+            "pushed_at": "2027-01-01T20:11:26Z",
+            "stars": 92160,
             "topics": [
               "agentic-coding",
               "ai-coding",
@@ -6708,8 +6689,8 @@ window.__CAPITAL_DATA__ = {
             "full_name": "herdrdev/herdr",
             "license": "Apache-2.0",
             "name": "herdr",
-            "pushed_at": "2026-12-05T21:06:12Z",
-            "stars": 57070,
+            "pushed_at": "2027-01-01T09:53:28Z",
+            "stars": 57143,
             "topics": [
               "agent",
               "agent-orchestration",
@@ -6737,8 +6718,8 @@ window.__CAPITAL_DATA__ = {
             "full_name": "rtk-ai/rtk",
             "license": "Apache-2.0",
             "name": "rtk",
-            "pushed_at": "2026-12-31T17:41:59Z",
-            "stars": 92010,
+            "pushed_at": "2027-01-01T20:11:26Z",
+            "stars": 92160,
             "topics": [
               "agentic-coding",
               "ai-coding",
@@ -6755,8 +6736,8 @@ window.__CAPITAL_DATA__ = {
             "full_name": "herdrdev/herdr",
             "license": "Apache-2.0",
             "name": "herdr",
-            "pushed_at": "2026-12-05T21:06:12Z",
-            "stars": 57070,
+            "pushed_at": "2027-01-01T09:53:28Z",
+            "stars": 57143,
             "topics": [
               "agent",
               "agent-orchestration",
@@ -6825,25 +6806,33 @@ window.__CAPITAL_DATA__ = {
           "proposals": 8,
           "radar_repos": 113,
           "stars_total": 2348802
+        },
+        {
+          "date": "2027-01-02",
+          "new_to_portfolio": 36,
+          "new_today": 3,
+          "proposals": 8,
+          "radar_repos": 113,
+          "stars_total": 2358146
         }
       ],
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     },
     "stats": {
       "add": 6,
       "applied": 0,
-      "days_tracked": 6,
-      "gate_failed": 55,
+      "days_tracked": 7,
+      "gate_failed": 54,
       "known_in_radar": 4,
-      "license_unknown": 26,
-      "new_to_portfolio": 38,
-      "new_today": 4,
+      "license_unknown": 23,
+      "new_to_portfolio": 36,
+      "new_today": 3,
       "proposals": 8,
       "radar_repos": 113,
       "replace": 2,
       "seeds": 3,
-      "tracked": 125,
-      "unmatched": 32
+      "tracked": 128,
+      "unmatched": 33
     }
   },
   "sources": [
